@@ -1,45 +1,445 @@
 {
- "updated": "2026-12-04T13:56:57.495292+00:00",
+ "updated": "2026-12-04T21:55:54.397190+00:00",
  "items": [
   {
-   "id": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNblYzSUcyLTM5aVNianVRRnpHUWxYMjVZa3BsMjhla1JQUnA0X0pyUTdGY0JoWXN2ZlNnNmZHeWVJamxBM2p6Nnp4OFFaeTJwUE9uWWhMcDJ0QjFrS3EwMjh2Zl9rRG1EdTZOOF9ieEp2N1lGOUF",
-   "title": "RBI may hike rates by another 50 bps by April, sees terminal repo rate at 6.5%: BofA Securities - bfsi.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNblYzSUcyLTM5aVNianVRRnpHUWxYMjVZa3BsMjhla1JQUnA0X0pyUTdGY0JoWXN2ZlNnNmZHeWVJamxBM2p6Nnp4OFFaeTJwUE9uWWhMcDJ0QjFrS3EwMjh2Zl9rRG1EdTZOOF9ieEp2N1lGOUFnWEV3b253WGxRVkxsNTJsS2tuUkRGLWVPOXRsNFVUc216VXVvbkdRT0JzTE5qOFN1QzRuczVuWGk5RWxHMzVtQmk4Um5uVlZlNmt3clFvZ1JKU3Fpanh2cmlUOHBkMWRyWmNYU1E4VUNVS1h5NUlHU09i0gHuAUFVX3lxTE81NDRGbTJKSC13TUtrSGE1TU1CWTRaSGdld1hKZ3VoaEF4YnhtRnNvT3UzbXRILWlkTkFHREEzUWNrdHBWVEtrQ2NKRXVKTm1aZV9HVUkxVkZvVVRIUEw2ZEM0SXg5Ri1zRXRRS1MtZ0tTcjdOVFhVQUhTVkpYWUs0NEFHXzl4dGpQZWwyeFlyMHdyRFI3VmN4ckUtZmFWOUNjTFpKV2hFcmZOUk1LS01HUGs4QUwxUjM3SkFuTzN0ejB0cWstbVNwRW5iV2FnWXlDRldNU3BVOU43RGpDZEI1Wm5ITXR5YkpHUlRYR3c?oc=5",
-   "desc": "RBI may hike rates by another 50 bps by April, sees terminal repo rate at 6.5%: BofA Securities  bfsi.economictimes.indiatimes.com",
-   "source": "RBI",
-   "publisher": "bfsi.economictimes.indiatimes.com",
-   "scope": "india",
-   "ts": 1796392387000
+   "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lRHJtU2VaRkp4MDFva2ozRDlsbnVkZ3hsYW1oa0RuTEJyWVlCOURDWWVUZ2kzbnpTNkoyTVZaalh2Q0pXZmJfMHY0RllxeTBDYjdaS3o2RHkxUjd6TGxmeS1DUXd4bTBLcUp4dFVn?oc=5",
+   "title": "Fed interest rate outlook set to test US stocks' fragile rebound - Bradenton Herald",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lRHJtU2VaRkp4MDFva2ozRDlsbnVkZ3hsYW1oa0RuTEJyWVlCOURDWWVUZ2kzbnpTNkoyTVZaalh2Q0pXZmJfMHY0RllxeTBDYjdaS3o2RHkxUjd6TGxmeS1DUXd4bTBLcUp4dFVn?oc=5",
+   "desc": "Fed interest rate outlook set to test US stocks' fragile rebound  Bradenton Herald",
+   "source": "US Fed",
+   "publisher": "Bradenton Herald",
+   "scope": "world",
+   "ts": 1796419140000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSEszQTRUZkJyZUlIZ3J5TGZNYkNudVVWRHBkZWZNaklibDNLbFZzZXl2Tm9tYW5aajNHLW5Hd0lJNktEaXphazZ5QTJwbGk3XzVpVDVXWk5KSG92WnNGdEJidGtMVU9rOGE0ZGlscF9QdERFcTN",
-   "title": "US unexpectedly lost jobs in November, report shows - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSEszQTRUZkJyZUlIZ3J5TGZNYkNudVVWRHBkZWZNaklibDNLbFZzZXl2Tm9tYW5aajNHLW5Hd0lJNktEaXphazZ5QTJwbGk3XzVpVDVXWk5KSG92WnNGdEJidGtMVU9rOGE0ZGlscF9QdERFcTNzYTU5dmdhd3NYUDVBYVlyaUJqNlh6SXNneHJsNWcxNU9VXzVxdGNYMkxZdVdoOEVB0gGrAUFVX3lxTE5MVEtLSkd3bGxyRkZBVzltbUQyc0xTMXJVdFMyV0ZpMGg2T2JqR3VHUnEzM0JjOXNabnNwdWRLQ1dzVXktRDNpbk1xZkVPaENxc0UyX0phRW93SkpDdUphcXpHM1JCTVQ1RHIzaVdhZkQ2S3J4SHFaZFRYbWRnZjE2LVlJRXJIRnZ4RDZudERZa3Q3bDlPUDlyNDF2U25nb0xycVZHa3JrdUtXTQ?oc=5",
-   "desc": "US unexpectedly lost jobs in November, report shows  ABC News - Breaking News, Latest News and Videos",
+   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTW5hWGpDOFNmUmRpczFVLUl6c1I3SmpQOHljVmFBUms3RGhzcWxiTjhxTEw4ZmNzQTdmVkZFakw1MGhyTThEX2JfWl9RblE0VzNFVnpONnlwU1lzZi1BUGpfRjMzRDdOa0dHaU5pZEdYN25EWGp",
+   "title": "Why high mortgage rates are likely to stick around in 2027 - The National Desk",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTW5hWGpDOFNmUmRpczFVLUl6c1I3SmpQOHljVmFBUms3RGhzcWxiTjhxTEw4ZmNzQTdmVkZFakw1MGhyTThEX2JfWl9RblE0VzNFVnpONnlwU1lzZi1BUGpfRjMzRDdOa0dHaU5pZEdYN25EWGpMcmNJb2N4Szh3aGtrS0I4LTkzYWFKX2dzbU5hOW1BQW9ncURSbjJqNFRBMUdfYUc4TWs3Yzd4QkE?oc=5",
+   "desc": "Why high mortgage rates are likely to stick around in 2027  The National Desk",
+   "source": "US Fed",
+   "publisher": "The National Desk",
+   "scope": "world",
+   "ts": 1796416534000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdElhenM5OVVBM1hrRkp5cEd2bi16QjlIUWdwaHVjQkMtbF9zRGdVaTM5dk5MajNTcF9Ub0FqNU9uTWtiRWF4eTgxSEppSk1tNHpRRDJ4enFIWmpHekVzVmdjMkxhSUItT2RBTHJqLUQzQVZYQ2h",
+   "title": "Fed rate hike still in play despite disappointing jobs data - RealEstateNews.com",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdElhenM5OVVBM1hrRkp5cEd2bi16QjlIUWdwaHVjQkMtbF9zRGdVaTM5dk5MajNTcF9Ub0FqNU9uTWtiRWF4eTgxSEppSk1tNHpRRDJ4enFIWmpHekVzVmdjMkxhSUItT2RBTHJqLUQzQVZYQ2hIdVQzc2luTlZzaWowMF9QMklMaThxcEhpeVdnQ1Z3TVdRbFFGWXY3LW0tdWZV?oc=5",
+   "desc": "Fed rate hike still in play despite disappointing jobs data  RealEstateNews.com",
+   "source": "US Fed",
+   "publisher": "RealEstateNews.com",
+   "scope": "world",
+   "ts": 1796415824000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTBLeW1tNHdocm9VV29xSWpwRUdBVFhHek02SWQ1d3BvbVgxendoelptOU0tZU5EUks3bU1fMWV2bGVHMWczNXc0ZmxqRkM5MVdTajNKV3F1eHI3cW1WUVM0czY0cVNyUHNmRlpsbTA0QnVGZXh",
+   "title": "What does the weak jobs report mean for interest rates? Experts weigh in - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTBLeW1tNHdocm9VV29xSWpwRUdBVFhHek02SWQ1d3BvbVgxendoelptOU0tZU5EUks3bU1fMWV2bGVHMWczNXc0ZmxqRkM5MVdTajNKV3F1eHI3cW1WUVM0czY0cVNyUHNmRlpsbTA0QnVGZXhKSjJqTUstbWoxbFl4X1Y1NE45QU9oUGJ0alcyV1NHcktsctIBngFBVV95cUxPcFN4VV9JMHpJeDJVdy1ldVJDVTF6TDM0SkVvekhvUmM0aURmWUE2Vm93emJmMzRIaV9XRWJwS1V4aTgxZ2lWTm5fNm5KeldnRF9jQjEzRUhfdW5kajVyLW9FSENlTEFnNVBrN0d3NmFxZWFKY1RVNFhOSXYzckE5U2hfcGQwVExOcWlkRnptWlhxaDhZWVhmaHBVc2x3dw?oc=5",
+   "desc": "What does the weak jobs report mean for interest rates? Experts weigh in  ABC News - Breaking News, Latest News and Videos",
    "source": "US Fed",
    "publisher": "ABC News - Breaking News, Latest News and Videos",
    "scope": "world",
-   "ts": 1796391675000
+   "ts": 1796414801000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdVA3VHMwM0dnOEQ2enhzbHpGNURmNFZWb3lxbkxRV0s2Y0ZhOGRTQmFBeUFZU2llcXlzT0RKaHdjUUplM1dHMDhVcm40QjVyc25XOWktSWFUMXJOR3EzdEQwZkdnWTBnR01TRkxTQVdZMjZvbGg",
-   "title": "Federal Reserve: Strong growth could fuel more rate hikes - Nordea - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdVA3VHMwM0dnOEQ2enhzbHpGNURmNFZWb3lxbkxRV0s2Y0ZhOGRTQmFBeUFZU2llcXlzT0RKaHdjUUplM1dHMDhVcm40QjVyc25XOWktSWFUMXJOR3EzdEQwZkdnWTBnR01TRkxTQVdZMjZvbGg2Y2hlWmswdkZGT1pIZ2ozUnNWX1JhQ2FqLWVrODIwc19QUWVqREk2dU5IRGJDdVpJdmpuZw?oc=5",
-   "desc": "Federal Reserve: Strong growth could fuel more rate hikes - Nordea  FXStreet",
+   "id": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZ0NHR1dfUjAwYjZpRW5lc3RVMGpjS0VFSjlJWVhqUVoyZTZrNUl3OC1jQW14ZmQ0ZDVydGlrWnZYS21jUzZ3TWhBWjAtMVJTUnBOWmpOTXVZNFVDbXdqMFVROE5pM0NXVlVJTENQczMtTjQ3VjQ",
+   "title": "Can Crypto Withstand Higher Interest Rates? What Another Fed Rate Hike Could Mean for Bitcoin, Ethereum and XRP - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZ0NHR1dfUjAwYjZpRW5lc3RVMGpjS0VFSjlJWVhqUVoyZTZrNUl3OC1jQW14ZmQ0ZDVydGlrWnZYS21jUzZ3TWhBWjAtMVJTUnBOWmpOTXVZNFVDbXdqMFVROE5pM0NXVlVJTENQczMtTjQ3VjQ5RHBnWFZlMEdwSnBYclM2NkFMX2NPTl9MX1BYWE85c2E0a1ZxUEhTSmZDbUdnSGw5bUZFU0dVOGV6V3R5T3NEQzBrZlZCNTVkTmdzcHNWQnNwX1RFTDYyNHJtM3ZZbEpuZXJPQm0weUVCTmFyelBOOTBqcnFCbVRmT1hKcXlqZ0RKX0NlT1M?oc=5",
+   "desc": "Can Crypto Withstand Higher Interest Rates? What Another Fed Rate Hike Could Mean for Bitcoin, Ethereum and XRP  24/7 Wall St.",
    "source": "US Fed",
-   "publisher": "FXStreet",
+   "publisher": "24/7 Wall St.",
    "scope": "world",
-   "ts": 1796390634000
+   "ts": 1796413140000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRDBIVDZ2T04yMGhsTHNCYkVrS0dfWDZsdVlIcHQ3eXFYU3ZLcXpMRDM2aTlDbTJzMk9pbzg0ZjNuTHdPVGVjc3E2a1BmQk9tNkVBUVh6WURWd1dfZi1EWjNoSVNJbHpoamN2NHNjcmlnVklTMFB",
-   "title": "IMF Urges Pakistan to Prepare for More Economic Shocks - TechJuice",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRDBIVDZ2T04yMGhsTHNCYkVrS0dfWDZsdVlIcHQ3eXFYU3ZLcXpMRDM2aTlDbTJzMk9pbzg0ZjNuTHdPVGVjc3E2a1BmQk9tNkVBUVh6WURWd1dfZi1EWjNoSVNJbHpoamN2NHNjcmlnVklTMFBxNUh2Zl9Scno2LW92MmF0bjg?oc=5",
-   "desc": "IMF Urges Pakistan to Prepare for More Economic Shocks  TechJuice",
+   "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQVJ5aWVGandSa3VkNDExYVpJRWs5SVVqUGtublQtLXE3YTRmY3VmeFdwaURzajhSMVhiMGQtNWdaTjFCXzBza3VZNmFxQmtvTWRROXR2MDYtdHdwT1ZBQmhEQXhBVmpYNE1yM1p6SHpjNTV1OHl",
+   "title": "Outgoing ECB president Christine Lagarde named next World Economic Forum chair - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQVJ5aWVGandSa3VkNDExYVpJRWs5SVVqUGtublQtLXE3YTRmY3VmeFdwaURzajhSMVhiMGQtNWdaTjFCXzBza3VZNmFxQmtvTWRROXR2MDYtdHdwT1ZBQmhEQXhBVmpYNE1yM1p6SHpjNTV1OHlNSm9kMlN0RjMydktCanJNYnhpSlJaQzJJaDFVSmdXVTNySFcyLWVfdWRoQzVKWjM2NWNadldpdEhmeThMdTBHYlNpamZIUUYzZXZydGxmYXkw0gHaAUFVX3lxTE9YQUM0QWY4OV9zNlFoUjRIbDFrVUQxQW10VHpycDdOdGhBTWlNNEtwVnRfdHU4d2ZiN1h1WG16YkZUTGE5dzcwS2owcWNva1J1YnRiY3F0SDRWcDA0SEpISTVrM1pjejNHZlNUaXh1ajJHNnktbnFJeHNablRlcTFxN2dlbWRxZUNSUGc0YVF0aVdUMWNjeXQ1WTY4TzJNQ09tYVZjLU9Gajdoa3pjMlhwNzhaTDMzSVlNNGZHWWVuNkZzZG9GUkZKNHh3SjQ2WFNTSnVRelVsZGd3?oc=5",
+   "desc": "Outgoing ECB president Christine Lagarde named next World Economic Forum chair  Gulf News",
    "source": "IMF / World Bank",
-   "publisher": "TechJuice",
+   "publisher": "Gulf News",
    "scope": "world",
-   "ts": 1796390600000
+   "ts": 1796412143000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmloX2EzS0t4QkQ0Mmw2MEJORVBxazkxVENQVmtPZnlhR0NjOWhCNnJlUmVuRl94NHhMbThmc1gzcnU5ajNkekN2SlhQRlhaWnhkRUJTTmRXTUdDTkE1R180YmotRndXYkdtendXcEdFd0JCYlJ",
+   "title": "Sheikh Khaled and World Bank Group President Strengthen Economic Ties - UPPERNEWS",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmloX2EzS0t4QkQ0Mmw2MEJORVBxazkxVENQVmtPZnlhR0NjOWhCNnJlUmVuRl94NHhMbThmc1gzcnU5ajNkekN2SlhQRlhaWnhkRUJTTmRXTUdDTkE1R180YmotRndXYkdtendXcEdFd0JCYlJ1dTJlRHhtLWp5eXh1TFczYkhXTGxZRzhxdm9FRGdpRFFJX1gyaEFuSEk?oc=5",
+   "desc": "Sheikh Khaled and World Bank Group President Strengthen Economic Ties  UPPERNEWS",
+   "source": "IMF / World Bank",
+   "publisher": "UPPERNEWS",
+   "scope": "world",
+   "ts": 1796411620000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMDA0YnRNN0l6bUxUWFlHbEZFREhTNGRMLUVzdmpRUDREemRYay16MEotZ3p0dEREMXgyU0VnN1FDT3hCX3ZISlVSczhwMDVQQUl2M0RVXzlsYnlSeG56eEJUVk5jNUxFZC1DdExKVWt0ZzM1T2Y",
+   "title": "RBI’s Half-Point Rate Shock Signals More Tightening Ahead - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMDA0YnRNN0l6bUxUWFlHbEZFREhTNGRMLUVzdmpRUDREemRYay16MEotZ3p0dEREMXgyU0VnN1FDT3hCX3ZISlVSczhwMDVQQUl2M0RVXzlsYnlSeG56eEJUVk5jNUxFZC1DdExKVWt0ZzM1T2YtNlFtc1NSazgtY3pGbjREZ2FzOTQxTFVrT0p5dXFaUE90TXFNZnllRGRIMUpnTjdLTkN4YUZPeC1XOA?oc=5",
+   "desc": "RBI’s Half-Point Rate Shock Signals More Tightening Ahead  Bloomberg.com",
+   "source": "RBI",
+   "publisher": "Bloomberg.com",
+   "scope": "india",
+   "ts": 1796410683000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUU",
+   "title": "Fed rate hike seen next week, with two on tap in 2027 - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
+   "desc": "Fed rate hike seen next week, with two on tap in 2027  Reuters",
+   "source": "US Fed",
+   "publisher": "Reuters",
+   "scope": "world",
+   "ts": 1796409993000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZGplcWhESzZoZFI2ZmJna01sTF9HN1NxdjVubDZEcHpUM0xLd1N4bVlfQjFVLWhBaGh2YmZFQlBLRHloeEFaRFJkbmpMSW5PM2NhajA5NTlJczJJY0JLSnhCR3hPM3BwRFdDRjNHakJzQjJOdWF",
+   "title": "Gold Advances As Investors Parse Fed Rate Hike Possibilities Amid Soft U.S. Jobs Data - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZGplcWhESzZoZFI2ZmJna01sTF9HN1NxdjVubDZEcHpUM0xLd1N4bVlfQjFVLWhBaGh2YmZFQlBLRHloeEFaRFJkbmpMSW5PM2NhajA5NTlJczJJY0JLSnhCR3hPM3BwRFdDRjNHakJzQjJOdWFEOS1xYzRFSWxmOHZHbzIwbXpzMk1VT1h1anlURDVsMGNWRVdjVUZ0RVRSYXFDYjhIc0hTcTE1SHJCOFln?oc=5",
+   "desc": "Gold Advances As Investors Parse Fed Rate Hike Possibilities Amid Soft U.S. Jobs Data  Nasdaq",
+   "source": "US Fed",
+   "publisher": "Nasdaq",
+   "scope": "world",
+   "ts": 1796409600000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWpJNGhNc3ZpMVR5cVEtY0k4RzJkbzRXQzVrNVJyeWEtb0VfaWhWZ1lMZTJCNXBQamZPdW9FazllU0M3TllQTjFRby1LSWJOUHZoVEFuS3A4Z3ZCekNwSFVUVUwzOGxYSnF4azlfUXBQYW5JYmd",
+   "title": "Fed rate hike seen next week, with two on tap in 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWpJNGhNc3ZpMVR5cVEtY0k4RzJkbzRXQzVrNVJyeWEtb0VfaWhWZ1lMZTJCNXBQamZPdW9FazllU0M3TllQTjFRby1LSWJOUHZoVEFuS3A4Z3ZCekNwSFVUVUwzOGxYSnF4azlfUXBQYW5JYmdrNnBDYU1aelFpdUtDVzM3UVlVVjhyWUUyQU5MQQ?oc=5",
+   "desc": "Fed rate hike seen next week, with two on tap in 2027  Yahoo Finance",
+   "source": "US Fed",
+   "publisher": "Yahoo Finance",
+   "scope": "world",
+   "ts": 1796409523000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzlaVVR4UTc1dE5qYmVVekZkZ1JPcGZDSkt1RzNKMzZzazMwOC1YQ0t0VU5MZ2Jvbl9BQ29YXzJ1b01fMEVPd3p5aHR4QU9ocHFzeWZaclZWN0FxSXdDVC1NcmQ0MkhVVkNfTzY4enVscFVEOTV",
+   "title": "RBI raises repo rate by 50 basis points to 6% amid rising inflation - DD News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzlaVVR4UTc1dE5qYmVVekZkZ1JPcGZDSkt1RzNKMzZzazMwOC1YQ0t0VU5MZ2Jvbl9BQ29YXzJ1b01fMEVPd3p5aHR4QU9ocHFzeWZaclZWN0FxSXdDVC1NcmQ0MkhVVkNfTzY4enVscFVEOTViMlBNUjI3U0IzNDVFcFFENFh0SXhhdWRGRXdmbGRmYV9r?oc=5",
+   "desc": "RBI raises repo rate by 50 basis points to 6% amid rising inflation  DD News",
+   "source": "RBI",
+   "publisher": "DD News",
+   "scope": "india",
+   "ts": 1796408021000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRm5JZUljaVM1WENOczZ1X3FuUUVrYzk4TGU1Vl9jMEpOcTdBZXpJNFhNN0pjVVk1U21zN0E0bzNMM05HR3U4UDYydEFKNzRJeGN5OVJSYzJJUndaVHRoNEpoY05aLUduQTdGd2Frb1d1Zy1WUjF",
+   "title": "President Trump Just Revealed What Kevin Warsh Told Him Privately. Wall Street May Not Like What Comes Next. - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRm5JZUljaVM1WENOczZ1X3FuUUVrYzk4TGU1Vl9jMEpOcTdBZXpJNFhNN0pjVVk1U21zN0E0bzNMM05HR3U4UDYydEFKNzRJeGN5OVJSYzJJUndaVHRoNEpoY05aLUduQTdGd2Frb1d1Zy1WUjF1YjZCOXV4UXNzVEpaekh1RmcxY1B3Q05aWi1LbDR4X3RDbUlxdkE3NlN1U3FNb2N0dGloTHVKckZjUFMtS3NXNnVuWE05UDVtaUJILXJueXZ5ajh2WFp4dU9oUS16dUo4Zm1scHhOb3NpZm50Uzk?oc=5",
+   "desc": "President Trump Just Revealed What Kevin Warsh Told Him Privately. Wall Street May Not Like What Comes Next.  24/7 Wall St.",
+   "source": "US Fed",
+   "publisher": "24/7 Wall St.",
+   "scope": "world",
+   "ts": 1796406780000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOEw0dklqZ3RMdUx4QklXVDVDOEJHX0ZtYmN0V05Ra3RwSUVhclRwWU5CUE9tSjlNX2xSWThPZGdQNlRkYm5zWHRSWHlzTm10SkhYWHhVaWNVQXhvRlZjall5RF9lb0VWLXdkN3kxbmdxLWlNVjF",
+   "title": "'Calibrated used to signify uncertainty going forward': RBI Governor - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOEw0dklqZ3RMdUx4QklXVDVDOEJHX0ZtYmN0V05Ra3RwSUVhclRwWU5CUE9tSjlNX2xSWThPZGdQNlRkYm5zWHRSWHlzTm10SkhYWHhVaWNVQXhvRlZjall5RF9lb0VWLXdkN3kxbmdxLWlNVjFuYU1nbjduWm92QnRiU0lIdjFybFRFQ3ZkUURNb2NZVFVmOUVNR3AyVVhqODFiUDlSSnZjZnFkd3pmNW5VakdfUGYyakRfbmt3bDNDcHdsV1NJZ3hBaUTSAdIBQVVfeXFMT0l4MjdOV0FiakN0cEFNUWtfc0NYSldoTFo0ZHk0OGRFTHNhcW5iazFTOWljdmhJYk1Cc2dYS3QyY09RT0owMl8yVHF1c0RoSGx1TDhWYlVaQkc5cVBoNFBHREpvMlBPakYzekl2MXZsRURndHJ2ZjgwZHpqOW96MGdMejlsYmlhYnVsVzlIZ0NHbUc5cVJRQUJENVg0dkhmS3ZDM3pIV1Rnb3dxZC02ZTh0LUZXMGc5QWptemx5bGp5eFF0STFpdl9OR3hQaDUzTTdR?oc=5",
+   "desc": "'Calibrated used to signify uncertainty going forward': RBI Governor  Business Standard",
+   "source": "RBI",
+   "publisher": "Business Standard",
+   "scope": "india",
+   "ts": 1796406338000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUWRwTzduR2xUMHptR25jdmJFVzNxM0ZTeXNXY3RIaVZVamtnOVdBa01QM2JWYWdrQ0FRSlpQdEhBRE9hRnVzSUlqakgxZ01fcE5MX0dCZ1BJV0JTWnVoSWRHb0VLM19hVWJIeHZfNzZfTGxCRER",
+   "title": "3 Things To Look For In The Federal Reserve December Interest Rate Decision (NASDAQ:IEF) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUWRwTzduR2xUMHptR25jdmJFVzNxM0ZTeXNXY3RIaVZVamtnOVdBa01QM2JWYWdrQ0FRSlpQdEhBRE9hRnVzSUlqakgxZ01fcE5MX0dCZ1BJV0JTWnVoSWRHb0VLM19hVWJIeHZfNzZfTGxCRERxdDVfNWtlbXY1VjZSeEJNXzAzQUJsRngxVVZQMVRLWWRXWk83OXdHbkJtcnhRb3hSOTk4dEs5TVE?oc=5",
+   "desc": "3 Things To Look For In The Federal Reserve December Interest Rate Decision (NASDAQ:IEF)  Seeking Alpha",
+   "source": "US Fed",
+   "publisher": "Seeking Alpha",
+   "scope": "world",
+   "ts": 1796404237000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbzhFNHhNNlk2V090cGdSaEJ1QVoyLWRNZmpaYnBpMFY4SlMtTll3czNQTEFaUXBJMnlSV3BsdVJtNnUtcFlsUTM4WFlkdTlRb01KVFhINVJic3c2VS12LWFkbDVIdnpSbmFhRVVLT3dkQ0tFejh",
+   "title": "Sending money abroad from India? New RBI rules require banks to disclose forex charges, documents and timelines - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbzhFNHhNNlk2V090cGdSaEJ1QVoyLWRNZmpaYnBpMFY4SlMtTll3czNQTEFaUXBJMnlSV3BsdVJtNnUtcFlsUTM4WFlkdTlRb01KVFhINVJic3c2VS12LWFkbDVIdnpSbmFhRVVLT3dkQ0tFejh5NXdmclhiSVZ1SzFrNExxWkpLRWR2VU5UV0R0TExya21yYVdVd1RHNEpaV2xHOU14ZHhOS3BUaWVhdU83VlR0YUxrYWRLVVNuRG1GcXZsSlZyWG43RTBEWDFBV1FMUWNwMjhoejNxVG9obE5pZzhNOXZHVklmQWpWUW9jT3lOWk91MG5vTnp0aHJpM1Z3NHZJUm_SAY4CQVVfeXFMTVk1YmdubDZpWEhpbzF5eFo3eGRwSUJremE0M1RyaWpIenJyRUtVVnVJMTlydFNReVRxOXpSUkhuNExKX1VjVV9VSklYa05jTnBFRFV2b2pxN2l3anVCMlJZbnBjaGpZTXRIVXBQelVST3JZMVpXbEpoT2lJODBrU0M3V3hlYklqZTdZcWNvU1NSZlFNRzNaVFd5RHVVcHlTV0lKRXI1cHJGRF93TERWeUdsaTExMnlxcmw1QU54VXVmNTh2Ry12TGdrT3o2YTNsU2NDQXdwVTlaMlBtN2FOdlBsTUtoTzBkSzN2aVVybHdSMWRIdjFHU0N1NUFpVXd5ZHYwTG5MbXpSRTlGMzhB?oc=5",
+   "desc": "Sending money abroad from India? New RBI rules require banks to disclose forex charges, documents and timelines  Livemint",
+   "source": "RBI",
+   "publisher": "Livemint",
+   "scope": "india",
+   "ts": 1796403816000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Pb3RET1B6eEFWcHdENFh2YU1RVHRYWVdtT2RiYmNNbnZXcnpEaTNmVVkwb1h2WmpnRFVPNkd0d3JZTHV5MlFBYmtGUW1uUXA1TE9FTEluakJYeGJGMUR0ZGxmNWZMcVR5a0Flb2VwLU5sNmVKWW9",
+   "title": "Slower jobs growth won't thwart Fed's rate plans - Axios",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Pb3RET1B6eEFWcHdENFh2YU1RVHRYWVdtT2RiYmNNbnZXcnpEaTNmVVkwb1h2WmpnRFVPNkd0d3JZTHV5MlFBYmtGUW1uUXA1TE9FTEluakJYeGJGMUR0ZGxmNWZMcVR5a0Flb2VwLU5sNmVKWW9paDRGSkhNQQ?oc=5",
+   "desc": "Slower jobs growth won't thwart Fed's rate plans  Axios",
+   "source": "US Fed",
+   "publisher": "Axios",
+   "scope": "world",
+   "ts": 1796403766000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTktibmZoS3g5YUgwNlF3bWdqT09WZUtRa1UtWm5jR0o5TGJSTDBCZXZNWEZRd0FqUW85RFhQLTN3ZEtFazB0SFhtc2hrQnVMS1BUX1lCMlhlT0o3REJvclVFQlI4V0hXRFFDZ3JrYV8wZHFmNWR",
+   "title": "The U.S. Just Lost 6,000 Jobs and Wage Growth Fell Behind 3.8% Inflation. Why Kevin Warsh's Fed Is Still Poised to Raise Rates in December - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTktibmZoS3g5YUgwNlF3bWdqT09WZUtRa1UtWm5jR0o5TGJSTDBCZXZNWEZRd0FqUW85RFhQLTN3ZEtFazB0SFhtc2hrQnVMS1BUX1lCMlhlT0o3REJvclVFQlI4V0hXRFFDZ3JrYV8wZHFmNWRfYWV0Z3dudGc0ejVuMG0yN2FzeEdraHdTVGt3R2V1SHFQNjhRQ0NBVnlzOWl4MTdrcXFVQnJPaW9JY3l6YVNRNVBrODZ3MGVrSmc0NXBnODRtMHRFYmJzakVxdy14RkRJQUppRVdlMzFXcldFNW8zY0hLNmJWMEFOeTRRWjVmcjlIS29EVGRLUlVFd2w4aENB?oc=5",
+   "desc": "The U.S. Just Lost 6,000 Jobs and Wage Growth Fell Behind 3.8% Inflation. Why Kevin Warsh's Fed Is Still Poised to Raise Rates in December  24/7 Wall St.",
+   "source": "US Fed",
+   "publisher": "24/7 Wall St.",
+   "scope": "world",
+   "ts": 1796403300000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjT2kxYktDNFVYRi0zdm5aU1FWYkItVU1TTUxUSzlsS09XZ1kzTktKdHJuZ2doX3ZUV3lXSWt2UTlPUXBHSG10em92eHAycDhUeXJGSTZrRW1oOFlVMzc3LXRleHh1cHYzOTJVRklXUVRpVGs?oc=",
+   "title": "Text of Policy Statement of RBI Governor - The Indian Awaaz",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjT2kxYktDNFVYRi0zdm5aU1FWYkItVU1TTUxUSzlsS09XZ1kzTktKdHJuZ2doX3ZUV3lXSWt2UTlPUXBHSG10em92eHAycDhUeXJGSTZrRW1oOFlVMzc3LXRleHh1cHYzOTJVRklXUVRpVGs?oc=5",
+   "desc": "Text of Policy Statement of RBI Governor  The Indian Awaaz",
+   "source": "RBI",
+   "publisher": "The Indian Awaaz",
+   "scope": "india",
+   "ts": 1796402701000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVENHbE55TVRXVkd3SEh2QkxNbHE1M1N5a21aYWo4M3hNWDNuUFhFczJFRXVrRnFoYUlCNjhmUTlEWVdzVndCQ3FNLWVXckxvMWFlTmlxOHF4bzFYTHFWVV8xUWZ4Um1WZm5Vb0hyWjZtVzZGeVd",
+   "title": "The RBI raised the repo rate by 50 bps, in line with the CNBC-TV18 Citizens’ MPC poll, triggering contrasting reactions across rate-sensitive sectors — from banking and NBFCs to realty, auto and consumer durables. Decoding the RBI’s policy decision, its imp - LinkedIn",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVENHbE55TVRXVkd3SEh2QkxNbHE1M1N5a21aYWo4M3hNWDNuUFhFczJFRXVrRnFoYUlCNjhmUTlEWVdzVndCQ3FNLWVXckxvMWFlTmlxOHF4bzFYTHFWVV8xUWZ4Um1WZm5Vb0hyWjZtVzZGeVdxckJTMTFGZnJ5NlhDUVl1Z2ZnbWwtOEg1b0dSVkpCNXc?oc=5",
+   "desc": "The RBI raised the repo rate by 50 bps, in line with the CNBC-TV18 Citizens’ MPC poll, triggering contrasting reactions across rate-sensitive sectors — from banking and NBFCs to realty, auto and consumer durables. Decodi",
+   "source": "RBI",
+   "publisher": "LinkedIn",
+   "scope": "india",
+   "ts": 1796402318000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlptaFNfbEJ4Tm9Qcnl1eVM0OGFIcHFWSWQxWEFTUDR1LTdDQjhDeW9lVDZVdk5ub1FhUmJacnVMUDdyMjhMUHFBS3VkZjdNM0lmQzBrR28yZDZ6TDI2bnMtRmdaTkNDdU5xRHZfNG8wdEJXLWd",
+   "title": "Top Stories: RBI’s jumbo rate hike, Tata Sons’ IPO plans, SpiceJet on life support and more - LinkedIn",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlptaFNfbEJ4Tm9Qcnl1eVM0OGFIcHFWSWQxWEFTUDR1LTdDQjhDeW9lVDZVdk5ub1FhUmJacnVMUDdyMjhMUHFBS3VkZjdNM0lmQzBrR28yZDZ6TDI2bnMtRmdaTkNDdU5xRHZfNG8wdEJXLWdxWFNqYkRlakVqTTI0dDl4SDBDcTJjX09wbXJtS2ZObjBtSThzeXE1aG8?oc=5",
+   "desc": "Top Stories: RBI’s jumbo rate hike, Tata Sons’ IPO plans, SpiceJet on life support and more  LinkedIn",
+   "source": "RBI",
+   "publisher": "LinkedIn",
+   "scope": "india",
+   "ts": 1796401828000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMExJUGo0VFJWbmNBcEFsX2UxUnF6RTRJcWNmWXF4bTVxNjhYSGtMOFY0V2hBMkFTWmNkQ0V4VWdXb2ZvZEl0Z1VmYlhiYnl6NlcyVlZDWUhtS25yN2FuaF9sUEY5OHpvdndSbGpONkRORFlmRkt",
+   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Henry Herald",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMExJUGo0VFJWbmNBcEFsX2UxUnF6RTRJcWNmWXF4bTVxNjhYSGtMOFY0V2hBMkFTWmNkQ0V4VWdXb2ZvZEl0Z1VmYlhiYnl6NlcyVlZDWUhtS25yN2FuaF9sUEY5OHpvdndSbGpONkRORFlmRktoWUU0WVdXV0dFVzZROS1DTExrdVctbFdITVlpdDA1eGNmQUg3V3J1RFVaallKaDk5MXR6bWVtdnZfZWtKTURvZ0tTUjhCRV85dXpyV3B2TndOV3ZDRHpuNjJSVTVDRGUyTWJKbjNJVUdNSGNhOUhDSGtQVVo5ZDFzR3dDdEpvb0d3aVczRWgzNjVHWEsya2tTSGZvU3g0UGdTanFNV0FUUVFmbWN3?oc=5",
+   "desc": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week  Henry Herald",
+   "source": "US Fed",
+   "publisher": "Henry Herald",
+   "scope": "world",
+   "ts": 1796401708000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOTGRGVXdCNkQ4NlFTNDc2dzB2NTVYSS1WN3NqMTRYaUQ4R25XN21LdFBIR3AtRGZfOXdCYi1hNDAtUlBFU2dPbFAtZEpPTDZob1RTOGhuaUViUG9BR3I3ZWxIeG1kOU5kRnZ5Vi1EOHc5RlBscHA",
+   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Ottumwa Courier",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOTGRGVXdCNkQ4NlFTNDc2dzB2NTVYSS1WN3NqMTRYaUQ4R25XN21LdFBIR3AtRGZfOXdCYi1hNDAtUlBFU2dPbFAtZEpPTDZob1RTOGhuaUViUG9BR3I3ZWxIeG1kOU5kRnZ5Vi1EOHc5RlBscHA5NXBSVWh5dTB6Z3NKUlRTVFJldXVqNzNhdGtRaGlXMmdZUUJuRlYyLWIwOWpyR0NoSnJvNUM0QnFOczB2Zzh2Y0R5ZGJnbWU5VlB6V3BYdkp6MlBIVTFRXzVRazUxZ1JHa0tYSDhjWGpaRGROY2ZlWEZuMnI1SDJweV9TT1UxSlFlVlZSdDBZMUVYdHdLcFhLeVRCcUN0SnlaQmQ3SWY3NFQ2bXZXV3NGdlA?oc=5",
+   "desc": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week  Ottumwa Courier",
+   "source": "US Fed",
+   "publisher": "Ottumwa Courier",
+   "scope": "world",
+   "ts": 1796401708000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0N",
+   "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - AP News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5",
+   "desc": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week  AP News",
+   "source": "US Fed",
+   "publisher": "AP News",
+   "scope": "world",
+   "ts": 1796401680000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tZHhjZzRIMlR3d0pMeV9FNHNPSzk2aVNfOW9ScXJYWGpwYnJGVWhDZW81TlNhcnB1Y1RMZDJXbnB1ZTBBcUdMQVdyOVpCa3ZzaDBYMmNOVF8xMWxCSEdyUE1OVm5QaXVtRGw3YllzYTJJSTEzcmI",
+   "title": "Bank Of Baroda Raises Lending Rate By 50 Bps After RBI Move - Sarkaritel.com",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tZHhjZzRIMlR3d0pMeV9FNHNPSzk2aVNfOW9ScXJYWGpwYnJGVWhDZW81TlNhcnB1Y1RMZDJXbnB1ZTBBcUdMQVdyOVpCa3ZzaDBYMmNOVF8xMWxCSEdyUE1OVm5QaXVtRGw3YllzYTJJSTEzcmI3dE9mOFNFRmc?oc=5",
+   "desc": "Bank Of Baroda Raises Lending Rate By 50 Bps After RBI Move  Sarkaritel.com",
+   "source": "RBI",
+   "publisher": "Sarkaritel.com",
+   "scope": "india",
+   "ts": 1796398139000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPdk8xNmZrSDVqenNJcGRocUZTeDBRMWJpTVJuWU5zem4zbmU0d2pJOWVtMGpOLXhyWjNMcUpIcXRSLU5McU5wUGJyVERnQXJHSVNLZFZ6TmtSaTE4UEhCbkZKQUJkcjNvSFh5MEJyYmxnR09KRWp",
+   "title": "RBI's December 2026 Policy: Repo At 6%, Corporate Bonds Opened To Foreign Investors – What Borrowers, Lenders And Investors Must Do Now - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPdk8xNmZrSDVqenNJcGRocUZTeDBRMWJpTVJuWU5zem4zbmU0d2pJOWVtMGpOLXhyWjNMcUpIcXRSLU5McU5wUGJyVERnQXJHSVNLZFZ6TmtSaTE4UEhCbkZKQUJkcjNvSFh5MEJyYmxnR09KRWpuTm5aTGdDb3gwQlM3QzVOZWp0Z1ZJdlJlVE5STFNyOUV2UEhJM052ak1DX295cHdFazdKUkVYUU1kc2tjWm9zSV9BMC1sZkktcnFiTjk0eHQxQnJuamswUkxPX3hyQ2tDYVVjYjRCQlhPTlpQcEtQeXprdzhYU2k2b2I4eUNLZWhzQk03eDhndUpZeDdtcm1zdTNOeWZ5VC0zS3Fvanc4WmJrQ3RvYVd6Nk5PU2M?oc=5",
+   "desc": "RBI's December 2026 Policy: Repo At 6%, Corporate Bonds Opened To Foreign Investors – What Borrowers, Lenders And Investors Must Do Now  Legal 500",
+   "source": "RBI",
+   "publisher": "Legal 500",
+   "scope": "india",
+   "ts": 1796397900000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVFDUF9neHZnVmN3MDlXc2VHN2NYNUtrVlVIN3gxbUM4ZDFnX3RxR1JENG5HZkdRY1h3X1dVSUp2OGJITEk5Qm5DQTBvYU51dGQwU091enNTLXhKNGotcUp6X0xWSExSMXhua1Z2WWhjODJRWDl",
+   "title": "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next? - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVFDUF9neHZnVmN3MDlXc2VHN2NYNUtrVlVIN3gxbUM4ZDFnX3RxR1JENG5HZkdRY1h3X1dVSUp2OGJITEk5Qm5DQTBvYU51dGQwU091enNTLXhKNGotcUp6X0xWSExSMXhua1Z2WWhjODJRWDlXWXdIbGJkdzdDV21nREZSTmM2MEE?oc=5",
+   "desc": "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?  Barron's",
+   "source": "US Fed",
+   "publisher": "Barron's",
+   "scope": "world",
+   "ts": 1796397480000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83MzJ5OEQzcUZGa1lwWGkyU3FJMlJlUmRmYXlWdnJqUW04RGVwRk5Vb2l0WXhqLUtxbjNRd0dsQ1Y3aDRJRmxHZjdFTFdjMkNSbFJRRkdSZkVUcUk?oc=5",
+   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83MzJ5OEQzcUZGa1lwWGkyU3FJMlJlUmRmYXlWdnJqUW04RGVwRk5Vb2l0WXhqLUtxbjNRd0dsQ1Y3aDRJRmxHZjdFTFdjMkNSbFJRRkdSZkVUcUk?oc=5",
+   "desc": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision  BBC",
+   "source": "US Fed",
+   "publisher": "BBC",
+   "scope": "world",
+   "ts": 1796396382000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLTlRWWluOWZncnVxWjlYbmNRY2lQMDBQYVQ3MHU4bjVqVU9oZnFXbDBBZnc3Z0dyWGZuSGctb0NkS2ZTS1ROZEZGSkxoUXJ5RnMxeHNBS0dNRmZqTDJCSThlS1gxTlY4QmlRR1ZnVUdYYnpEYWR",
+   "title": "Fed rate hike still on despite November's job loss numbers - Mortgage Professional America",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLTlRWWluOWZncnVxWjlYbmNRY2lQMDBQYVQ3MHU4bjVqVU9oZnFXbDBBZnc3Z0dyWGZuSGctb0NkS2ZTS1ROZEZGSkxoUXJ5RnMxeHNBS0dNRmZqTDJCSThlS1gxTlY4QmlRR1ZnVUdYYnpEYWRxVmNlYkstTTNMaUNWcEl2Szdpdko5VjMtaVdjSjJGX1hQdWRuR1hWRGxMVnB2YmREME13X1B1OUlVMHJKMW1tR3ZmSjFsaXFfN2VDdw?oc=5",
+   "desc": "Fed rate hike still on despite November's job loss numbers  Mortgage Professional America",
+   "source": "US Fed",
+   "publisher": "Mortgage Professional America",
+   "scope": "world",
+   "ts": 1796396365000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONG8wREowSnZEUHd1UjUyODdxdnUyRFdGaEhScTRfRURtbTJNbmZRMmlZT1NXYUFUYVpxc0VXVGh6a0hZQV9tcXdDaTlvVjdfd0JIRklYY25GeVpNWUNsMXdBVjRLUms4MXFoV2xzczhSM3N6NjJ",
+   "title": "Rupee falls 6 paise to close at 93.03 against US dollar after RBI policy decision - Rediff.com",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONG8wREowSnZEUHd1UjUyODdxdnUyRFdGaEhScTRfRURtbTJNbmZRMmlZT1NXYUFUYVpxc0VXVGh6a0hZQV9tcXdDaTlvVjdfd0JIRklYY25GeVpNWUNsMXdBVjRLUms4MXFoV2xzczhSM3N6NjJrMFFWSkt3QWVjRUU4b2U1VjMta2Y3VjRfN1FjRHNrWmNlTlRhSThkMmtKYzBZSmtHQUdWakkybnZOVS1HcUpoRldaOGVhOEI5T0NFX2pKTEhKSDRTeHhZLWdURnBNZ0w1T0ZIUWVHaHZ6VkFXMWN6V3RMRlZuNlZybkVvRkt0Nkt5eg?oc=5",
+   "desc": "Rupee falls 6 paise to close at 93.03 against US dollar after RBI policy decision  Rediff.com",
+   "source": "RBI",
+   "publisher": "Rediff.com",
+   "scope": "india",
+   "ts": 1796396354000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV1VKRElxVTBySHNXUjl2TFc1YWZJRzdPc2JDbjNyQlE4czdJcndKTmVrYmZjX0hCRUJNZ2FrZEFSaF9GNnRablY4SWtkNjEybjZuZFZIUS1VZ1ZyaVRfRi1neEJLRFVncjYzbVUxNmh3cUlncml",
+   "title": "Trump Says Fed Chair Kevin Warsh Called Him Days Before an Expected Rate Hike - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV1VKRElxVTBySHNXUjl2TFc1YWZJRzdPc2JDbjNyQlE4czdJcndKTmVrYmZjX0hCRUJNZ2FrZEFSaF9GNnRablY4SWtkNjEybjZuZFZIUS1VZ1ZyaVRfRi1neEJLRFVncjYzbVUxNmh3cUlncmlvd294bmNTZFdJWnN3WXRZNlkyWndtQTBJLUV4dThUeGxuWDhVSm5iOEhuYUY4UnZobDJ6RUgwa0ZwNHQxTC1ST2tjbEhPQWtB?oc=5",
+   "desc": "Trump Says Fed Chair Kevin Warsh Called Him Days Before an Expected Rate Hike  24/7 Wall St.",
+   "source": "US Fed",
+   "publisher": "24/7 Wall St.",
+   "scope": "world",
+   "ts": 1796395920000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaXRTZV9LVWpSQU1uY1lndFRqV0xIdVRqLVZJTEpBUUFRdHpFeG1rRXRabnVqdUJ1UG1SN2Q3eVdtekVhdE9MT2ZyYldKUGpTaEs5WnZTMjZSeDF6TFRRVEZNd3NWV1ZiemczMlJ5Rlp5TU5jN1J",
+   "title": "Fed seen sticking to rate hike next week - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaXRTZV9LVWpSQU1uY1lndFRqV0xIdVRqLVZJTEpBUUFRdHpFeG1rRXRabnVqdUJ1UG1SN2Q3eVdtekVhdE9MT2ZyYldKUGpTaEs5WnZTMjZSeDF6TFRRVEZNd3NWV1ZiemczMlJ5Rlp5TU5jN1JTNXotZlJVbVJSXzdzR1hpUjJmY3N2TEYxZ3J4UQ?oc=5",
+   "desc": "Fed seen sticking to rate hike next week  Kitco",
+   "source": "US Fed",
+   "publisher": "Kitco",
+   "scope": "world",
+   "ts": 1796395912000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWkhuYzJzOHVQcGVjVGtmQ29TeXhHeFpvenYyOGdXYm93QkhGZTZjdkFQTFpWQnd3QXh6RzV3eU1pdEM1R3pLNVZJOC1MYUZXUzZhYnJHTUhDVHVfMFBLZkFQbGtMUHR0N18wOFluNktKNDMtZWl",
+   "title": "Surprise Jobs Report Won’t Change December Fed Rate Outlook, Says Former Fed Vice Chair Roger Ferguson - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWkhuYzJzOHVQcGVjVGtmQ29TeXhHeFpvenYyOGdXYm93QkhGZTZjdkFQTFpWQnd3QXh6RzV3eU1pdEM1R3pLNVZJOC1MYUZXUzZhYnJHTUhDVHVfMFBLZkFQbGtMUHR0N18wOFluNktKNDMtZWliaTdDQlBzbmxnUkh1U1JiWjFOMk1UaGltdlU1UE1nZXhBaWFhVUsySF9RanJDSVpSSU9fa0w2bGJwX0UzTnRkWHVNRF9pd2tRWTY5X3p4Q1lNam5MNDRKWW9rSkRwaEgxa1lpSVFxRzBfTENJdWxISV82OTFoWS1ldDZDSlJa?oc=5",
+   "desc": "Surprise Jobs Report Won’t Change December Fed Rate Outlook, Says Former Fed Vice Chair Roger Ferguson  TradingView",
+   "source": "US Fed",
+   "publisher": "TradingView",
+   "scope": "world",
+   "ts": 1796395286000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeU04UkxJNmJfQlFDWmEtNnV4bm5YTEtOS1JmWWpvV0JvdXBrUTg2T0FSOUtsS0hkczhnbC04bnBHeDE1V3R4TTdvRXNzM3lBX0o5TW03eFNXdUV2clNUT0c1N0N3SGIwTlhMWmlaWmE4WGxQelB",
+   "title": "Shockingly Bad Jobs Report Eases Fed Rate-Hike Fears — Slightly - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeU04UkxJNmJfQlFDWmEtNnV4bm5YTEtOS1JmWWpvV0JvdXBrUTg2T0FSOUtsS0hkczhnbC04bnBHeDE1V3R4TTdvRXNzM3lBX0o5TW03eFNXdUV2clNUT0c1N0N3SGIwTlhMWmlaWmE4WGxQelBmc2ZtSFlRck9JS3lJRQ?oc=5",
+   "desc": "Shockingly Bad Jobs Report Eases Fed Rate-Hike Fears — Slightly  Investor's Business Daily",
+   "source": "US Fed",
+   "publisher": "Investor's Business Daily",
+   "scope": "world",
+   "ts": 1796394960000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObGN0Q2pvREU5c01OSUt3MkJhUnRub3dCUEY4Mk1xbGh1LWhRTXN0aEpDSUlnZDVYWDhaa0RMU2h2aVd2NzRJci1XWFhwZlhzZjBFajFKbGczbTZLR2JaTi1pNjFHUTNyalhySlNicEZoc0xCQS1",
+   "title": "Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November. The Last Time Payrolls Fell, Kevin Warsh's Fed Raised Rates Anyway - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObGN0Q2pvREU5c01OSUt3MkJhUnRub3dCUEY4Mk1xbGh1LWhRTXN0aEpDSUlnZDVYWDhaa0RMU2h2aVd2NzRJci1XWFhwZlhzZjBFajFKbGczbTZLR2JaTi1pNjFHUTNyalhySlNicEZoc0xCQS1Mdm8tdlIwb0V1YUJCNUNoSXpZamxrNHpGYVl4QUV5cFNaeTluR0R0cWpBRUFiTmVsRmJTczVGS1lEYWE2N2d0aWF4dHNxQlBYdW03MThfMFJTcnROQTFzbjVDUWpRRHpmLUMyNzY1ZnY1SExqNXI0LWhoU0M4eTBoeXJFSE92NTFTZFFncw?oc=5",
+   "desc": "Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November. The Last Time Payrolls Fell, Kevin Warsh's Fed Raised Rates Anyway  24/7 Wall St.",
+   "source": "US Fed",
+   "publisher": "24/7 Wall St.",
+   "scope": "world",
+   "ts": 1796394900000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObHFxSUVsblJQRDdERXV5NWZTSUlHOEplUDFpb2ZrX2pORWZFZGRpSVpmd2Zla2cyR08yaTk4emg4TnE5Wi1IaW5hVEw1c2szZ252dS1ydmd5b29VNUE2Q0lFTUxpQTBSR3ZQTkZZWUV3dkM2akF",
+   "title": "RBI MPC repo rate hike: Rethink loans, fixed deposits and debt funds - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObHFxSUVsblJQRDdERXV5NWZTSUlHOEplUDFpb2ZrX2pORWZFZGRpSVpmd2Zla2cyR08yaTk4emg4TnE5Wi1IaW5hVEw1c2szZ252dS1ydmd5b29VNUE2Q0lFTUxpQTBSR3ZQTkZZWUV3dkM2akFudnRGbzVTcm1wWWdGOEZzT2JXMXV3dXFWdGszV2ZtdGRYMXNWTTJ3N2M4NkpOU0RuNVhLSjNMbklBc3FvQWlQcEZJYTF4SjdoMHowVThJSzFENHcyVGItbi1rbFZSUjE3Z3h6NlVWdlHSAeMBQVVfeXFMTkJIa1kyT2gwaFgwLXZvN3pDaEZPRHA1QjNiT3BWUXpDUjVDVmp2TC1UQXJjV1VHM3FaYkNtSDNBUWdqOVlxWFJVeGQxY1NnZVZhMXZycXAxMnczWUxTakY5Z0NrTE52UWR5ZTBkYVZnQ0t6V2VlQnVsM1ItbFhJYV9Jc2poa2paQV9HNzkxYU5xcTlWSXF2bmdpUGdsRTRYckREejBUazZoSE9aR1ptcnZ4Tnp6OVJqVV9NU2p4VUdvdmc5Qi1VRFN2bi1qenY0Z09FdnNYQ2V3ZVNhTUtLVm1YWnc?oc=5",
+   "desc": "RBI MPC repo rate hike: Rethink loans, fixed deposits and debt funds  Business Standard",
+   "source": "RBI",
+   "publisher": "Business Standard",
+   "scope": "india",
+   "ts": 1796394621000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOVlNVUtpUVNubDRVbVRVM25qYjcyMU1xNExuTjlYQXdTOXplTWtFUU9oRTlZcHNKTGk2SHlCQ2p5ZHdOMHlrTnlpbkRZQXBuY0JpVU9Jd0ppRGtRellodDdMdFVTbXpocHFTejQzMGc2MVg5M0h",
+   "title": "RBI to use liquidity tools to keep call rate close to repo rate: Malhotra - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOVlNVUtpUVNubDRVbVRVM25qYjcyMU1xNExuTjlYQXdTOXplTWtFUU9oRTlZcHNKTGk2SHlCQ2p5ZHdOMHlrTnlpbkRZQXBuY0JpVU9Jd0ppRGtRellodDdMdFVTbXpocHFTejQzMGc2MVg5M0hrRmxwLVVPY3NEN1d5Q2t1RVZWb1h0R2U4b0cyTVFHOVdhTUNoUm9OZjJNRFQzaHBNTUJqaVVvZF9vMXo0UnlQVTlLTUtySEZrcXAxb202UXlYeDdwblJsRFZWREJQSkd30gHbAUFVX3lxTFBMak04WWZjVnhvUHRhOWQ5Tk01RDlyT2hCaWlvU0kwMW94S2swX2RpZlFYN01GRDF4Um5mRGtQdWFUX3o5NldCcG9hdnRwU0RVUUpFTHBEenFVVElqNnNCVmRtdzVOU0FaLV9JZTBSTlpBeWpOMnItdWZCSGFhelJJUWxFSGozWS1qRTRqdTZzTWgxVVctNXd0R3ZHZDlsN0w3ODVZeHA0c2ZDRlF1RlRST29XNUZFZE9tMjBSelVLX2h1WmFlSVFHQlRHS2FGNmIyNVNtMVV2c1Z4SQ?oc=5",
+   "desc": "RBI to use liquidity tools to keep call rate close to repo rate: Malhotra  Business Standard",
+   "source": "RBI",
+   "publisher": "Business Standard",
+   "scope": "india",
+   "ts": 1796393744000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVDVSdDFnMEJUbHpMbFhKVzBWdnlyNmZyU0hNM3ZnTXNYWmVMR2NhblkyU3I3MF9zMjVzTHRta2drbHpWSDhBRmtIa1hFaVMyeHhZOXhoN1VTSXhBWVZLQUNhcTJEQ0xiRHNGOUJQTEhEbGx0c3J",
+   "title": "Economists See Fed Hiking Twice More Over Coming Months - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVDVSdDFnMEJUbHpMbFhKVzBWdnlyNmZyU0hNM3ZnTXNYWmVMR2NhblkyU3I3MF9zMjVzTHRta2drbHpWSDhBRmtIa1hFaVMyeHhZOXhoN1VTSXhBWVZLQUNhcTJEQ0xiRHNGOUJQTEhEbGx0c3JnUHAta0lJanYzczhpdEpZekJOZ2NIVDgycmtvbnJxTEFTMDF2b0xweFB5Z2pDamFJemRrbjl6LW5KYUJKSQ?oc=5",
+   "desc": "Economists See Fed Hiking Twice More Over Coming Months  Bloomberg.com",
+   "source": "US Fed",
+   "publisher": "Bloomberg.com",
+   "scope": "world",
+   "ts": 1796393158000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWVCeFpvRFd5UXBQS0Nmd2NuZlM0MHI2dml1dUlxNTZQeFJRb1M2UzJ2X3c2WTlMQnc1ZGNjWms3REFGQ0ZlZGFmX2dUdHB1ZU1ORDZTbXBSSnZHd1QtLWNuN3hGdDVVSEEzRHJQZFkyaFFqbjl",
+   "title": "Fed Prepares to Resume Rate Hikes Despite November Job Losses - Realtor.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWVCeFpvRFd5UXBQS0Nmd2NuZlM0MHI2dml1dUlxNTZQeFJRb1M2UzJ2X3c2WTlMQnc1ZGNjWms3REFGQ0ZlZGFmX2dUdHB1ZU1ORDZTbXBSSnZHd1QtLWNuN3hGdDVVSEEzRHJQZFkyaFFqbjlraF9kVnhVdzdjNUo1SUxJNTA?oc=5",
+   "desc": "Fed Prepares to Resume Rate Hikes Despite November Job Losses  Realtor.com",
+   "source": "US Fed",
+   "publisher": "Realtor.com",
+   "scope": "world",
+   "ts": 1796393154000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaG82Ym9IOFE5TTVKbmhHcmxDb0Rzbi0zMTc1MTBMYzJCOXowYVRkRkd0Z1BUaHVKdUU4S3ZfaG1QRFFVWTd5NUF3alBkb1p2ZElEMW1DNzVlUTJFSEpkWFI4LWpEeTl3aEJlb0N2aDhSZ18xQmt",
+   "title": "US job growth stalls in November, muddying the Fed’s outlook - Politico",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaG82Ym9IOFE5TTVKbmhHcmxDb0Rzbi0zMTc1MTBMYzJCOXowYVRkRkd0Z1BUaHVKdUU4S3ZfaG1QRFFVWTd5NUF3alBkb1p2ZElEMW1DNzVlUTJFSEpkWFI4LWpEeTl3aEJlb0N2aDhSZ18xQmtORTB5ZFVCbFh0RzVjQzltTkNvWlQxakw3dHI1cEYxM05YX3VOTVlJTXI3ME95ZE9JN3gtclMz?oc=5",
+   "desc": "US job growth stalls in November, muddying the Fed’s outlook  Politico",
+   "source": "US Fed",
+   "publisher": "Politico",
+   "scope": "world",
+   "ts": 1796392860000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ1B2eldudmxzc2Jmb3JXTDVmSUdMLW5ZLUhOZTRKVDVLZElCV09xLXZLb2hDUmZhR3Z6S0NpdVJWNnYzV29PeU1RUFcyYjFnRXBRSDVlZWFaekZEa296V3Rqbm4wUWcxTjZmN3R5aGpwYlFCVkF",
+   "title": "‘Rate cuts off the table; RBI’s policy path now hinges on incoming data’ - BusinessLine",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ1B2eldudmxzc2Jmb3JXTDVmSUdMLW5ZLUhOZTRKVDVLZElCV09xLXZLb2hDUmZhR3Z6S0NpdVJWNnYzV29PeU1RUFcyYjFnRXBRSDVlZWFaekZEa296V3Rqbm4wUWcxTjZmN3R5aGpwYlFCVkFic051RnRVdTU5ZkxyRVNpZ3FoRTdEUjMwYUVuSGFxclBWX2lWUk1iMlplSTBHVkRhUUFwLUR3N1Nwd3NINVZ6ekU4UGZKZk9TTV9DNHR4ZnlOaDQ0WnV6djDSAdYBQVVfeXFMTURnOFdkc1d1a19wZmUtWWlsdjh3Z09GUkJGVV82a2hwNFVoUUY1dGNhZVk2WFdqQnpRNkM3RnhfYjl4VTVyWmlBWVVScktYVmI3cHVWelZUalhqUTFfcXB3dUxZSnhPWldIcmIyQkx5Q3d3TkxqcEYyMlNMTzI0aHpyd09jcFg5ZGQtYTRlRXd6Y1RlWDU1MkQzWU11dVFBTjAyZGdLUEg2M2tEUzI1akZfMGZtbHhEd2NEOTZ5MWZNR3Zhc3lQTlUydHBwQlpGWlhTLWE0dw?oc=5",
+   "desc": "‘Rate cuts off the table; RBI’s policy path now hinges on incoming data’  BusinessLine",
+   "source": "RBI",
+   "publisher": "BusinessLine",
+   "scope": "india",
+   "ts": 1796391592000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWw3RjR3MGxrYWlWUjdhTFh1ZUFncElRcENhM0Q3eGo3V2FmTHloa3A3STVocWRIM3lDRUs4OU5VQXVMd19OaGZCYi1QQkJpcmY1Wm94MXBBaUNtNXdpWm9jdi1LbXVLcmJVb011Mk56WlNxVDV",
+   "title": "Fed Expected To Raise Rates In December And Early 2027, Says OECD – Sees US Inflation Returning To Target In 2028 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWw3RjR3MGxrYWlWUjdhTFh1ZUFncElRcENhM0Q3eGo3V2FmTHloa3A3STVocWRIM3lDRUs4OU5VQXVMd19OaGZCYi1QQkJpcmY1Wm94MXBBaUNtNXdpWm9jdi1LbXVLcmJVb011Mk56WlNxVDVacUZrTkhqZTFodkdGZGlEOHBVdU9wWHgxRFRyd1BvY0NYWFRQdjhHbHM?oc=5",
+   "desc": "Fed Expected To Raise Rates In December And Early 2027, Says OECD – Sees US Inflation Returning To Target In 2028  Yahoo Finance",
+   "source": "US Fed",
+   "publisher": "Yahoo Finance",
+   "scope": "world",
+   "ts": 1796390998000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUHA1ZndmMGxqbDhCYzNHYnZQNXBIMmxJb0JteUhUXzVibVlXaTF1dFZEWEVndndGVjBkZWpFSE8zTngzNFpldjhyYWpIT0FWU293VU9icG80TlpubGVYX19UQ0xJWUN3eXhzVzcxR1paWGhjUjF",
+   "title": "Stock markets snaps losing streak, investors welcome RBI’s policy - The Statesman",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUHA1ZndmMGxqbDhCYzNHYnZQNXBIMmxJb0JteUhUXzVibVlXaTF1dFZEWEVndndGVjBkZWpFSE8zTngzNFpldjhyYWpIT0FWU293VU9icG80TlpubGVYX19UQ0xJWUN3eXhzVzcxR1paWGhjUjFaTUhKekVaZEVTOW83UjN1VXhCbngxUV9lbWxOMFpYd20yUEh4cC1JZUdhemtFUURodVRROVQ0d3hUdWgzRDlieENK0gG-AUFVX3lxTE0wVWl3bndjMk5taWlTS3A5NHUxYkZuOHRvQTdRMXhXNzBjYXFhN09VdVZycGlpaTM4T3dtQWVId0ZzSDlSNzdPQ2ZhbXFQQzg2bjZ1YWxReUVLM2xKYlhrb2xjaElWb3NXdDhlYWxvR1g3dU1FbWNHYkNzQUx0X0pDY3N5VmJhaDVlZWtXYXg4NDd1LTdYdFh3TlhGVDJnc1ZVcG5FQUJ5ZGlzLWw2Q0xlVXZ2eVBvazJ6SWQxOWc?oc=5",
+   "desc": "Stock markets snaps losing streak, investors welcome RBI’s policy  The Statesman",
+   "source": "RBI",
+   "publisher": "The Statesman",
+   "scope": "india",
+   "ts": 1796390580000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaE5acFRsbVUyWmp5OG84c3BXeUk1dW1rclA4M0Fac0NqVjNDa3BoOFFhZnQyVWlDWVFMZ3p6ZU50UHZOTnRBZ2xCRGtseGd1LVJXdTRhRlk3UDJDT19FcEtwX0x5QzBFNmpORlRpLWhmc1IwdUh",
+   "title": "RBI repo rate in 2026: MPC raises rates by 75 bps in two consecutive hikes - BusinessLine",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaE5acFRsbVUyWmp5OG84c3BXeUk1dW1rclA4M0Fac0NqVjNDa3BoOFFhZnQyVWlDWVFMZ3p6ZU50UHZOTnRBZ2xCRGtseGd1LVJXdTRhRlk3UDJDT19FcEtwX0x5QzBFNmpORlRpLWhmc1IwdUhzREpnMDhRWlpXVkJaQ2hPeDh4Sk1LN3pfbXZvS1MtNzJfaFZsYURtVC16cTFTVnpNVkIzQW0tMmk3NlVkNU1xM2lDREtBZ2JBM2VvNlR5YldobVNfNGpXRVBVQVNldWxPQkF6LVlJUmZpbjRn0gHoAUFVX3lxTE5lSzhUNFpEVjBfNVZwSUk4Y0Z2bk8weEZfUC1HdWI2NmYzSnRYTVJOVXBVMzE1MlhHcnNlVDNsbkFIU0w4RlVILXZUWU9Sa3FCcGZyVXJfSjMwYjg3VWhrMUNNNERyZTM5S1pDNm84c3hjRG4tMzJSR3FwTDZZX2hQUThTZEFVeXAtMHpXV2FrWFJENzNPd2JSUTU1UWpDZkdta0NCazFEb1AwVElqdEpScUZKcmFWeHZaSHhmQWZXZHZwNjZjblIzNDd1Q3B6WHNpcTJXVVN5Q3l6RHlkRnN3VWZFaUowU1E?oc=5",
+   "desc": "RBI repo rate in 2026: MPC raises rates by 75 bps in two consecutive hikes  BusinessLine",
+   "source": "RBI",
+   "publisher": "BusinessLine",
+   "scope": "india",
+   "ts": 1796390549000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb0VFY01Eb2J4MDdiZjQyWG4tZlNqd3BGSWFZMkZ3SkdtZGJfLTgzcjBoNzFhSmh2dG5ja2FxOTNqelVvZ0pYNXZxakgxdzNPMUFDblVoSjhhUVBlY2ZjNFVYeUkxQWc1ZXNmb1E4NTh0U0hEblh",
@@ -52,24 +452,24 @@
    "ts": 1796389860000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQURZaGtIRDdIWDYzbC1kekxsb2hSRFBLS3J2NjJUbGNJTG1XZlUwbFJWWWsxYXJRTkVDN2FWRTZWMFdZWURUdDBUSjY0a1FFUm1XTjBlZHVpbEJ6N1pvY2JXbFRhSXZTaGhVN09yZXlVcFJFdzF",
-   "title": "Sebi court summons Avadhut Sathe in Rs 546 crore case; non-compliance could attract jail - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQURZaGtIRDdIWDYzbC1kekxsb2hSRFBLS3J2NjJUbGNJTG1XZlUwbFJWWWsxYXJRTkVDN2FWRTZWMFdZWURUdDBUSjY0a1FFUm1XTjBlZHVpbEJ6N1pvY2JXbFRhSXZTaGhVN09yZXlVcFJFdzFqdlQzOHNLQmo4Vm5BX0tQWTZuTGc4ZlVBN3JBcmRuajdiWXlGczRrX09DMTlVbWt4UjA4NENiZEV4bE5kWTFMVHF0bzhIVmZfOTJidHpCWTdONmpHTHZrWFpJcFVZalU4N3ZrdzJ0blA2QnFSNDZMTkdYd2lWQjZldnRnUGvSAfgBQVVfeXFMUEc5a282QzZCa3pPOGo3Vndjcjk5S202SEJnbERmdWRsaUhTUEtjYUUxUTBiX0lVZ0dZazB5NWVtQ2c5Q21hSEtfZHB3eGhSOGxFRHB0WW1PaXB2dkxhLTRYVHU1U1AtSkRwaEo4WXlqQzFHR21kczNpekJPUjZ4M20yNWRvV3VZempoVWdNcUNfNGFYYmVvVEtRc3JGcFk5d05TMWtGa0pwU2VVQ1BHSDJ0U3FfbDM2aEhpaDdYejBDdDZKVzdEQ1hpSk16dk42MUw0d1AxTXJtTHBFaW1IcS01ZkFhbktwcXlPSnRKS2ctY0pCd0IxQ3o?oc=5",
-   "desc": "Sebi court summons Avadhut Sathe in Rs 546 crore case; non-compliance could attract jail  The Economic Times",
-   "source": "SEBI",
-   "publisher": "The Economic Times",
+   "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZ3JHM1pNTjNiN25fcVZyX2hFeFNtLVNBSTZkVTRVY2t4cmlIeVRYcEdleG9hNGNYbjdhVi1ubjdpbXJjNzBFR2RpN1diWmhpdVFDQ3FWVFRMYmtiMGQ1ek1QcHl5Rm5wcElZVDBydEREVmtYM29",
+   "title": "RBI December Monetary Policy: Real Estate Industry Reacts to 50 Basis Point Repo Rate Hike - The Realty Today",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZ3JHM1pNTjNiN25fcVZyX2hFeFNtLVNBSTZkVTRVY2t4cmlIeVRYcEdleG9hNGNYbjdhVi1ubjdpbXJjNzBFR2RpN1diWmhpdVFDQ3FWVFRMYmtiMGQ1ek1QcHl5Rm5wcElZVDBydEREVmtYM292R3NzX3JEWmRBLUNqTUJOaTdhQmxtYnUtaUtSMWVBME0wb3pqcEJkQ19UeXBBSVc5R3hUaG5hcmZ6OXNuNFhoUGZNNHkyRGwwc3RxcEFjT0RqOV81SzY5aGVrNEE?oc=5",
+   "desc": "RBI December Monetary Policy: Real Estate Industry Reacts to 50 Basis Point Repo Rate Hike  The Realty Today",
+   "source": "RBI",
+   "publisher": "The Realty Today",
    "scope": "india",
-   "ts": 1796388927000
+   "ts": 1796389318000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12Q0ZTcUxDbnpFWVRRNENpa1ZrLTNyRUJqalc3VG51U0M0V1ZhZlpmWG9vMWVHLTN0Ujc4THlzZ3FIeTUtLWl4NHpVUktKRG1MSXVmaGM2dE05LUU?oc=5",
-   "title": "Economists Expect Two Fed Rate Hikes Through March as Inflation Risks Tilt Higher - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12Q0ZTcUxDbnpFWVRRNENpa1ZrLTNyRUJqalc3VG51U0M0V1ZhZlpmWG9vMWVHLTN0Ujc4THlzZ3FIeTUtLWl4NHpVUktKRG1MSXVmaGM2dE05LUU?oc=5",
-   "desc": "Economists Expect Two Fed Rate Hikes Through March as Inflation Risks Tilt Higher  www.tokenpost.com",
-   "source": "US Fed",
-   "publisher": "www.tokenpost.com",
-   "scope": "world",
-   "ts": 1796388793000
+   "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT0YzbTF6NjYtSWZHTXotUnU4SnBGd0FuVFFKcTVON3ItWl81Y3k1Q3pMSTFPZnVhaTY1ZUg2RE9zZzl5dmRsejdwb0RSYUZuZWh0Mnk0WDdpZENBTWxDcWNuQ0tsY0ZiQnJud1U1aFFZUkdaREh",
+   "title": "India's Retail, MSME Credit Seen at 16 Per Cent CAGR by FY30 - Construction World",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT0YzbTF6NjYtSWZHTXotUnU4SnBGd0FuVFFKcTVON3ItWl81Y3k1Q3pMSTFPZnVhaTY1ZUg2RE9zZzl5dmRsejdwb0RSYUZuZWh0Mnk0WDdpZENBTWxDcWNuQ0tsY0ZiQnJud1U1aFFZUkdaREhJeTk4LURIcV9Oc1c2aUdrVS1JWm5ZZ2duaEx2Y2ppSExFRDl6UzVWSWQzMHh4YmRkdW02RW5VMGNqV1NCcXl4ME9UdUYxZjlRZFBVdFlUeHV3NlAwRQ?oc=5",
+   "desc": "India's Retail, MSME Credit Seen at 16 Per Cent CAGR by FY30  Construction World",
+   "source": "SIDBI / MSME",
+   "publisher": "Construction World",
+   "scope": "india",
+   "ts": 1796389117000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM0piMUpGcEE4U0dPcUdhMEpYb1UzMEpRbXFValNVUk9SbTlWdnAwNGo3Y3h2ZHBVT0xZMzFZdWRmZm9TUnVObldrcFRMdmc3OUVGZ016dWxmWk55aG1udVp4V0hWRElKRzVXRzR2Y3FPWVVBRkZ",
@@ -92,14 +492,14 @@
    "ts": 1796388313000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT24wX3FtLWlCdGdlTl9QdERadWh5TkZpTzU1a0pWY0FqTDFVLUdRQjdaaVJBeDZZYTBKWFQtdVVGZ3k2TllGbXRVTkNRc1c5NlV1N3Z1R0JuUklNSFRyVnhDM2p5emFpcGMtR2FFbzB2RGN4UWV",
-   "title": "Report RBI Monetary Policy December 2026 by Mr. Yogesh Kalwani, Head - Investments, InCred Wealth - Investment Guru India",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT24wX3FtLWlCdGdlTl9QdERadWh5TkZpTzU1a0pWY0FqTDFVLUdRQjdaaVJBeDZZYTBKWFQtdVVGZ3k2TllGbXRVTkNRc1c5NlV1N3Z1R0JuUklNSFRyVnhDM2p5emFpcGMtR2FFbzB2RGN4UWVCYU5jTHdRME1NLVNkc2xxTXRnSDB0dDZaNXVTd3ZodktEbGc5dWR2VWkyQmRzNG9iWXd1MTZxbmNqTVJfNVoxMDhnR3prRERDVTM2eGdyNVlocXE0ZHBDRmhHWmxHNDRiRzI1c0JCMWV4QQ?oc=5",
-   "desc": "Report RBI Monetary Policy December 2026 by Mr. Yogesh Kalwani, Head - Investments, InCred Wealth  Investment Guru India",
+   "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYnJmNUpmVnlkYmkzanpjRWZpVHkzei1veW5GLTg5dldRY180WUtqdUw3bmtVcHY3bGo2VEVUZjBPbHd4SGNRUkF3WUYtR2ZmTmJJRUNxaDJSRWR3N3RaZkxtd3J2dmZkUUxYX3JpTG1BcG4xRXh",
+   "title": "RBI monetary policy: Economists see repo rate rising to 6.5% amid persistent inflation risks - CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYnJmNUpmVnlkYmkzanpjRWZpVHkzei1veW5GLTg5dldRY180WUtqdUw3bmtVcHY3bGo2VEVUZjBPbHd4SGNRUkF3WUYtR2ZmTmJJRUNxaDJSRWR3N3RaZkxtd3J2dmZkUUxYX3JpTG1BcG4xRXhqaEpPeHFQZk1YTm9GRkhXNXhRVXpndmR1ZmF0M01vdno1VGhra0lmSVhlSF9UTXlHTW9wWGpW0gGyAUFVX3lxTFBnSUZmNW1ubmFfa3o4aXFzQzlvQ0ltd19ZUHJXcEx6V0N0Y1NQT21RdUFVZHNURWEzYzVUbktuQzBibDJmUi1XenYxc014UVBPa0FVZjAwVHZidFpwbmNPZ0oxNWplMWVkb0I0dzJjUEdTellWTk11elJxa3p1VnlsWEZMVXo2NEVpV1hFNklhV0hTVmZRMG9vRV9VWUpWbnBESHNiMkoyTXNOM1htNUo2c3c?oc=5",
+   "desc": "RBI monetary policy: Economists see repo rate rising to 6.5% amid persistent inflation risks  CNBC TV18",
    "source": "RBI",
-   "publisher": "Investment Guru India",
+   "publisher": "CNBC TV18",
    "scope": "india",
-   "ts": 1796387339000
+   "ts": 1796387194000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRFIxZnBvVlhQWWJUcE9uR3VjQ1NneG9yc1lfVFhIeEMyWDlsRUoyblZNdDFTZVJOOHhySWoxWFg1bVlYQUJwV1RiOW9UUVVZVXp0MG82UUFfS1dVRzRVUDAwOVNfUFNXMEpGLWViRzUzT3BqejR",
@@ -132,16 +532,6 @@
    "ts": 1796386459000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSXdSX0szWVJld1Bmc3c0aDBja1pRSTNsUllmeHI3ekNuZmgzUE42eHZNTEZYU1lXN1ZaM282Y2ZNMGkwNFhVWkt3LUxTUEU1QkhaR1Fac0dBZUg2WjFCclBTbkJsUzJtdzZxVTM2NmMzaWxXRll",
-   "title": "The Week Ahead: Fed meeting, US CPI, Broadcom earnings - CMC Markets",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSXdSX0szWVJld1Bmc3c0aDBja1pRSTNsUllmeHI3ekNuZmgzUE42eHZNTEZYU1lXN1ZaM282Y2ZNMGkwNFhVWkt3LUxTUEU1QkhaR1Fac0dBZUg2WjFCclBTbkJsUzJtdzZxVTM2NmMzaWxXRllONENTeHVGTThWVDlrMmp3bGNUMDUxcGFrRHFYVkFqNWlVX1lPWnZXSWVJdkFoXw?oc=5",
-   "desc": "The Week Ahead: Fed meeting, US CPI, Broadcom earnings  CMC Markets",
-   "source": "US Fed",
-   "publisher": "CMC Markets",
-   "scope": "world",
-   "ts": 1796385886000
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeHRoSks1bFBvT0tQckh3WEdkdnZfdUg4akNvTjg0MDdLLVVISlNzdWJyNHdnckktSmp0MnlGX25YTVcydExadzMtSlVtMVVzX2FiSVRlVWt4VG5YOThUSy1EUV9TUmpkZmR4LTktc21VbkgyWGx",
    "title": "RBI Raises Repo Rate to 6% as Inflation Broadens Despite Strong Growth - The Policy Edge",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeHRoSks1bFBvT0tQckh3WEdkdnZfdUg4akNvTjg0MDdLLVVISlNzdWJyNHdnckktSmp0MnlGX25YTVcydExadzMtSlVtMVVzX2FiSVRlVWt4VG5YOThUSy1EUV9TUmpkZmR4LTktc21VbkgyWGxMOTlfY0kxRkR6b0NIMDR2Rm9Ec0c1LWp5Z1plamIyVjdBbVNOd2U4UQ?oc=5",
@@ -152,16 +542,6 @@
    "ts": 1796384824000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaV9qMFVsODJ4ajc0dlV3QXVGazdtcGx0SV9aYW5DX2lEakFldWc1LTdqcjRxUzVkUVI3RXhLT2EwNkJvU1JNajdWd0xUVVg4M29hWGhaV3NoS2tKRUJwLU9tTURVN1pTVDctQ1JYNEJzblVoclZ",
-   "title": "November Jobs Report Could Decide How Hard the Fed Hikes Rates as Hiring Looks Set to Cool to 90,000 - TipRanks",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaV9qMFVsODJ4ajc0dlV3QXVGazdtcGx0SV9aYW5DX2lEakFldWc1LTdqcjRxUzVkUVI3RXhLT2EwNkJvU1JNajdWd0xUVVg4M29hWGhaV3NoS2tKRUJwLU9tTURVN1pTVDctQ1JYNEJzblVoclZnb2IxTXViSmUtYXFwY3hUaXpJZ2pHYWY2eDhWSkdkQVAxaTBuTTAzaEhUSG1Dell2WG1relE1SjBfSWFRZmlhQUx0UlJmbmppZnFDNVF6bDJoUA?oc=5",
-   "desc": "November Jobs Report Could Decide How Hard the Fed Hikes Rates as Hiring Looks Set to Cool to 90,000  TipRanks",
-   "source": "US Fed",
-   "publisher": "TipRanks",
-   "scope": "world",
-   "ts": 1796384605000
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV3N1bE11dnhfYXhwbU8wUlVkdEdWS3dUaHpDN05KTzhPV3VkREJYMmtyLUpPVVJ0THcya2toclhiTE1Xb1JSRHpMckRndkQ4NHRfN3F3QVVzb0pXcUxybXZMXzR3VXZYalhUNkRYTUxLMC11bWN",
    "title": "RBI raises growth forecast but warns of broader inflation pressures - Telangana Today",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV3N1bE11dnhfYXhwbU8wUlVkdEdWS3dUaHpDN05KTzhPV3VkREJYMmtyLUpPVVJ0THcya2toclhiTE1Xb1JSRHpMckRndkQ4NHRfN3F3QVVzb0pXcUxybXZMXzR3VXZYalhUNkRYTUxLMC11bWNSUTM1WER2Z2tpRGIwMFlYOGZJMzdUT2Y0bUJyTFdiLVBoOWJR?oc=5",
@@ -170,6 +550,16 @@
    "publisher": "Telangana Today",
    "scope": "india",
    "ts": 1796384464000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdlh4WWsxTnp5UC02c2wtVVRuSllnaUNWNWZ0TjBiU0NvUU5rczAtLVptaHBuVktoOFhSTUp1VUhLc1pzemc4SkVlRDdmbHJGZ1FlRVZfd3FCalh0NG9WcWU4WDRMWmx4bklHdlhKMnlUdzg0SW5",
+   "title": "Indian Rupee remains choppy on Friday even as RBI delivers jumbo rate hike - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdlh4WWsxTnp5UC02c2wtVVRuSllnaUNWNWZ0TjBiU0NvUU5rczAtLVptaHBuVktoOFhSTUp1VUhLc1pzemc4SkVlRDdmbHJGZ1FlRVZfd3FCalh0NG9WcWU4WDRMWmx4bklHdlhKMnlUdzg0SW5SVFhnWGN3Sk1SZ0ExWGlxVHZTbE9ZNms3QU1qRVNGeG81VU95RnZuLUN0WWU4em1RckNiRFJKOG16UmlGV2ZqT192TnVoS1QwR1JoTzA?oc=5",
+   "desc": "Indian Rupee remains choppy on Friday even as RBI delivers jumbo rate hike  FXStreet",
+   "source": "RBI",
+   "publisher": "FXStreet",
+   "scope": "india",
+   "ts": 1796384010000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWU5tc2JrMjJoRlpoZ29iYkJLdTBIWEx5NndpajhvOVlHT1l0WnB5MXNGaXpDZ0Rid2FDNUszNjRZazNCamVnMFhXRk5Zdm1NYWxxM2ZvNV9rSkxqQzJQVmd3ZE1TXzJfd0lYWVR3VDBMNk90dEg",
@@ -202,24 +592,14 @@
    "ts": 1796382902000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PTXBEaGZnajVBcnNVQUE2RnlxWWNPRUZOVGVPRGM4aXNsODBQQlp1ei1Ua0VIOWszUlY4Q1FacTZ1ZjBhTlpBNjVfWlA0bTNDZzFOVGFVcjRoVzBYX2ZiadIBXEFVX3lxTFA5YkJaMVVNQXVRQ3F",
-   "title": "AI driving global growth with China resilience: IMF Chief Kristalina Georgieva - Modern Ghana",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PTXBEaGZnajVBcnNVQUE2RnlxWWNPRUZOVGVPRGM4aXNsODBQQlp1ei1Ua0VIOWszUlY4Q1FacTZ1ZjBhTlpBNjVfWlA0bTNDZzFOVGFVcjRoVzBYX2ZiadIBXEFVX3lxTFA5YkJaMVVNQXVRQ3FWVC1rTVo5RkNLblVkMng1c0huS2o0QURidkRRWGtXVXhPVHhONXJjS3k3MlVmMjExTTJReDZFUjRUVHEzRlM4R0VOR3dxZ3ZK?oc=5",
-   "desc": "AI driving global growth with China resilience: IMF Chief Kristalina Georgieva  Modern Ghana",
-   "source": "IMF / World Bank",
-   "publisher": "Modern Ghana",
-   "scope": "world",
-   "ts": 1796382600000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DSllwaC02NXFCSG5CNzEyZm5rRktzQld3TVJlLUNqZF95TE9LaGFFc0w0cDJOc0xBVnlZV3Eybk0zYW9MZFE2Y1lsSkZfU0lZTk5uWG54anA1dw?oc=5",
-   "title": "Gold Rose in Four of Five Fed Hiking Cycles, History Shows - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DSllwaC02NXFCSG5CNzEyZm5rRktzQld3TVJlLUNqZF95TE9LaGFFc0w0cDJOc0xBVnlZV3Eybk0zYW9MZFE2Y1lsSkZfU0lZTk5uWG54anA1dw?oc=5",
-   "desc": "Gold Rose in Four of Five Fed Hiking Cycles, History Shows  www.tokenpost.com",
-   "source": "US Fed",
-   "publisher": "www.tokenpost.com",
-   "scope": "world",
-   "ts": 1796382268000
+   "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTDNTcjlPTE5BS3VwTXdwbmpOSXkyX1B4d0dfOTBLWnZMQ3JfaWxTMjRqUmRpT0gtdjhzZTI5eWxvQWZibVRJdExFMEx4alhLNmpRN2JGOHlGQy1TRWJEU0NPWlE0UExwXzkxVU5hLVhxZzV4dkt",
+   "title": "RBI hikes repo rate, revises GDP forecast: What it means for growth, inflation - Forbes India",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTDNTcjlPTE5BS3VwTXdwbmpOSXkyX1B4d0dfOTBLWnZMQ3JfaWxTMjRqUmRpT0gtdjhzZTI5eWxvQWZibVRJdExFMEx4alhLNmpRN2JGOHlGQy1TRWJEU0NPWlE0UExwXzkxVU5hLVhxZzV4dktqeDUydzhRWFYtVTFaN0o5TGpsaG8wS0RWRy1XSEpORnQ2aERyX3NxTlRCNFpuRkZBVEN6aGc4TXBSZHBhOUdvdDI2TGZuQ0ZmU3VGSjZZbWd4dlpCTmNtRGtwckHSAdcBQVVfeXFMT01jdERuZmNzM0dmWEhEMVZpR3FqdXZVSzRxbXVZM25xMld0TzJKLVFoakZPNGg0S0ZPYW16T2FYRkU3NEg4UkczdkY1MmFzV05VTnpxMUsxTDRNbVhGNkQ1cFNJNDY5THpPZEtLT3E3OHhzeGgzaXlKaUMzdzYwTWRYaWJibGQ3ZE5BNnExckliWkcySmw1VktHX3NwQnA5M1ZVSXRYWDhlNUNkNVdYdFBjcHlUNzBrcnVNV2lYV0pNa0VjYjFIcFZQTG9QampOcm5EVWlIRFU?oc=5",
+   "desc": "RBI hikes repo rate, revises GDP forecast: What it means for growth, inflation  Forbes India",
+   "source": "Indian Economy",
+   "publisher": "Forbes India",
+   "scope": "india",
+   "ts": 1796382134000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ2pYMVZHS2NsRnNIUFQ0X0I4RW52TTA1S3ZWMnJrNU5wbEU3eVJuZVNwRTdBYWVla2ZRYzVtSGhGNzd4czFRUUgyT3daUmotenRUSEZLZGlPUjUzVGJwNlRhd0tiSVoyVWRBeU1IS1BUUXJoa05",
@@ -230,56 +610,6 @@
    "publisher": "The Motley Fool",
    "scope": "world",
    "ts": 1796382002000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVDVSdDFnMEJUbHpMbFhKVzBWdnlyNmZyU0hNM3ZnTXNYWmVMR2NhblkyU3I3MF9zMjVzTHRta2drbHpWSDhBRmtIa1hFaVMyeHhZOXhoN1VTSXhBWVZLQUNhcTJEQ0xiRHNGOUJQTEhEbGx0c3J",
-   "title": "Economists See Fed Hiking Twice More Over Coming Months: Survey - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVDVSdDFnMEJUbHpMbFhKVzBWdnlyNmZyU0hNM3ZnTXNYWmVMR2NhblkyU3I3MF9zMjVzTHRta2drbHpWSDhBRmtIa1hFaVMyeHhZOXhoN1VTSXhBWVZLQUNhcTJEQ0xiRHNGOUJQTEhEbGx0c3JnUHAta0lJanYzczhpdEpZekJOZ2NIVDgycmtvbnJxTEFTMDF2b0xweFB5Z2pDamFJemRrbjl6LW5KYUJKSQ?oc=5",
-   "desc": "Economists See Fed Hiking Twice More Over Coming Months: Survey  Bloomberg.com",
-   "source": "US Fed",
-   "publisher": "Bloomberg.com",
-   "scope": "world",
-   "ts": 1796382000000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XT0VtQV9NZ1ZDcGtIUkNBTlJPbmFuS1hvS1JmU29QZnpjUHVrVVRsbjMyUVhfbVF1cGxnbzR0dFJPN1dNcUcxdU5JQmhPMWFCdlpjaXppVlhWc3owdEFKelQ4RjF0bjVH?oc=5",
-   "title": "Fed Rate Hike December 2026: What to Expect on December 9 and How It Could Affect Your Money - Aktualita.co",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XT0VtQV9NZ1ZDcGtIUkNBTlJPbmFuS1hvS1JmU29QZnpjUHVrVVRsbjMyUVhfbVF1cGxnbzR0dFJPN1dNcUcxdU5JQmhPMWFCdlpjaXppVlhWc3owdEFKelQ4RjF0bjVH?oc=5",
-   "desc": "Fed Rate Hike December 2026: What to Expect on December 9 and How It Could Affect Your Money  Aktualita.co",
-   "source": "US Fed",
-   "publisher": "Aktualita.co",
-   "scope": "world",
-   "ts": 1796381970000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZkItMTNXRjRwc2RKUzhqZ0V1dy03N0N1NE9pcFo5R1JpSHdmeGRjSEtsaVEyUXdiSUlKOEZQdkFkd3p6Vk5OU0pYaXprd055WlhURzdyc1I4YWphLVdSYkNqcUJSa2VQbDZ0U01mUmE3ZHVNX21",
-   "title": "Strong US labor market allows Fed to prioritize inflation control with rate hikes - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZkItMTNXRjRwc2RKUzhqZ0V1dy03N0N1NE9pcFo5R1JpSHdmeGRjSEtsaVEyUXdiSUlKOEZQdkFkd3p6Vk5OU0pYaXprd055WlhURzdyc1I4YWphLVdSYkNqcUJSa2VQbDZ0U01mUmE3ZHVNX21peDVQUE1zWEJRNXdlcEdfRWpQMWJ4SEJxVHVDaDlmeFNfdGpBV0REdUZpcmtEZWtn?oc=5",
-   "desc": "Strong US labor market allows Fed to prioritize inflation control with rate hikes  Crypto Briefing",
-   "source": "US Fed",
-   "publisher": "Crypto Briefing",
-   "scope": "world",
-   "ts": 1796381521000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOS0tGR2x5bklpTUxhc3RfTk1Qc0Zka21tbmZLQWRJcGx2UzFvRldFcFZmSDRSanI4b2Y0Mk5EOTIwWVdLMlVkRDhMM0Q3bzdVZWdNTU9mT2NDamYxYXRhRnZPbTRVS05hUVZoaVhoUnJZWGpRbTJ",
-   "title": "Plastic notes from next fiscal year? RBI targets April launch, says governor Malhotra - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOS0tGR2x5bklpTUxhc3RfTk1Qc0Zka21tbmZLQWRJcGx2UzFvRldFcFZmSDRSanI4b2Y0Mk5EOTIwWVdLMlVkRDhMM0Q3bzdVZWdNTU9mT2NDamYxYXRhRnZPbTRVS05hUVZoaVhoUnJZWGpRbTJZR0dBbnE4cVRUY1J2MzlXXzlDZzNMMHlaUWtkY1daSWY5MUhKN2ttaERjb0ZoeHAyOE9OUUUtZDhjRzVLdkp6empIc3NpM3EtRThUUVpZTlRIbEhCM1AtbjlfXzg1WVJTWE1XS0pOTUk2SExGUDJJaEFKWHY3UE95NXJOVEowdVI5YlViclI1QdIBgwJBVV95cUxQWHliQmY5Vkl0Sms2STAtZ1ZYeVY1eWpKWGM3dkFZOTRfNE1FSjlvazhTNXZPLVNaQVdVSFozbzhUeHlSX1Z6d1VZRG02YW1wMTNySUJOWTVKZGVVclpHYzJYLVEtbTlVVFg1WjZCdVMzZWJneHZKNE1ONkFNLVg4UUF0ampPRGp0LUdYRVZma2RtNktIM21PZEE5RnRleTFjc3dJbERNWUthZmNGZ0s2OEJfeFg0QXVFWS14YllGcDhtYmpQSnp3djlzZ3lnVW1oTi1XSGFnaVI4UjZIQUJBU3RKWnk1d084aVRwemhRcDZ2dVRvQ3VSRWtCUFdzWDJHOXRj?oc=5",
-   "desc": "Plastic notes from next fiscal year? RBI targets April launch, says governor Malhotra  The Times of India",
-   "source": "RBI",
-   "publisher": "The Times of India",
-   "scope": "india",
-   "ts": 1796381520000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdFJ1ZTluajNEdi12czJ1dFlQa1JHYWk2aHlUa3ViampiaTBRLXFYczJCd0l5M2V0UnBvU193ekRrSFRjX09yR1FIaVpCYXpZckw0UUgxNERQQUtHcVdIRnZTSUFEWERZV1IyOGxUNUVqOWIyQWt",
-   "title": "RBI Monetary Policy Date and Time: Check December 4 Repo Rate Decision Schedule and Rate Hike Expectations - Kotak Neo",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdFJ1ZTluajNEdi12czJ1dFlQa1JHYWk2aHlUa3ViampiaTBRLXFYczJCd0l5M2V0UnBvU193ekRrSFRjX09yR1FIaVpCYXpZckw0UUgxNERQQUtHcVdIRnZTSUFEWERZV1IyOGxUNUVqOWIyQWtxcmJuZVM2S19kT0JkMmF5VGFIRDFidms5VDB1bU1tMW5pUVFldWptZWdjOFhUZWpybF9vaElKZ0NnaFk3eFctV3dvRGRmSWVOXzA5YkxJZUc2U2JwUUlETHBNdmRORXBn?oc=5",
-   "desc": "RBI Monetary Policy Date and Time: Check December 4 Repo Rate Decision Schedule and Rate Hike Expectations  Kotak Neo",
-   "source": "RBI",
-   "publisher": "Kotak Neo",
-   "scope": "india",
-   "ts": 1796381455000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcThId3AweFowa24yVExsODA5TTVFNkxUUU1vREJXMzVzc3JUUzhKbV9FOVdTNi1aeU80OV90UVlXb21kdU1IaXNZWVlXWklXVWxxSW1Id2I0eWhqRVNPaFAwTEZNaTJLTXBBS3ZjUDJzdnFSSDh",
@@ -299,7 +629,7 @@
    "source": "US Fed",
    "publisher": "Reuters",
    "scope": "world",
-   "ts": 1796381143000
+   "ts": 1796381333000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbW1rekZseUozVGR6cVNJWW5kbXYxaDROVmNNY3BqVEhnTTRHTWRIdHg4YjZEUHhBU3NKQ2ZuMG5UUWMwOWNaU1Q3NHpXb2RjMGUwWVpUZm5PMjU3Z3A2MnItMlZySWcxRjlxZWtKVnpZWnF5MGl",
@@ -312,14 +642,24 @@
    "ts": 1796381100000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXBTcWpGX1R6Z2poQndvc3plUS1NangtNkNJWVdyTDRydHhOV2Vlb0ZubjVaT1JKZ1p3YkZSVXAtRldYQnFtX0V0Q2xKcXVEYUNzSVprdTZOYnJCTEEwaGNUYzlrN0pFWFNMTHZ4dzFJc25uQ0p",
-   "title": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXBTcWpGX1R6Z2poQndvc3plUS1NangtNkNJWVdyTDRydHhOV2Vlb0ZubjVaT1JKZ1p3YkZSVXAtRldYQnFtX0V0Q2xKcXVEYUNzSVprdTZOYnJCTEEwaGNUYzlrN0pFWFNMTHZ4dzFJc25uQ0pXVEEyN3E4RW9TZGoyR0dsMlVnTHJBaUpZN0VaUGE0LVdQY1hNZXF6cDhDTHBhNVVtNlk2WkU3eGlyMFNER1pndnJDOGFN?oc=5",
-   "desc": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation  The New York Times",
+   "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZU53MWZBX0tJQ3g5bFcwYmRhNVJMdzJ1bEVLSDVOTnFRWERKUGNUZWJuRThyZFRULXRXczQ3MFloUVpfY05TckdOMzBoeWJQVTZzeDRxUmRVRkhKMFMwYjZ2ZkFHdkpHUXR4T0tDQXhBb0lUQ3J",
+   "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZU53MWZBX0tJQ3g5bFcwYmRhNVJMdzJ1bEVLSDVOTnFRWERKUGNUZWJuRThyZFRULXRXczQ3MFloUVpfY05TckdOMzBoeWJQVTZzeDRxUmRVRkhKMFMwYjZ2ZkFHdkpHUXR4T0tDQXhBb0lUQ3J6VmFQc05VdHpRd1ZHMUNPVlRfT2c?oc=5",
+   "desc": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation  The New York Times",
    "source": "US Fed",
    "publisher": "The New York Times",
    "scope": "world",
    "ts": 1796381009000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNm5XMmJNRFJRaEUtWTIzSmNhc2c5ZVZ4eTJCV2ktbFZTUk1Od3Flc1Noc0hrS1lHVTN2TnBmbDBjbU04eGlmOWJLaEI5VXZLSDE1VTljNENqd2dSUXJnZHAwcHk3NDNjZWUzVS1OZXByUHY3R21",
+   "title": "Sensex rebounds 430 points, Nifty tops 25,650 as RBI’s rate hike boosts sentiment - DD News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNm5XMmJNRFJRaEUtWTIzSmNhc2c5ZVZ4eTJCV2ktbFZTUk1Od3Flc1Noc0hrS1lHVTN2TnBmbDBjbU04eGlmOWJLaEI5VXZLSDE1VTljNENqd2dSUXJnZHAwcHk3NDNjZWUzVS1OZXByUHY3R21ITTlFQ1FQdzF3ZjlrZGNQSmlGcWtVUkcxQlI2TDBubkN1YTdabEZIZXE3aUN4UElqYw?oc=5",
+   "desc": "Sensex rebounds 430 points, Nifty tops 25,650 as RBI’s rate hike boosts sentiment  DD News",
+   "source": "RBI",
+   "publisher": "DD News",
+   "scope": "india",
+   "ts": 1796380795000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdFppbDdaUjVwWDRPRmVTbFUyV0ctOC1RcEdzZlRiZ19iVTJsRUtlVGppWnZxVjlOQjZUYldXVW12a0JGMEN0bm5fVHFrRXlKMXhsQXZ5QmlIZUZ0eEh2SWFIOTZIaFltcW5lWkdfblI4aWdDWWJ",
@@ -332,26 +672,6 @@
    "ts": 1796380443000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWjlYVlpOeDd5RlAyenlOYmVKZmI5S2RpVGNiNFFwdzlFN1hRaHVLdmNSRk93TG5KLS1zVmpRLVhkazVkV1dTbjlnSk5jU3RYUklRSnRoVDFmcFJqRE5KT0VneEhIZE5KQnJSRXFhckt2U21Kb3d",
-   "title": "Inflation first: RBI signals resolve to contain inflation - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWjlYVlpOeDd5RlAyenlOYmVKZmI5S2RpVGNiNFFwdzlFN1hRaHVLdmNSRk93TG5KLS1zVmpRLVhkazVkV1dTbjlnSk5jU3RYUklRSnRoVDFmcFJqRE5KT0VneEhIZE5KQnJSRXFhckt2U21Kb3dtSDBnRUIxa0NHUlZ5UV8yeVAyb0V4YUlaSFdYZTd1UjM0cXB1Y2pzTkJvTmJDWFp5NG53SU1xWi1XejVzWVBub2FVeWtV?oc=5",
-   "desc": "Inflation first: RBI signals resolve to contain inflation  TradingView",
-   "source": "RBI",
-   "publisher": "TradingView",
-   "scope": "india",
-   "ts": 1796380334000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWxHQlprcVFBc013Ry1LOUZ0NVdJazF2MEYtSy03TXhnMmpKOXFhSzZzaF91TURSU2o5MWJGQ2tnalhZcVYtelJlNWxmdGFmOWNPQWkwQ0FDSWFMWkNhMUNoTFZPZzNsckgwSF83YUE4cU1UQ2Z",
-   "title": "IMF Tells Pakistan to Get Ready for More Economic Shocks - ProPakistani",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWxHQlprcVFBc013Ry1LOUZ0NVdJazF2MEYtSy03TXhnMmpKOXFhSzZzaF91TURSU2o5MWJGQ2tnalhZcVYtelJlNWxmdGFmOWNPQWkwQ0FDSWFMWkNhMUNoTFZPZzNsckgwSF83YUE4cU1UQ2ZDWGl4dVhodDlmRzBNR05jYlNUZkpFeU8wOXJVeTZ0RXFZ0gGnA0FVX3lxTE95eW5KTUFVYnJZR1JXVENnSF9LV2JpNVlDUzVIZnVwMzRIRm5uNjNzYXFmOVpLTW10QlFfVGRyT0J6Y1RPNW40TXl2NTlULXhVRXJhTWRZbTd2QTEtTW1XV3FtMl9sRVN1a1ExY05lcHRGci1KRFkxaXhqWlNHdEJwSGJkRlBGWEZpTTh0YnRxakpBUWRjY2FwOENnOGtSSWVtM1ZBZ2NZZlVLRXd0REhRamRBVFJ1eG03cW5LTWVBbG94YWl2SWlJNVBUaVJ1WUVIV1FTY2JTdV9BaHBUR0piOGxaTDZkVlFKLXlCV24yeUVwU0Fzb2sxaVVkQ1J5dkpfZTZzZ2gyekdLUlFIZ2RQYzR6dUlWNnZRSG9paHBvZ2hQRnlTZGtOLUNIX3ZKeTNLQnpMeV91NGo3Yl83N1FEa2VucFFHS1hNVFZ3Yk9yLVo2MHFvQ1VNT1hWY1kzdGdUa2dDV251RTlRRWN1Ukg5OU5RVjlaSmpUZG9QSW13cVpZNGVDdC1sRkhQTEVmckZPYmdqWmt0WUNUVGlEMGRPVDMyM1hFYw?oc=5",
-   "desc": "IMF Tells Pakistan to Get Ready for More Economic Shocks  ProPakistani",
-   "source": "IMF / World Bank",
-   "publisher": "ProPakistani",
-   "scope": "world",
-   "ts": 1796380169000
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMmJSOXYzX1NKUGVKM3YxRDZRWGQ3cExMRWxpMjlBRFlGejJzd2VfQUI1ZWp3QmNDc2xrT0ViRGtlaWxrVTlhN01JbWRwNjJ1aWFTM0ZJRUE5bE9pMW1ucGRuZklqZVp4dmtjemZNbDVKNWJCRHU",
    "title": "Quote on Post RBI policy comment by Sneha Pandey, Fund Manager-Fixed Income, Quantum AMC - Investment Guru India",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMmJSOXYzX1NKUGVKM3YxRDZRWGQ3cExMRWxpMjlBRFlGejJzd2VfQUI1ZWp3QmNDc2xrT0ViRGtlaWxrVTlhN01JbWRwNjJ1aWFTM0ZJRUE5bE9pMW1ucGRuZklqZVp4dmtjemZNbDVKNWJCRHU0ZTBDanpZbE4xMUtOSGFiT2VXMWNGaEpBdk5ya0JWTHl5VUt0T1liYnVZNHJKaHd0QXVjYVpGWXZjZVI5QkZ3bFBpdldOT21tS3ljSWtNbkQ1RXRnLXo4d3JkRVZrTHdR?oc=5",
@@ -360,46 +680,6 @@
    "publisher": "Investment Guru India",
    "scope": "india",
    "ts": 1796379747000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTVUaXdVaDk1UHZJZHRJRjk5eDFRXzZmTXBhYVRLNS1ULXMzWl8xSmVZTXhLZGF3THE1elhwalB5b1VLSllTcm9fUmJlRDFZLUVMeHFhWXRlRG43dGhYSlMxZWtRRUloYkhEb3lRZjR5c1dQQ3N",
-   "title": "G-24 Chair 2027: Pakistan Projects Global Economic Leadership in Washington - Times of Islamabad",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTVUaXdVaDk1UHZJZHRJRjk5eDFRXzZmTXBhYVRLNS1ULXMzWl8xSmVZTXhLZGF3THE1elhwalB5b1VLSllTcm9fUmJlRDFZLUVMeHFhWXRlRG43dGhYSlMxZWtRRUloYkhEb3lRZjR5c1dQQ3NITlVPRGdsNmZEU0l4ejAtQlM1MEpjb0VXSjZGa3NSRC1JalJ3TFRkNWt1dlFCeUpGcDZFLUtNWGcyQ3VaS2ZXdw?oc=5",
-   "desc": "G-24 Chair 2027: Pakistan Projects Global Economic Leadership in Washington  Times of Islamabad",
-   "source": "IMF / World Bank",
-   "publisher": "Times of Islamabad",
-   "scope": "world",
-   "ts": 1796379702000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQMTRWTFFXd0pyNTcyaGNCZlIwRlJobHpiRHRpY3RKazM4Y2h4ZVVDNFBBS25sMEViTEtTdm5IZzhmUDg2bml2dHNsR181Y25iNFdvZ0lVOHV5cXRSbUZJWHRKajlIYUw1YW00Ykt3R043bTlsZ2I",
-   "title": "India's roaring growth story amid global weakness faces a 'silent killer' - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQMTRWTFFXd0pyNTcyaGNCZlIwRlJobHpiRHRpY3RKazM4Y2h4ZVVDNFBBS25sMEViTEtTdm5IZzhmUDg2bml2dHNsR181Y25iNFdvZ0lVOHV5cXRSbUZJWHRKajlIYUw1YW00Ykt3R043bTlsZ2IxWENYVkJSUDgyb1dSWkI3UWxEWDNKMVdtV3BiVFFzU2ttNE5UZ0ZjMmo5Y1lJUUlXaTVEWlpjUjZpa25DdlBMZ3EwVDRwMS1WcjJfZ2taYmJTM0hGMXhlakJXZnhYWVFMZ2FRZ2p6aFo3d2ZQN01LY2J1bnVMZ3ZQNmVuLTcwcHBIY0JRbk1Rb2ZpU0xnbEUwX2hsNE4yWVRPX0VhYlZMekczaU1uS3hKaktldmZSMEFhWDVJODVhNDJFUUpZOFh4MlYwYnk5aE5tVGlmZGJ3YmtKTk05RERtSEM3a2tBbFIyY2RLckwybmFqbXh4RHotTUw1bmRyby1UTldUaWNETm9VenY5MGJjQ2FlX3ViUnRzejRIdkZFN1NYRGY4S2VNZ3RpZ9IBnwNBVV95cUxPY01mOFZWc0paS3MybWFoaG92dGw5bnBLaFBYMkZ1UFQwX3B2NXEyUmtwalcxTnZscXM0RVdqZVdRQmFGclc2bmVVZjYyYXFTR0RxNEk0ODlYYV9vYmZfQ2RvWHdHUHZmMjJkOWRWcWhZZHhHMjB6WVE5dVRNZGxVVWdLRU4wT1RFNVZWNnlHYVBmcFBNWTNRUExCUFRUTVNPS0ViVVFzaTFOSkR2UGllYWFhRmgtYXp0UExxUGt0VmV0Wm0tR2hjNU1Lc0FaUlZxSmNfRDhhTndpVkRrZUtTakptX1BUQktjdmJ3SnI4M0ZHOC1kUi1qNmZ3TUI5R1dYQzhtS1dLM01HMU5LNWRnNV9ZLXpjSENIZUVLZHUxVThKU2ZYZDVmWEpQbGMyNkFEQjZxTXBQaFNKckFCOTVoaEZLYjlyT2FraTdTVXR6Q05tX1NBbTh6WUNGWmdOR0RzeENmelZGRVRGSnVhWEQzejZ2bkNtTUZucUdhc3NKTW5ZR081blVfdU5RRHlBX3dUcm91YUFxbWNnTEpQT25n?oc=5",
-   "desc": "India's roaring growth story amid global weakness faces a 'silent killer'  The Economic Times",
-   "source": "Indian Economy",
-   "publisher": "The Economic Times",
-   "scope": "india",
-   "ts": 1796379225000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdi1mZ1VNZmpwVWJwc1dvbjJEZmJfX0U5bHJReFByNUZDMVdQb2VhMUZpcEtoVVJJRnNVWW0wVk1LVS16eU1BVERpUHppNlFIM0xFMHNVYnNMeDh4VjJ6WGE0dlEtM3R2NXh2OUJqNlA2V0RBQkx",
-   "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdi1mZ1VNZmpwVWJwc1dvbjJEZmJfX0U5bHJReFByNUZDMVdQb2VhMUZpcEtoVVJJRnNVWW0wVk1LVS16eU1BVERpUHppNlFIM0xFMHNVYnNMeDh4VjJ6WGE0dlEtM3R2NXh2OUJqNlA2V0RBQkxoVnZZb3p2UFlpUkN1Tm96aHhlYzNhX01LTHlrLXVkWkxjX2pZcFpObEtXU1dtdHBtNDVLTmhweXdvWW1kcw?oc=5",
-   "desc": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path  Bloomberg.com",
-   "source": "US Fed",
-   "publisher": "Bloomberg.com",
-   "scope": "world",
-   "ts": 1796379120000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsdnljc21IeHQ5MGpHUWlrV292c2FCcDJtcXFNRHdBTUhpMmxRMUlHdk9od3cyTk5jQkgxYVY3eXV5dVNxellKazRZYzRXT044LXFKc3Q4dw?oc=5",
-   "title": "RBI hikes repo rate by 50 basis points to 6% to tame inflation,raises GDP growth forecast 7.5 % in FY 27 - Asia Insurance Post",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsdnljc21IeHQ5MGpHUWlrV292c2FCcDJtcXFNRHdBTUhpMmxRMUlHdk9od3cyTk5jQkgxYVY3eXV5dVNxellKazRZYzRXT044LXFKc3Q4dw?oc=5",
-   "desc": "RBI hikes repo rate by 50 basis points to 6% to tame inflation,raises GDP growth forecast 7.5 % in FY 27  Asia Insurance Post",
-   "source": "RBI",
-   "publisher": "Asia Insurance Post",
-   "scope": "india",
-   "ts": 1796379104000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZS05N0Z1VUxhSXVqMFRVczZLRHpVRUFEM0U2eGJfYVI0bnZpeHpvdGFsZmV4NkRCQ010WG1YY2pJdnFCSjlxV3hOcEVWNnVNQjVyNnZ5dzdqR3VNeURlcV9JVHhoZ3E5S3NpQ29mNnJMekFCeUx",
@@ -422,16 +702,6 @@
    "ts": 1796378509000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOd3dTRU5HOTdQYUQtTTI4WGNQN0I3Rnptc0ZVanpLU0xjdGJjWWliWjRfQzlfQmNRb2U2dXYyS1lHMm1PYjVDbTNkMkR2SGF3OVkwV3dzaG1LNXZBRlNFdnJwUzFibnhxWC1MNV9QWVlMNVVYVkJ",
-   "title": "The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News) - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOd3dTRU5HOTdQYUQtTTI4WGNQN0I3Rnptc0ZVanpLU0xjdGJjWWliWjRfQzlfQmNRb2U2dXYyS1lHMm1PYjVDbTNkMkR2SGF3OVkwV3dzaG1LNXZBRlNFdnJwUzFibnhxWC1MNV9QWVlMNVVYVkJfUVNYWkFsVk9iX0pudUhpdnVMU285MXo3UkFHTC04TFhERWl1TExkYkdUZFlZTS1oTE1OU1JsVEx4M1ROLWRTNkQ1SmFaQjdPaEZtVTlSU3RyMVdkekU3MFpuVzNuWXVMalhIQXNyYUp6VUFPakFJSl9qSXBic1RCeE9IcjhXdzdKQ01rc25XT0Z6VGNvMTRTMHI1Wnh6aWhkZkltRkNqXzQyVFItRklXS0dNQTFyT09uQ3laaWhNRmxfTWw4V1liSWpyd2c?oc=5",
-   "desc": "The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News)  The Globe and Mail",
-   "source": "US Fed",
-   "publisher": "The Globe and Mail",
-   "scope": "world",
-   "ts": 1796377858000
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQjNka25IcFQ0VG9fX0ZOMkhmVXdFbVNxSk9Ma09vNzA0VUx5dkpseVNySWxWNldGWmJzcF9HSFFHSzdBTXItV1Bqd09QaVc5dVU4akxvdW9xZnFDSElPak1sQmlKRlRkZGhaT2NkcDJwczJLOWN",
    "title": "Gold Falls 1.8% as Federal Reserve Rate Expectations Weigh on Prices Despite Weekly Gains - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQjNka25IcFQ0VG9fX0ZOMkhmVXdFbVNxSk9Ma09vNzA0VUx5dkpseVNySWxWNldGWmJzcF9HSFFHSzdBTXItV1Bqd09QaVc5dVU4akxvdW9xZnFDSElPak1sQmlKRlRkZGhaT2NkcDJwczJLOWNhQXZDd05ObjVEY2tqR1hOVnpJLWI0MTFDN0JZNk1GY0FJ?oc=5",
@@ -449,17 +719,7 @@
    "source": "RBI",
    "publisher": "Essar",
    "scope": "india",
-   "ts": 1796377407000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZ3JHM1pNTjNiN25fcVZyX2hFeFNtLVNBSTZkVTRVY2t4cmlIeVRYcEdleG9hNGNYbjdhVi1ubjdpbXJjNzBFR2RpN1diWmhpdVFDQ3FWVFRMYmtiMGQ1ek1QcHl5Rm5wcElZVDBydEREVmtYM29",
-   "title": "RBI December Monetary Policy: Real Estate Industry Reacts to 50 Basis Point Repo Rate Hike - The Realty Today",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZ3JHM1pNTjNiN25fcVZyX2hFeFNtLVNBSTZkVTRVY2t4cmlIeVRYcEdleG9hNGNYbjdhVi1ubjdpbXJjNzBFR2RpN1diWmhpdVFDQ3FWVFRMYmtiMGQ1ek1QcHl5Rm5wcElZVDBydEREVmtYM292R3NzX3JEWmRBLUNqTUJOaTdhQmxtYnUtaUtSMWVBME0wb3pqcEJkQ19UeXBBSVc5R3hUaG5hcmZ6OXNuNFhoUGZNNHkyRGwwc3RxcEFjT0RqOV81SzY5aGVrNEE?oc=5",
-   "desc": "RBI December Monetary Policy: Real Estate Industry Reacts to 50 Basis Point Repo Rate Hike  The Realty Today",
-   "source": "RBI",
-   "publisher": "The Realty Today",
-   "scope": "india",
-   "ts": 1796377356000
+   "ts": 1796377361000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV1dmQlVOV1Q2WHpXUGVVeVZkdHM4Y3FuSUNJcnRrc1BUMjNSbXVocHRKOVZxVXVlcmFnSkhES1ROeVRlbmhGTV9WWnc0WWNJTzMwbWJCa2Yybl9OZERYZlJRc1ZOTHJNcThtem9FYW1JbllDaG5",
@@ -469,17 +729,7 @@
    "source": "RBI",
    "publisher": "Business Standard",
    "scope": "india",
-   "ts": 1796376911000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaGJTMzZvYmp3TzY4OWF1Vi1UR3lGQVpsTzBTaGozSEU5bS1CbXYtMjhyOWozRDZseU5VLW9Vd2Jzd0J2REpjOW9NaUpmT3lRdWZiTjJjaC1OUC1EczIwNl9sYnhLN3A4b2cwU3JlR0hNdnJJX3J",
-   "title": "Tata Sons row: RBI lays out virtues of listing, says will enforce rules as per laid-out statutes - BusinessLine",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaGJTMzZvYmp3TzY4OWF1Vi1UR3lGQVpsTzBTaGozSEU5bS1CbXYtMjhyOWozRDZseU5VLW9Vd2Jzd0J2REpjOW9NaUpmT3lRdWZiTjJjaC1OUC1EczIwNl9sYnhLN3A4b2cwU3JlR0hNdnJJX3J6RlpNcEVRVlNtbDhqazdyTTY0ZldEUDEyVDI2aklERlh1NUhOUWh4MENIM2hvQTZHdUhxaDJMcTJIZXNESlNaUHZhZzNUZXJSUlhKQ0lkUUh6T0dOR0dMQVAzQmlNRkliWjRRejF4US1GU3FKcWFNazhqdXBMYVVLNzdIRlnSAfoBQVVfeXFMT1Zqc3NFMFNjeGVOb05lQjhmdFV3N25jOEFBYm5lU1dYZHdlc3J3aDJYcTNJazRmLVdWdVFZYlpoMHgyOGdkWlFNUnhxdi1ZTkNobTlwWXpOOHdtN3BYWV90OVFFdWlaVC0yODdDcERzU3NUNUJDS2pLTXJiLXJjVHF2aENmc3lmbWFEak5Bdkg4MVdVenhnYTBrRGxXaV9URzFPNVp3QTluUmY0Sk9yNDBiaVQ4QXIxS3VESGtmVkN5ZVdaZGc1YzRHdDhxYm9tSzZVUl95ZXJ6M1ljMUw5MWxYR2RLR2RYbVBzejRmQU9yOHBLWW1tcFVTdw?oc=5",
-   "desc": "Tata Sons row: RBI lays out virtues of listing, says will enforce rules as per laid-out statutes  BusinessLine",
-   "source": "RBI",
-   "publisher": "BusinessLine",
-   "scope": "india",
-   "ts": 1796376657000
+   "ts": 1796376920000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWlpTGNTbjAtMjNrdFI1Q1JaY1FYdTc3QmRZVzdGekh0ckZQY0lFdFJ2cU13N0tydWh3M2xSTEUwNWlvMjROYTJCc0I4RWNYXzhqdURuZ1ZwOV80RHN5eHFLdmRlMTNxaFhCZTBJTzRPWWp3N3Q",
@@ -512,16 +762,6 @@
    "ts": 1796374828000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY2NfNHNJb0Fhb3BWdzRGMFJlclhmTkZoRG1SSnhocS1EckFFOE0tVmpKUzk2aS1nSTZYRk91S0NOQTNESDZTSW5iTUdPd1R0aUxPeUJTS25FcDdfQ1B4QkVZbFQ1Q3d4bms4ZzNpZUZZa2U3cGh",
-   "title": "IMF suggests Pakistan adopt timely, flexible economic policies - samaa tv",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY2NfNHNJb0Fhb3BWdzRGMFJlclhmTkZoRG1SSnhocS1EckFFOE0tVmpKUzk2aS1nSTZYRk91S0NOQTNESDZTSW5iTUdPd1R0aUxPeUJTS25FcDdfQ1B4QkVZbFQ1Q3d4bms4ZzNpZUZZa2U3cGhmLTVTd0xObVB4bzI1a2dlaUx4V3VCVV96VkgtMXVzUHJ0Mw?oc=5",
-   "desc": "IMF suggests Pakistan adopt timely, flexible economic policies  samaa tv",
-   "source": "IMF / World Bank",
-   "publisher": "samaa tv",
-   "scope": "world",
-   "ts": 1796374714000
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONXQ0Z3B0OEdOWFhrVENXRThTVEt1RXZKOS1WcjZ0X2xIanNwUUFMY1FMWW1SRjBCSkdWRHlRWkljbXhBWGZIUGlmVElwSUFfYU9SS0RtaXhBaGRRSHpERUFYU0JjdExlLUJjR1pZaUQzR2ljMHh",
    "title": "RBI policy: A ₹50 lakh home loan could cost up to ₹11 lakh more in interest - Business Standard",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONXQ0Z3B0OEdOWFhrVENXRThTVEt1RXZKOS1WcjZ0X2xIanNwUUFMY1FMWW1SRjBCSkdWRHlRWkljbXhBWGZIUGlmVElwSUFfYU9SS0RtaXhBaGRRSHpERUFYU0JjdExlLUJjR1pZaUQzR2ljMHhVSlNnenZ6WFV6ZHBDT0hmUjJQbi02ZVhHNFEzUjlRdWsxd0J1bHh5VW03OTdWMGlIdlJVM01IY3ByZDN5Vk4tX01jN1VibkRJWnk3aWtuTDkyNGdNczR2YWJEVkMzNmJYX1ZyMGZ1RExKWlFta19kQdIB6wFBVV95cUxOM1YweHFMWmh3RDhYYk5pNHdoekZSenJGeDZMSEtydmNLVmdMcjl3V3JWbjdPRUhvV3k3NksyelRZelBOZWdUVXY1VTlvdXFYNUluN0Fid2V5LV9fdWZNYmxmN050VDBoRUtNUEtYbldPcV9oMHNNUlVQMDJ4TWFlbzQ3VkFYZTdaYUdydkJnYTJ4dE1hWEJXZHE0X2NNVDVKd1JjcEY5Z3NKcGRYckZrM016ZzdMS0J0X0VTWmF1SUIzeXNKM0x6akxmV0U5N0hOQkk5RU1fZVlrSTBjek02V1lRdndMdzAzdjVR?oc=5",
@@ -532,14 +772,14 @@
    "ts": 1796374630000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZW5lSlFKRlM2bmhpME5wd3JFV2RHRG1RN0hyMU9fVXlDajVMUFdOR2dOUVRNLWlhZTEwZmc1QTNjNzNvYUtwSFF6aFVxNWYzdC1HTVhWUUs5cDJpdERZeVZWeUtxM3pNekdadENSZnBnRTF5bDI",
-   "title": "OPINION | RBI’s monetary policy committee frontloads rate hikes with inflation breaching 6% mark - Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZW5lSlFKRlM2bmhpME5wd3JFV2RHRG1RN0hyMU9fVXlDajVMUFdOR2dOUVRNLWlhZTEwZmc1QTNjNzNvYUtwSFF6aFVxNWYzdC1HTVhWUUs5cDJpdERZeVZWeUtxM3pNekdadENSZnBnRTF5bDIzNl9ORjRJWklmLWpvSzY0NHdaNzZYWXB5cV92Y1Y1M0JpMEZGVjNRdXVXVjVEajdjWHlBek9IUUxDNXhuQlN3bGNPSUR1N1lZc1lybXBzYktILWttbzIxVUdXdlZwRmtpU1o?oc=5",
-   "desc": "OPINION | RBI’s monetary policy committee frontloads rate hikes with inflation breaching 6% mark  Moneycontrol.com",
-   "source": "RBI",
-   "publisher": "Moneycontrol.com",
-   "scope": "india",
-   "ts": 1796374538000
+   "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzE",
+   "title": "Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
+   "desc": "Fed holds interest rates steady as inflation hits 3-year high  ABC News - Breaking News, Latest News and Videos",
+   "source": "US Fed",
+   "publisher": "ABC News - Breaking News, Latest News and Videos",
+   "scope": "world",
+   "ts": 1796374494000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTQ4X2taajRyX3dEZ3RsLWhmOGlMdjI1S2R0S1o5ejJWMENlZ0szdkswUWhuUzNRVHN2XzdnZFVIM0dsZVVuNlZDdjkxSWtfSW91b2ZmbDFkMTVyRG1NWl9MbDdvMlVFdlloNXNIRHJ1em9yQjN",
@@ -552,14 +792,24 @@
    "ts": 1796374286000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdlh4WWsxTnp5UC02c2wtVVRuSllnaUNWNWZ0TjBiU0NvUU5rczAtLVptaHBuVktoOFhSTUp1VUhLc1pzemc4SkVlRDdmbHJGZ1FlRVZfd3FCalh0NG9WcWU4WDRMWmx4bklHdlhKMnlUdzg0SW5",
-   "title": "Indian Rupee trades choppy even as RBI delivers outsize rate hike - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdlh4WWsxTnp5UC02c2wtVVRuSllnaUNWNWZ0TjBiU0NvUU5rczAtLVptaHBuVktoOFhSTUp1VUhLc1pzemc4SkVlRDdmbHJGZ1FlRVZfd3FCalh0NG9WcWU4WDRMWmx4bklHdlhKMnlUdzg0SW5SVFhnWGN3Sk1SZ0ExWGlxVHZTbE9ZNms3QU1qRVNGeG81VU95RnZuLUN0WWU4em1RckNiRFJKOG16UmlGV2ZqT192TnVoS1QwR1JoTzA?oc=5",
-   "desc": "Indian Rupee trades choppy even as RBI delivers outsize rate hike  FXStreet",
+   "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRVVzOWRUTExHTmJOUFhzX0tmWDdhWm8ycVpaZ0FrR1FIMElpOHhua2gxWHdJWnpDRHRhVWowY0lUdk1BakVGMVlBZHpqR3BtamRiS1FXWUptWW5sdVp1MGFWQzFFanBhTUJVdWxicVRQN1ZZV3h",
+   "title": "Sensex falls, snaps 2-day rally as RBI policy stance, high crude prices dent sentiment - DD News",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRVVzOWRUTExHTmJOUFhzX0tmWDdhWm8ycVpaZ0FrR1FIMElpOHhua2gxWHdJWnpDRHRhVWowY0lUdk1BakVGMVlBZHpqR3BtamRiS1FXWUptWW5sdVp1MGFWQzFFanBhTUJVdWxicVRQN1ZZV3hKa2VLNHNvTExKMklwaTN3TWVjdWRHQ3hjRzVUSEhvSzk2UjI5LVRHX0JFOEs3d1Ewb2MwOWt2UHIw?oc=5",
+   "desc": "Sensex falls, snaps 2-day rally as RBI policy stance, high crude prices dent sentiment  DD News",
    "source": "RBI",
-   "publisher": "FXStreet",
+   "publisher": "DD News",
    "scope": "india",
-   "ts": 1796374225000
+   "ts": 1796374209000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSU1hdURUSWtCUEVrWFpXZzVRaTU1ajkwRFZ4QlNDTG5ZV01MckhLazJ4blNPQXhaenpMVnZtT1cxbzVZeVpEZVlINFIzRlphY1U0dEtLWFd2bjNLR3JSdWZvSC1LNmlwVnRONVBHckFFQmxLUkx",
+   "title": "SIDBI holds RRB conclave to expand co-lending for MSMEs in rural and semi-urban areas - DD News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSU1hdURUSWtCUEVrWFpXZzVRaTU1ajkwRFZ4QlNDTG5ZV01MckhLazJ4blNPQXhaenpMVnZtT1cxbzVZeVpEZVlINFIzRlphY1U0dEtLWFd2bjNLR3JSdWZvSC1LNmlwVnRONVBHckFFQmxLUkxpcktCb2RuMm9helc2SkFmVXA2TEZYamNqcVBHRXNiajVDS3p3SllJWHZFUHZaY0hBSW9tMkt3cGZtYg?oc=5",
+   "desc": "SIDBI holds RRB conclave to expand co-lending for MSMEs in rural and semi-urban areas  DD News",
+   "source": "SIDBI / MSME",
+   "publisher": "DD News",
+   "scope": "india",
+   "ts": 1796373883000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUHNueGp0RkFlM2xzaUtfTFpDeDJ2bjJzNmRjUGVHNnZSdEdyRUlpbC1WZEhVeDZVZ2IwNkM1c01tU3FsMV9UM3l5djU0S1dvbDZSLXI3bEVScjRuNm1MMnM5VU5oYk5fRlNuU2U2WEVnb19JaVN",
@@ -582,24 +832,14 @@
    "ts": 1796373242000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeWdrVEZhTHZEMVpHUUVzNzJpX1Q2UjljWlJONnYwWGpJeUx0UDlkU2EtQ3kzYUlpb2t4aFF2YWxhWWdYVHpEaFZIODZFc3NFOXJLTFE5OFpZRF9rSmg1Z3NaTk1JVjFzcW9kQzdObDh6SEV4cGx",
-   "title": "RBI allows limit-free corporate debt access for FPIs, NRIs, OCIs - ET Government",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeWdrVEZhTHZEMVpHUUVzNzJpX1Q2UjljWlJONnYwWGpJeUx0UDlkU2EtQ3kzYUlpb2t4aFF2YWxhWWdYVHpEaFZIODZFc3NFOXJLTFE5OFpZRF9rSmg1Z3NaTk1JVjFzcW9kQzdObDh6SEV4cGx6QktWcFdPMWJtZmtQRUZaek1paV9yOFVUNXFxbEJBSXpPT0Z6VFpoaDNlckVCeU1QSXBmekRxa3gzU2VuUWVYOEoxcUdZNThaQjRHeno5QWtpX0dOMmYtUdIB0wFBVV95cUxNR0tSMUliNk5NaUZacG5WUk9uTk5GQTBrSHJ4V282YzVBWWU4RGExYmVKbUxmQk9TOWFHajlaVElPWTNiUW15dUlUWG9IdFROeThLUVE3TlZRZTNyUTRFZTJScVJ6OEhqcDZmSWRURWhVX2t5OGJ6bzFoWE4zZVpLNkZsbGMxZjY0c1NUQTBOUjF1MXNrakhBVU5ScVhmUUNMOGF3amdvU0JoWXU3bDJBX1lfekc3OFlMV09taDc0aWk5Q1RMX204U01XaTlOS3JaRGVR?oc=5",
-   "desc": "RBI allows limit-free corporate debt access for FPIs, NRIs, OCIs  ET Government",
-   "source": "RBI",
-   "publisher": "ET Government",
-   "scope": "india",
-   "ts": 1796372920000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT0YzbTF6NjYtSWZHTXotUnU4SnBGd0FuVFFKcTVON3ItWl81Y3k1Q3pMSTFPZnVhaTY1ZUg2RE9zZzl5dmRsejdwb0RSYUZuZWh0Mnk0WDdpZENBTWxDcWNuQ0tsY0ZiQnJud1U1aFFZUkdaREh",
-   "title": "India's Retail, MSME Credit Seen at 16 Per Cent CAGR by FY30 - Construction World",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT0YzbTF6NjYtSWZHTXotUnU4SnBGd0FuVFFKcTVON3ItWl81Y3k1Q3pMSTFPZnVhaTY1ZUg2RE9zZzl5dmRsejdwb0RSYUZuZWh0Mnk0WDdpZENBTWxDcWNuQ0tsY0ZiQnJud1U1aFFZUkdaREhJeTk4LURIcV9Oc1c2aUdrVS1JWm5ZZ2duaEx2Y2ppSExFRDl6UzVWSWQzMHh4YmRkdW02RW5VMGNqV1NCcXl4ME9UdUYxZjlRZFBVdFlUeHV3NlAwRQ?oc=5",
-   "desc": "India's Retail, MSME Credit Seen at 16 Per Cent CAGR by FY30  Construction World",
+   "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMDRwZG93Qm4zMkNpR25WRExrUjU2enN5ckl1cWxXQjViSlFBVFN2TVNTb3ViLUNaZFdWWXJjdXl4ZVVBYVZDX0NQcmQ4ZW9ldXlMOW5SR2ZGa3JDY3ByOWpCT28zUUtYaE9DazBSMUZ5dmFUdzV",
+   "title": "247VC Secures SIDBI Anchor Commitment Under Startup India Fund of Funds 2.0 - Entrepreneur India",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMDRwZG93Qm4zMkNpR25WRExrUjU2enN5ckl1cWxXQjViSlFBVFN2TVNTb3ViLUNaZFdWWXJjdXl4ZVVBYVZDX0NQcmQ4ZW9ldXlMOW5SR2ZGa3JDY3ByOWpCT28zUUtYaE9DazBSMUZ5dmFUdzViODdUdkVzS1h1d2tvZGxnSVdxUi1ZZ2pWQ3NqZnNzMVpVenR5VUU4TzJ0SWFVVU1IY3VEc25adnhibWRJWElBRXBIQW9iWGNNS3VFNE9Ic3c?oc=5",
+   "desc": "247VC Secures SIDBI Anchor Commitment Under Startup India Fund of Funds 2.0  Entrepreneur India",
    "source": "SIDBI / MSME",
-   "publisher": "Construction World",
+   "publisher": "Entrepreneur India",
    "scope": "india",
-   "ts": 1796372506000
+   "ts": 1796372470000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUEpjclBVRE1obGpJaEpYd2Y2ZGRHVUMyTkFDLUNPRlZrcnh1TnVKQjBUTkFObURNbDM2SFBLbWdIWjVzYmJmWHFxbFlxcnQ5R015WjlhOEpaZDJSSHRRVnB1YTNtNThOSGI3NExoM2MteFVMVnB",
@@ -612,44 +852,14 @@
    "ts": 1796372100000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSXZIcWR3d0RvWk9JcVFaeEl0VTZZY3RLRUNrVGMwbkxraDhJclFyU25fMFZ4RVZiUTBhUnYwWWE4aVRtQ3lZV21fWDF6YU9DWXQ1MFRqVXVvX0lPWTNOdWVpeVVaUmo3c2RTSGJlN1Q2YW9uQkE",
-   "title": "IMF Warns Pakistan to Prepare for Economic Shocks - Bloom Pakistan",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSXZIcWR3d0RvWk9JcVFaeEl0VTZZY3RLRUNrVGMwbkxraDhJclFyU25fMFZ4RVZiUTBhUnYwWWE4aVRtQ3lZV21fWDF6YU9DWXQ1MFRqVXVvX0lPWTNOdWVpeVVaUmo3c2RTSGJlN1Q2YW9uQkE5ZmgxLUxZRGNSZXl3?oc=5",
-   "desc": "IMF Warns Pakistan to Prepare for Economic Shocks  Bloom Pakistan",
-   "source": "IMF / World Bank",
-   "publisher": "Bloom Pakistan",
-   "scope": "world",
-   "ts": 1796372018000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijAJBVV95cUxONjBCUFpBQ05MbGY4MElUdGtQMDBvMENJdkJaME5SZWNNRmdNSGI2cmV4eVB5UTlCLXFuWng2VFp1aWQ0S0N1MWo3bEY5ejk4d3FwR0oxZnpsOHlCTGZFY09lcGwzbjYtcW91N0psV1FKYVZ0S2t",
-   "title": "Deutsche Asset Mgmt Forecasts Fed to Hike Rates by 25 bps in Dec, Says Deteriorating Financial Conditions Complicate Outlook - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxONjBCUFpBQ05MbGY4MElUdGtQMDBvMENJdkJaME5SZWNNRmdNSGI2cmV4eVB5UTlCLXFuWng2VFp1aWQ0S0N1MWo3bEY5ejk4d3FwR0oxZnpsOHlCTGZFY09lcGwzbjYtcW91N0psV1FKYVZ0S2tJVWhiVVhJTXlROGN5RG1rZmVRRVBMUVl3b285WXAzakZuX1lxRGg5R3o2Y0hYdkRJa3VVVW9PZmozMWJkREVWX2xsS2hlU2dTRjBheU1GaXN5SVEwZVZNRzl3YUhLVWxmejR3TThzaHNCQVVuZTI1VE1HSEZ6QWlWOHJNWktndENaNVJiM3M3UzVDQzAzOEVmcHFXOUdE?oc=5",
-   "desc": "Deutsche Asset Mgmt Forecasts Fed to Hike Rates by 25 bps in Dec, Says Deteriorating Financial Conditions Complicate Outlook  TradingView",
-   "source": "US Fed",
-   "publisher": "TradingView",
-   "scope": "world",
-   "ts": 1796371880000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFJvY3lLcC1iNlBkVTRFcHBaWktyd0pJN1VYLWNCRTZPenJWZzlyaU9kbjdzemZnVUhwQlB3eV9sS1ZXZXdsdmNCczFwTW4wNFZ6T3dkZVllM2drQzVKQ2lwUkw4QnE0dmpZTGtzeGdvYWxVckg",
-   "title": "RBI Policy: Experts pick top 12 rate-sensitive ideas as RBI raises repo rate to 6%- Moneycontrol.com - LinkedIn",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFJvY3lLcC1iNlBkVTRFcHBaWktyd0pJN1VYLWNCRTZPenJWZzlyaU9kbjdzemZnVUhwQlB3eV9sS1ZXZXdsdmNCczFwTW4wNFZ6T3dkZVllM2drQzVKQ2lwUkw4QnE0dmpZTGtzeGdvYWxVckg2blJLbUZaNTVnU0tNM1dCODRjWEJKelZpYjlPV05xU090NTgyY28tSUZNa3JlRHltb24wS3JyLVYzOFRGRGFGdHlLYndwSHVIZ28?oc=5",
-   "desc": "RBI Policy: Experts pick top 12 rate-sensitive ideas as RBI raises repo rate to 6%- Moneycontrol.com  LinkedIn",
+   "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd1N4OF8xMVBCd2VrSTJsRWdRXzJKaDRzV3pYRS1LS0RZak1ZdjRoYS14U3FuQTFlVDBqNG5ISlJSdzR2TkZTQk9pa0RhYVg4cHVFVThXTXY0RWxQX0wzbEtuQS1QUXdQWEE5YXZkT3QyeF9QQWh",
+   "title": "Long RBI pause seen after swift action against inflation: Sujan Hajra - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd1N4OF8xMVBCd2VrSTJsRWdRXzJKaDRzV3pYRS1LS0RZak1ZdjRoYS14U3FuQTFlVDBqNG5ISlJSdzR2TkZTQk9pa0RhYVg4cHVFVThXTXY0RWxQX0wzbEtuQS1QUXdQWEE5YXZkT3QyeF9QQWhTQTZsOFhfTDhnRDFFeExmNDBHWHNncy1OSldwOFJLQUxTaUVLYlZWeDBPdmo3RmJhNi1TWEVBdHpRY3g0X0hQYVJ2WW5fczlEcnJIMUw3V3p4dnMxYmdtazFL0gHWAUFVX3lxTE5hZkNrVkZ6WTRYQko5akZiT1FmOEN2YmdnX2M5dmphRkdJWmFwY0gxVUJnRmJ3bXZla3BMYnJtc0lvZmFHdUNpSXVlMS1udE8ybzRLYjZSek9DTGgyWXBkZHVNR2Q5T2x5dWdwVldYUHJsRTVDNjQxQzlXamtidWltLXEyVmsyUEsxSFpkVkV5UmxfZkRtRngxRmFfSFVaZ0hBbHJjQlhOOGZJdW9WVUVteFVHSVE1T0ZCOHR5eFhKUmZuMXZCbzd2aGZsOWo5ckJaaUt5OVE?oc=5",
+   "desc": "Long RBI pause seen after swift action against inflation: Sujan Hajra  Business Standard",
    "source": "RBI",
-   "publisher": "LinkedIn",
+   "publisher": "Business Standard",
    "scope": "india",
-   "ts": 1796371220000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ",
-   "title": "India surprises with outsized hike, stays hawkish as inflation risks grow - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
-   "desc": "India surprises with outsized hike, stays hawkish as inflation risks grow  Reuters",
-   "source": "RBI",
-   "publisher": "Reuters",
-   "scope": "india",
-   "ts": 1796371124000
+   "ts": 1796371808000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlRpbC1FNEpGMHZIQXBLMi0tOHdPSmFpbDIxSUxvQlRFZWF2NTU3ZWl0ZmotUjhWbXhzR2Y1cGtTbk1RMXdRTC1heXhBT1Z2WTR0Qnl3bDU4ek1iZTZYbEQxR0hxTkloNkZ4bGpVNmxRZFZZemY",
@@ -660,16 +870,6 @@
    "publisher": "Reuters",
    "scope": "india",
    "ts": 1796370861000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON2kzSmZMN19YWHNMdDBIbmJhMVhnQzExMDllUWZDR3Rzd1dBU0dHQ1NYN2lFamlyVnhrdHQ1am9xVjNiTmx2ZndoUHNORTR4Q21hYW5XcmlWUUZzSDlaOHMtTlc2V2hjRzFoTFVHQkk3ejIwU2F",
-   "title": "India RBI chief reiterates aim to align call rate to key policy rate - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON2kzSmZMN19YWHNMdDBIbmJhMVhnQzExMDllUWZDR3Rzd1dBU0dHQ1NYN2lFamlyVnhrdHQ1am9xVjNiTmx2ZndoUHNORTR4Q21hYW5XcmlWUUZzSDlaOHMtTlc2V2hjRzFoTFVHQkk3ejIwU2F0ZDRFc3hMSjktR0VzRnFOMklBX1BJQzNNMERZTFdMSEFVWjV2a1I0R3BLYTdBc3NQdkx5UVRqZ3pMNGVNQ1ZaMm9mVS1tclFrdDFLNE1DRC05alNKWVJYUXBWYzVrMA?oc=5",
-   "desc": "India RBI chief reiterates aim to align call rate to key policy rate  TradingView",
-   "source": "RBI",
-   "publisher": "TradingView",
-   "scope": "india",
-   "ts": 1796370720000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcEJ3UTlXRlhWWkszRHM4YjNZaVpDaEtFaW9EYXNwRTEzMV9jM1lkWmdVeDd5X0M5VUR4czdVNVEzaV8tN3JTb2ZfQkM2YkZOa1Fhcms5bF9ibXdzT3B3Wi1peFZyeG5WU1dzUlZiSVdwaUV6UWt",
@@ -702,6 +902,16 @@
    "ts": 1796370444000
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOE84VGZKWHFmMmJsTThLM2VkNkNfSWJhVUJtM081cGU0aWpwUjZLVDNibnRPeUtlU3RRU1hESmJGUFBqNlA4N2NjWFVwY2dVTEFJaUxBaTZEMWF2UmpTbl9wam9pNWZBRG1YT1JjWHVVMW5URm0",
+   "title": "RBI's Rate Hike Shock: Home Loan, Fixed Deposits And Stocks Face A New Test - NDTV",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOE84VGZKWHFmMmJsTThLM2VkNkNfSWJhVUJtM081cGU0aWpwUjZLVDNibnRPeUtlU3RRU1hESmJGUFBqNlA4N2NjWFVwY2dVTEFJaUxBaTZEMWF2UmpTbl9wam9pNWZBRG1YT1JjWHVVMW5URm02VG1JcTBrcHM2b2tDR0pGXzFMNUZGZld5TzMxUF9oSjVQcXpqcUNlVEp0U3hvYTEzN1g4SXRqZWJXVlUyMUc0QWPSAb8BQVVfeXFMUHVzdHo0cmg1bVVOZ2liYm5qeFBkcHlpdkxGM2VOQ0MyNldoZ2U5WF9uTnR1Q0tpYmZXbk9yRFF1a3Nnam5XQWNjUXJXRUtBX3ktbTZaU0x1djBZUndkN2VySEhjbWdRWW1ybEVKR0k5cWcxUGJlS3ROU2U1Q25wcUc1LTBaeGJnSkJvTFoydmFXN1dacnI3RHlpaDUtRVlyY3pkdFVOT0d5Vi13akh1Yl9lbzVzMmFFMHhZMjdpTk0?oc=5",
+   "desc": "RBI's Rate Hike Shock: Home Loan, Fixed Deposits And Stocks Face A New Test  NDTV",
+   "source": "RBI",
+   "publisher": "NDTV",
+   "scope": "india",
+   "ts": 1796370416000
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPc0dnUnJvZzFpSmNKRUdFSnFKeUp6RG1JaVh1V2J3S2tzNEtOci1VcVZQWElBcERLQ2pPQUVuM0N4RkhQa3VGSTlqY2pWQ0JXZjJndU5Ma2ZlakRPV292QTZzTkNHWk94aDQtcDBEcWp1enEzRGl",
    "title": "Explainer: Why did Bank Nifty surge after the RBI policy? - CNBC TV18",
    "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPc0dnUnJvZzFpSmNKRUdFSnFKeUp6RG1JaVh1V2J3S2tzNEtOci1VcVZQWElBcERLQ2pPQUVuM0N4RkhQa3VGSTlqY2pWQ0JXZjJndU5Ma2ZlakRPV292QTZzTkNHWk94aDQtcDBEcWp1enEzRGlzZENaRk1ZUGJQTGx6YWQteDJNWWhoZ3RMM3ctcjBfczNpelgxc2RCbzNUUXZER2JzOURMSDR1UDhEMGFlM2hHbnVfVk9YQndJb1JUbFJFeEpMV0R5enlMLU5TOWtsTW5GWEpWTzdkTkZZYjdVNS1UaUR1dnVqa1NDeWtURVdJTDV0S1RRYk1aTV9ua2dkajFvWktmY0U4Q0xrUmVTak9sS25PNW9GTndqdmtlVW1oWXJKZkFLUHFzRjlQMTFJMtIBugJBVV95cUxPRlNqQ25CYVY4eE9LRWhIMVpnTDhSQ1NEbmdua3F5MzZOdDNqdGdnVlF2cjFON25FTFhaZGd4VXNXMkFmc0dmcEx6d2VuQ1owcVpSb2ZZbUpDVjBScVYyRmZyUzRGNEl4UUtReERHazhFdVVMNXl2SkVtaWdYc3kxR2l2LV8wVWhFdkFMS3hHaXQ4VlZLanNHOUlQT0dyTjRfbFpRNDVsWTJWMEFkM0M3WERHVU5JMlRXOElIdDd0R3VYMlY3ZEc5WnFaT0Z0NnZLT0VFd0hUdFhxdmVYYmYzUHU2aEs1U3pJcHBqZ21reXFNYTJZa2ZKNkJTZEFRU0JGTUhycFlBUjlaNE9MamppYVpZN0JDOGlrU2dITjRPWEY5UThCcFRGaGxoRHlRWUdGMlk5S05nN3pYQQ?oc=5",
@@ -710,6 +920,16 @@
    "publisher": "CNBC TV18",
    "scope": "india",
    "ts": 1796369357000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaF8zN2Z0OHZBbFlsak5fakRpclN5LTZ0blFPbTNLQzJoakwyeS1yQ1BidmM1MUdfYV94cWt5WjJZSkxEMnVkNUxVUjVpSzVQS3BTY0RnUmVuNU9DZklZSVBvVzkySVRadU5BeUljTTdGQnN1QlN",
+   "title": "RBI Policy December 2026: 10 Key Things Home Loan Borrowers And Investors Should Know - News18",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaF8zN2Z0OHZBbFlsak5fakRpclN5LTZ0blFPbTNLQzJoakwyeS1yQ1BidmM1MUdfYV94cWt5WjJZSkxEMnVkNUxVUjVpSzVQS3BTY0RnUmVuNU9DZklZSVBvVzkySVRadU5BeUljTTdGQnN1QlNWMk9WUllzT2wwMUlHTnZaRzV3WmFfTU8xV2JFUXpXN3Z3N1BlMV9SUGtZZzNEd2VYamRMQ0lUcS1vbW1ld1hvbUo5djNqTXpqQ2E3SlM0Qjl5dzM5T3BJZ3g1bVBBa9IB2gFBVV95cUxQSTdPVHVIZVFlNEU4NXNMMEQzbWtGTnc1NW5ReWpNUEczVFdTWkgweUs1X2NNTkoyUkIwQ0x4TFpmVTA4eWtHd0tlTEZjeHRMNTA0VU9rZUpTRDhkUGkxYzVOczRiQU8wVVFYRlJGSndNZFdRMHZWQXlDaTZOOUw4V29aNk5uR0hVbUNfT1dtOVVTMFVoMlJWM0RqbkhPRGxTTVpQWUdDeDUtZHl2MFFuNnIxblhWYVVraDJMTGE2VmlvZjJ0dVNnSmNKZDFPV0luNUdLQkR1anBqUQ?oc=5",
+   "desc": "RBI Policy December 2026: 10 Key Things Home Loan Borrowers And Investors Should Know  News18",
+   "source": "RBI",
+   "publisher": "News18",
+   "scope": "india",
+   "ts": 1796369303000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQWEd5OU1Bc0tXdDMwR1VtSDFPckt2VDBWR3JDaGh6T0pZdXlEU3JudHA0NVdvd29UTUJNWGlPdkE4ZU9sWmJVNlVsSHh3Y0tlRVdwZnh6RW1ENFJlZEt5YzBsNWQxLU9JWlFoc3d6aGRnSWFOOGw",
@@ -722,64 +942,14 @@
    "ts": 1796369249000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUGtndGkwWGlIUjFxQmU3OGJ2VUhHVVFmdVFhcE5samJFNjhlQlBRVFcxVWxTRzVYVnJuNWZrVmNSSVo0eTc3aGI4a2tQSDBrRmhJaHlJZy0xVDlDakV4bjZfQkd1UGM2OTZWZFlsZlE4TTI2cUl",
-   "title": "RBI MPC Meet Dec 2026: Date, Time, When & Where, Expectations & live details - BusinessLine",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUGtndGkwWGlIUjFxQmU3OGJ2VUhHVVFmdVFhcE5samJFNjhlQlBRVFcxVWxTRzVYVnJuNWZrVmNSSVo0eTc3aGI4a2tQSDBrRmhJaHlJZy0xVDlDakV4bjZfQkd1UGM2OTZWZFlsZlE4TTI2cUlYcEpoRUZnZnVtMGp6Rkd1Q2F5VldOdjdtcFZrY0pycEplcnl6Q204a3diOEhPYmhJSHNUdWpldGVXZ2E4eTBPMlFNdVJqNkk0Xy11QmhETy13REItT01EeEFRVVp2VDBWUdIB3gFBVV95cUxQcF8yTUtYSGRPZ05DTTdqMWFFX1d2enV1MlFlcmF4UmxXaDhKOEhic2E0cHBuUXN1ZTU0b2E3ajJ2emVudVJ6Q2RRRGI0ODBZc0s0V2Z3aEoybDMzZDkwWmVhVXZDSzdhODUwNmtJbmJPQ2lEVVBpdk9CZVNSZ1VCUUlrSkpXSUhfbDVmZnFVM0NYY0RTTWZzZGlTMTVKZjNsRHlkRjV4OUZzVE5sbTVBMENYS0FjeEZDdjVodkRyU3N0TGctTzZLczBybHZmeHVsdE1hYWFfUFNmZEc0d2c?oc=5",
-   "desc": "RBI MPC Meet Dec 2026: Date, Time, When & Where, Expectations & live details  BusinessLine",
+   "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVUtkYmFaMlhvdkZUeWhqOU9Rc2ZzRElES3l0QWJsNXJJLV9kNmItV0trZmpwUGRRVTNaNXZQVFRrS0Q4ZGlQUGNOeXBqWnpRT21feWsxLUxJS2RaTjZuZkp6YVBrc21qTFBHcTlLMk5qQlpncUU",
+   "title": "LIVE | Post Monetary Policy Press Conference by RBI Governor Shri Sanjay Malhotra - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVUtkYmFaMlhvdkZUeWhqOU9Rc2ZzRElES3l0QWJsNXJJLV9kNmItV0trZmpwUGRRVTNaNXZQVFRrS0Q4ZGlQUGNOeXBqWnpRT21feWsxLUxJS2RaTjZuZkp6YVBrc21qTFBHcTlLMk5qQlpncUUwOTBhTUxjTmZ1Yi1VZmJEOG9WaFFDajhQUDk1MlBVRE90VXl5OWUyMnZSV21NYm41UzhqMmN5QlVteWtzZFpQQnlDWTIyMnMzS21rYVNSUHJoNHNCcXBnQnRDTFUxZVU2b3pQYW9pZkFBQ0VfanZhU0hEM0hTN092OXE3Z9IB6wFBVV95cUxNakVlVXNoMVdQU0Mxd29fTnhwRlpoM05ldW5QNzBIS1pSbkJNcjNZYWNKZXFHYWZLRUMzbmZqb2hmZFdUMGVzSF9nM09Ma3NHaWxTeUlYSWVYeWh4NVAwM1JVZnljY1R3b2VqZl9JcFE1ZUFISUpHWC04eU1PdnU0cXBxZ3FLc0RIcmhGcjcxbWhlM1NZNzB6TXdMOGs5Qzg0VmF6UkcxV0IxSHRWMHRadVQ0V3VpeS1NUEhmX0ttdk5pNTlXU1d5WVBKdk8zQm1JZjZXcjlTYmxWd1VnLVp0cjVSSy0xaWMwXzVZ?oc=5",
+   "desc": "LIVE | Post Monetary Policy Press Conference by RBI Governor Shri Sanjay Malhotra  The Economic Times",
    "source": "RBI",
-   "publisher": "BusinessLine",
+   "publisher": "The Economic Times",
    "scope": "india",
-   "ts": 1796369145000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZGZ2TW84eWJPR3hJMVRRLW5RcWVrUW81bDduZzI0WGd1aGkxREdPa09KY1lDV19OVWszT2tXUlhLaE9TMmg0Rkc4YU15b2hTeGlieVljSEk4ZGZod2l5eVp3cm9CWUlyNzhnY0ozenNhZHduam1",
-   "title": "RBI Policy Meeting 2026: 10 positive signals, 6 risk factors outlined by Governor Sanjay Malhotra - Zee Business",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZGZ2TW84eWJPR3hJMVRRLW5RcWVrUW81bDduZzI0WGd1aGkxREdPa09KY1lDV19OVWszT2tXUlhLaE9TMmg0Rkc4YU15b2hTeGlieVljSEk4ZGZod2l5eVp3cm9CWUlyNzhnY0ozenNhZHduam1aa2FzaTFrOFlucEprdEM2YUYzNHZFa1dvUFYxbW9GYkh4bUxRTGtGUVFsOFZDYi10NnFWZ3lNNTdKMzh0ZkRnNFJ1cFNnM1RyWW5sa3hZQjBENTdLUjQtZjI3MC1DZXhfQQ?oc=5",
-   "desc": "RBI Policy Meeting 2026: 10 positive signals, 6 risk factors outlined by Governor Sanjay Malhotra  Zee Business",
-   "source": "RBI",
-   "publisher": "Zee Business",
-   "scope": "india",
-   "ts": 1796369048000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc3JTQ0JkdVpNMVlsZG1ucTFyaS1laGhTYUhhUGhseUdkX0g3UkNIVkNkTkdfNlN1Y3o5UEV1dkhmYTRCaWszRzR3QllmMUdJNXpBQTRDd0JQbVFQV3BYOUFHRVRfcW5PVndYSXVSdmdpVS1UYjF",
-   "title": "Highlights of the Reserve Bank's December 2026 monetary policy - Mathrubhumi English",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc3JTQ0JkdVpNMVlsZG1ucTFyaS1laGhTYUhhUGhseUdkX0g3UkNIVkNkTkdfNlN1Y3o5UEV1dkhmYTRCaWszRzR3QllmMUdJNXpBQTRDd0JQbVFQV3BYOUFHRVRfcW5PVndYSXVSdmdpVS1UYjFlS1UzZkVDMHNONVRvWngySXBMcFZ2LVJrbE9fLWJaeU9LTG5tbW9tNU52UXBFOWtXNWtac1ZoUllfcU1XZFrSAboBQVVfeXFMUF9MZXJINWktWV9PQXBOUGlYczA2QkkwVDRFcEhfZlR1NXM5SFh1V2pMM3Ewa1B1YWZSQ0Rsc1paN2ZCakVoRmR5TkwxanZ0VkdnVnpQTzJwWE1JLUxQaXNrUFpRNWlKSlYxQW1ELWdfU1hoSEZubnBxRTBITmVFZFZDMHhsVTJiSjlHZFpGNjlzNk9UMk1sV3RqTDAwU1BmcThQLVVwa3JTRGRNUW83aFVBWHRJNzR3aFhB?oc=5",
-   "desc": "Highlights of the Reserve Bank's December 2026 monetary policy  Mathrubhumi English",
-   "source": "RBI",
-   "publisher": "Mathrubhumi English",
-   "scope": "india",
-   "ts": 1796368812000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVNGYURMcDg4WTBfclNTdzZNT0xPN3NzNVUxR2VfemJQbHR0UjQwQ19RSWdHQk9GYUtjeHRZT1VkcE1sOVZWY3cyRHBLWFRON0I3c3c5VVVNNTZKR2owQjl4aGRYSjd4aDFyQjV1Skd0Y1F2QlB",
-   "title": "Fewer & smaller hikes ahead? What analysts expect from RBI in coming months - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVNGYURMcDg4WTBfclNTdzZNT0xPN3NzNVUxR2VfemJQbHR0UjQwQ19RSWdHQk9GYUtjeHRZT1VkcE1sOVZWY3cyRHBLWFRON0I3c3c5VVVNNTZKR2owQjl4aGRYSjd4aDFyQjV1Skd0Y1F2QlBUSkgxeVRsWldmWm51cGtVeTNEcHI5Yzl1NmNXdEtJMDh5NjZWMk9qOHVRU25fTk81d3Nud3Rqa0pmZFFXbEs2dzFoSTFUMUVMODZ5U1NPMnEwbWcxa0tOYW5NUjdTeDhB0gHbAUFVX3lxTFBsMjdtOXhYWVRPcGhZU2ZYejZwOE1MSC1Lc2tMV1llVEJaeU8weGwxVkZuOGNQc3Y3cnFjRXBDNjhCaEIzN0tIbnhZZFU1UEtIbldLREluT1BQYW16WHBrQ3RpSGdSLUVNUlAxUXVQNV84c2NxSDFQZ1NucGJxZWNpNnJGRDAzaERmSzNCaE1sN25JR2JfYUJsdm9tMmxmbXp5MVQ0U0hVc1dOVVRGZFNocjcxQUlJTDBKLWxMLXl3bWg2MHdiUThfc1RUWjJXaEEycURrbU00b3FOZw?oc=5",
-   "desc": "Fewer & smaller hikes ahead? What analysts expect from RBI in coming months  Business Standard",
-   "source": "RBI",
-   "publisher": "Business Standard",
-   "scope": "india",
-   "ts": 1796367493000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVURva1VtT3pwZUczT1ctUC1sRXQ1NUdDYnoxNFZSN0pJdGEyRTNwS3VJMkFKNG1xRllxdGtOZF92Z3Q5eHlUc2xlT2wxakFJZlRVR09URnh2MDNLejlGLUlJcjVWSGZCRWJZM3lJVXNQczFOLXR",
-   "title": "RBI eases investment norms for FPIs, simplifies access to Indian debt markets - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVURva1VtT3pwZUczT1ctUC1sRXQ1NUdDYnoxNFZSN0pJdGEyRTNwS3VJMkFKNG1xRllxdGtOZF92Z3Q5eHlUc2xlT2wxakFJZlRVR09URnh2MDNLejlGLUlJcjVWSGZCRWJZM3lJVXNQczFOLXRPYXRqanZUQk9HTFcwdDFDZWdhUTB2VTFPU1B3Q3poM2hjZzhhUUZ3NGxCWlppSGphNHBMejB5bktaZTBON0R1TU1oUkFOdmFNcEExVUl0UHZiMEFCVzZ1V1JLejlKaEln0gHcAUFVX3lxTE0tbnQtdGEzcUpqbVZkcHVISWNtTi1qNGh4bkJNdHVuTGpYWDVVTElwT09WWWFReXhDd2dGZmR6MkwwcERKQk1RaG9SeXlzV1pTbS1oMmhreVZiampydXlHWHlUdlc2YW5Ib0xWbmJEMy1RV2NNbkduNjRmRWpuNWh1WGVuanRKRWd5OFBUdThHTUIycnYycXB5MlJUYU1LZWlkd09OZ0ZXeWFnalNabFl5WUs2MFgzV0MtTzBYa0ZXQXJGVmRTYUdNbmhvcXg0RVVTQWlPQmVtY05OU3k?oc=5",
-   "desc": "RBI eases investment norms for FPIs, simplifies access to Indian debt markets  The Hindu",
-   "source": "RBI",
-   "publisher": "The Hindu",
-   "scope": "india",
-   "ts": 1796367098000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VcEk0YkJ1TjBoQVUwV0x1WGtCRE9RTjF4cFNyT1VMMGJDdzBwZ2xjdHBnN01qdVFrYXNLZnl3a3FqOGxFMGdYN3JHRU5xQTY4VTBjVjBMa1hZYlVsVGJwa2hRTm8yVXRRdUhoVmdRWS1idw?oc=5",
-   "title": "RBI’S Fussilade on Inflation - Open Magazine",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VcEk0YkJ1TjBoQVUwV0x1WGtCRE9RTjF4cFNyT1VMMGJDdzBwZ2xjdHBnN01qdVFrYXNLZnl3a3FqOGxFMGdYN3JHRU5xQTY4VTBjVjBMa1hZYlVsVGJwa2hRTm8yVXRRdUhoVmdRWS1idw?oc=5",
-   "desc": "RBI’S Fussilade on Inflation  Open Magazine",
-   "source": "RBI",
-   "publisher": "Open Magazine",
-   "scope": "india",
-   "ts": 1796366702000
+   "ts": 1796366940000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHdUVlBmTlFTVWRsT2VXWENfNmxxS3pSbDJmT2l3WXVTbVJWbEpYeVV1M0tzT2NXRmJvQ2FDN2RRdVNEX0lfZDhNU2Jzdms4bGVoN1RYejZuandjV3UtTFlod1hUY0FMaG1GOGdCcE93N2k4V0F",
@@ -790,16 +960,6 @@
    "publisher": "SME Futures",
    "scope": "india",
    "ts": 1796366560000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRThUdWMtNUpCRHRXZHFDMDJYWTFZSEhMNVB1N2dmTzR5X2NNNHhfbEk0OEhzcl9xQUJFN0VrSC10X0VnUzFGNlp0d3g1ZzdBTlZKRzZBM2pZZ1NvRnpyMlM3X3RFQTZWTEVKdE9JbHN3ZnFJZU9",
-   "title": "Stock Market cheers RBI policy decision; Sensex gains 800 points, Nifty Up 150 - Punjab Newsline",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRThUdWMtNUpCRHRXZHFDMDJYWTFZSEhMNVB1N2dmTzR5X2NNNHhfbEk0OEhzcl9xQUJFN0VrSC10X0VnUzFGNlp0d3g1ZzdBTlZKRzZBM2pZZ1NvRnpyMlM3X3RFQTZWTEVKdE9JbHN3ZnFJZU9vN1lsQ1hmYjdUYnhMMHdGSU1DRXYxeXJDZVlxNXVVemdhVUY0Sk9mZkE3djFZRmdrT0I0WlAx?oc=5",
-   "desc": "Stock Market cheers RBI policy decision; Sensex gains 800 points, Nifty Up 150  Punjab Newsline",
-   "source": "RBI",
-   "publisher": "Punjab Newsline",
-   "scope": "india",
-   "ts": 1796366410000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUlNhcXhRZHVfak1JcndqazhmbHVIZnBUcHE4U0tScVlOMEIzQXRDMDRZM1FIUmFxTTBDNW1VQXlJY0FKa2JvUUdzWGRDRlE4UzQ3ODNBempIOEZtcXlIeGpjQ0JSb2ZBU0lKMDMzelFGcXBlWWt",
@@ -822,14 +982,14 @@
    "ts": 1796365902000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYUctbk4tWC1ITlZkRG9JV2ZGNERhRFFWN0hwd0QxcUlvaV8zT0UxY09vM251aDJRNVhSQkRHTnBLVjdFVUZBSjdpZHNoNGxzUmpBTG9pcDEzeDFQRVY3eHMzTmdmbDEwdjRaeDhkUHdJVHpjOGI",
-   "title": "IMF Urges Pakistan to Adopt Proactive Policies to Tackle Global Economic Shocks - https://newsalert.com.pk/",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYUctbk4tWC1ITlZkRG9JV2ZGNERhRFFWN0hwd0QxcUlvaV8zT0UxY09vM251aDJRNVhSQkRHTnBLVjdFVUZBSjdpZHNoNGxzUmpBTG9pcDEzeDFQRVY3eHMzTmdmbDEwdjRaeDhkUHdJVHpjOGI0Nk5FYjZLdElRTk9BS0JYZE1rNWt4SA?oc=5",
-   "desc": "IMF Urges Pakistan to Adopt Proactive Policies to Tackle Global Economic Shocks  https://newsalert.com.pk/",
-   "source": "IMF / World Bank",
-   "publisher": "https://newsalert.com.pk/",
-   "scope": "world",
-   "ts": 1796365086000
+   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORmF3alpGNEhKYjNQV3RzNjlsOWNFanBDdE5lQnF0OFA3MVNDak0zczQ5bHJQaDNGbzctRkJhMDhsWTFZcEFlVndkVXZJY25mT2hlbmhOV0dMaEhiOG1RS2VXNnhMV3Z0ODBCU1M4eU5RTWFYY3p",
+   "title": "RBI raises repo rate by 50 basis points to 6% to contain rising inflation - News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORmF3alpGNEhKYjNQV3RzNjlsOWNFanBDdE5lQnF0OFA3MVNDak0zczQ5bHJQaDNGbzctRkJhMDhsWTFZcEFlVndkVXZJY25mT2hlbmhOV0dMaEhiOG1RS2VXNnhMV3Z0ODBCU1M4eU5RTWFYY3pxckh4Mk81MXBDQVBqbFgwa3ItbUF2SWhn?oc=5",
+   "desc": "RBI raises repo rate by 50 basis points to 6% to contain rising inflation  News On AIR",
+   "source": "RBI",
+   "publisher": "News On AIR",
+   "scope": "india",
+   "ts": 1796365735000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUVzcl9aeTJrakw5T282TzFaSnQwQk1yYjIza205MGNDLXBVbnU2dU5FaEVYTEU3MUVlUndzVjVsb2NrT3RiT2wyRXBMOTNzYUVXOG9WWHZqWWNTWWY0bFN0TGlsQ2drcnMwcktkYkJNTmdURFB",
@@ -842,16 +1002,6 @@
    "ts": 1796364630000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOGlPZnV3QkdsYk40enFLM3B0OU13dGIzWWJxQWRTWTR1UTV0QVNmQ25GdkpNdXZrQjJZY0lSb3RMYjU5TU5YNWJ2Rzh3RXVkVUtwRk5xLXhrSXdQOXNsVllwbEhSVHZiSUw2LUY4MUVrX1RiYjd",
-   "title": "Aurangzeb updates IMF leadership on Pakistan’s economic reforms ahead of key loan review - Daily Times",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOGlPZnV3QkdsYk40enFLM3B0OU13dGIzWWJxQWRTWTR1UTV0QVNmQ25GdkpNdXZrQjJZY0lSb3RMYjU5TU5YNWJ2Rzh3RXVkVUtwRk5xLXhrSXdQOXNsVllwbEhSVHZiSUw2LUY4MUVrX1RiYjdvYXNEaFRwdTdSMzI5cTZjVE1Kc2xhY0hYLXlIYjdZYzdfU1luckhpQWNRNjU2ZVE4czlrRWtueGsxakNFbWk2S3JMYldqRVFsRQ?oc=5",
-   "desc": "Aurangzeb updates IMF leadership on Pakistan’s economic reforms ahead of key loan review  Daily Times",
-   "source": "IMF / World Bank",
-   "publisher": "Daily Times",
-   "scope": "world",
-   "ts": 1796364622000
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWDNPNmRFU2RBenB3VHMxOXI4S281MEdfY2YwT0xaQy1za1J5RU9vc1IxdkJjNU9lUkUySlRPTFp4Wml4by1GU0lBV3hNTGNYQWpMTmVOWTlsZkZWRHNjSHpXa05JaDkxUDNNZEFSZnJldVA1d0t",
    "title": "RBI Hikes Repo Rate by 50 Basis Points: Key Highlights, Inflation and Home Loan EMI Impact - India Infoline",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWDNPNmRFU2RBenB3VHMxOXI4S281MEdfY2YwT0xaQy1za1J5RU9vc1IxdkJjNU9lUkUySlRPTFp4Wml4by1GU0lBV3hNTGNYQWpMTmVOWTlsZkZWRHNjSHpXa05JaDkxUDNNZEFSZnJldVA1d0tFRVM3MUt2OEZyZU5MdFZiTFBnSWJSWDBRT1o2VHQ0T2xMd3hXdHJXU2hQc250aGdiWW9KMGVoYTlvYU1DUnhaSU5QS1dSbDYwQ1VEQWc3aDhmSFhKaw?oc=5",
@@ -860,16 +1010,6 @@
    "publisher": "India Infoline",
    "scope": "india",
    "ts": 1796364409000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMF9TNUpnaVhYWWNXUC11YmljWlMtaWd1Y2Q5ZGdXekw1b3BacndOLTFXNnpGRzZlQXdhclRPeXlReWZNUkNrT3g0T2NWdTdoTjh0SVhYQlVjXzZVblR1RF9BcHlpd0czakJJUEhqQVQwUVNfYnQ",
-   "title": "Sensex, Nifty trade flat in early deals ahead of RBI MPC outcome - ETCFO.com",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMF9TNUpnaVhYWWNXUC11YmljWlMtaWd1Y2Q5ZGdXekw1b3BacndOLTFXNnpGRzZlQXdhclRPeXlReWZNUkNrT3g0T2NWdTdoTjh0SVhYQlVjXzZVblR1RF9BcHlpd0czakJJUEhqQVQwUVNfYnQ1WVVUOWVXa1A3SnhkRXlDV1lHcmdtOFJscTVna3dWaUp6RktMci1xVTQ2ZWYwZFB4NTJKZDRPYThMczdjQzljRWpjV3YxT0FlVElON2NaQ3J1Q1g1Sm1sSE5MZmpBeDZQeVlPRUQxdkhZWGF3Yi1jWHFpM1RnRXpSUkk5YnlZSEZr0gHAAUFVX3lxTE1pX2tpZFFjNzMzRThQeDg5dVQ1dUN5c3lyTlV4UmZKZS1UTkpIZ1V2Ym5KOUU1OTU5UlMxblMtNTN0QTFVS1VvaUVGWTNYV3BYM1VTbkdwNXJVMjFQMnA0cmEtT0lxaTFqVGtkQTdKc3kyTGhUUjAwTkJxd0lOZ3hFekR2TjNPaEJ0SFNnWGFGUlZWaXVsYkE5OHlDbldBSDY4NjZsSTJ1dy1vQll0V09PZW9hNVlweU56b3lJb1VDQQ?oc=5",
-   "desc": "Sensex, Nifty trade flat in early deals ahead of RBI MPC outcome  ETCFO.com",
-   "source": "RBI",
-   "publisher": "ETCFO.com",
-   "scope": "india",
-   "ts": 1796364325000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPWGJ3WGVJa3U5OXdYajVDQ1NPczdmbDZpVjVXRllHN0F3bzhpUjUweERzQ3hrdDYwQ3dBRDQ3LThSY2JPR1ltSExGUmp4UHpfbDhLdlZ3LUJTTkNQN29xWEYtQ3JPZlkxS0dIc1puQXFEbXZ4NTl",
@@ -892,16 +1032,6 @@
    "ts": 1796364073000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeVNWbDR6ZG5jSjVDR1pGMEdSX01NZHA2SzlZeHdYR2Q0cHJFVzc0azNVaFk3YXQ5YWdsT29ZSEQ5WUxsM1VMeExyMFMzUFgyc04wLUhXU2x3bXJfR1Y5R0RfM2lGOGJ0QXdVWVJZaFhNbml1ZV9",
-   "title": "IMF urges Pakistan to respond proactively to global economic shocks - Minute Mirror",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeVNWbDR6ZG5jSjVDR1pGMEdSX01NZHA2SzlZeHdYR2Q0cHJFVzc0azNVaFk3YXQ5YWdsT29ZSEQ5WUxsM1VMeExyMFMzUFgyc04wLUhXU2x3bXJfR1Y5R0RfM2lGOGJ0QXdVWVJZaFhNbml1ZV9mNGtHbXFoZ2FxZXdzODVmUW42V0cxcGR3?oc=5",
-   "desc": "IMF urges Pakistan to respond proactively to global economic shocks  Minute Mirror",
-   "source": "IMF / World Bank",
-   "publisher": "Minute Mirror",
-   "scope": "world",
-   "ts": 1796364037000
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbFRxRWo5a01MRWdwTDlxNGdSbmxKNlFkM201SHlOdlBSaWtJcUtudktwcFNuQmZzeW9BelhEbi15d01QNXVCaGJkNHNwWGRDSFBNRERwUk4zWVk3WHpoVmdVdGdCX3Y2aUlHS2NxMWlJNzhWUm5",
    "title": "RBI Repo Rate Hike to 6% Weighs on Realty and Auto Stocks as Several Heavyweights Trade Lower - Kotak Neo",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbFRxRWo5a01MRWdwTDlxNGdSbmxKNlFkM201SHlOdlBSaWtJcUtudktwcFNuQmZzeW9BelhEbi15d01QNXVCaGJkNHNwWGRDSFBNRERwUk4zWVk3WHpoVmdVdGdCX3Y2aUlHS2NxMWlJNzhWUm5nRTF1V3RkRUUtdkcwSnp0VVVOUV9QWlNYXzRKNlFkd2ppN0h3?oc=5",
@@ -920,16 +1050,6 @@
    "publisher": "DD News",
    "scope": "india",
    "ts": 1796363772000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVkdDV2FKam4wUFlhd1NwbnlLYzNHQ1pOMGJ2RGdveDZlZGFEN1pXMk8tS1NOcUNsakNlMVh4M01zUHJ5SmZNM1hrYl9MblExNWVMaXVnR0c3UFJYQlhISkNzajZueTNzOGdydjhvbUY0TFdRZlZ",
-   "title": "RBI Announces New Measures To Ease Foreign Investment Rules - Sarkaritel.com",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVkdDV2FKam4wUFlhd1NwbnlLYzNHQ1pOMGJ2RGdveDZlZGFEN1pXMk8tS1NOcUNsakNlMVh4M01zUHJ5SmZNM1hrYl9MblExNWVMaXVnR0c3UFJYQlhISkNzajZueTNzOGdydjhvbUY0TFdRZlZKbE1kMEo5ZGplS2lacEtmamFrWGpobHhB?oc=5",
-   "desc": "RBI Announces New Measures To Ease Foreign Investment Rules  Sarkaritel.com",
-   "source": "RBI",
-   "publisher": "Sarkaritel.com",
-   "scope": "india",
-   "ts": 1796363637000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaUNGakVvTEdEYWNxRWVESnFRS2lpamF3S1FjeE5JcGZwaDRvb2VZSTgtSUJvMlFpWUJoa3I5SjFvM2V2UURTVDZoQUFUYmFiREQtaDk4bTJBY0ExSlRjWU9PdHpHVGQ0Tzg5VG4ybDdwcGFDei1",
@@ -952,14 +1072,14 @@
    "ts": 1796363451000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUzc2UV9XNk54Ymo4VmRtTVNtZWd1a181WXBFTWRSVUV3T0NZVWtQOUxRcDlkTW42N1NwYl9FSnVMcHVMRmhMbXhSaFhRRkZOOGI3N0xvNGUzalJ4VDB6azgtQ2wtVUVIX2RlNWdFeFRFTklLLVp",
-   "title": "Sensex zooms 800 pts intraday despite 50-bps RBI hike: What boosted D-St? - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUzc2UV9XNk54Ymo4VmRtTVNtZWd1a181WXBFTWRSVUV3T0NZVWtQOUxRcDlkTW42N1NwYl9FSnVMcHVMRmhMbXhSaFhRRkZOOGI3N0xvNGUzalJ4VDB6azgtQ2wtVUVIX2RlNWdFeFRFTklLLVpJXy1xNFB0VVI5bG01bWxiVFZLSzZYOG1ubThzdnhjaG1EUUtJUG5HYTVaMFIwY25TWlhCV1RIVWI3cXpTV2ZmLXJGcXhUTHJEdEFLWUs0WTJuRmVlU2kzeUdEYllQSkhB0gHbAUFVX3lxTFAxUzhpQnVNT1RIM1VTTHczRnNYSTBCcGp3cDNmaFBUYkQ3alJZbzNyQVpDWnhUand2NkNxNUphYXBrMzRSNnhZdWpoOTlHWThGNnpNT1JXNTJhcFRCcExkVkd4Nk1QN0NIWGJPQld1RU1qS2lzeWN4TFpvYTByWVBxam44N2hQbWpYZ0NqTmRCQWgxMWtiZDRKZlBMRkhVakE5Y0d2NDkwcWlBQWFUV0xiTGpJU0ctV3RzZXBHTUdsVXJ2RWhOMHN5b29HenJvS2FFdFhwbFQ0aElBRQ?oc=5",
-   "desc": "Sensex zooms 800 pts intraday despite 50-bps RBI hike: What boosted D-St?  Business Standard",
+   "id": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcEhPVUM4RFlOemlXT185SHFEd01xUkVDbmZxV0tDQzJZT2dwS1BqcDJBMUthSTNEaDd6RFc5Y1psSHZkdlN4dUdtYjdnOWUzSEdZNmFWTWdzc0xJYjFINk9vRVhRWVBwUmg3WHlYcm5IcXpNZ1U",
+   "title": "RBI Governor Sanjay Malhotra announces next MPC meeting date; Dec 2026 policy review minutes to be published on Dec 18 - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcEhPVUM4RFlOemlXT185SHFEd01xUkVDbmZxV0tDQzJZT2dwS1BqcDJBMUthSTNEaDd6RFc5Y1psSHZkdlN4dUdtYjdnOWUzSEdZNmFWTWdzc0xJYjFINk9vRVhRWVBwUmg3WHlYcm5IcXpNZ1UwLTVxdF9PMEt4VE5PN1BCejlBT05LclNTRmI5V2xVeUt2aTFyWEVLTUpVdWhWTndwMkhaYWZGSnN6V3hHOURPZzU0TmhFQW9SbG94Vi1ra3owOUVvcThaVzMyRVJQNW84ZkQtSWNsVkMzVThKZndBZE9Nek1xWHpyT2xIT0xxM0poeEFFd05GMjjSAYQCQVVfeXFMTjBJVmRQeEVGT21aTHZvaVAxMWIxWUNmTVVTLVVYeUlaMkk0MkIwWWprT0lUX1hHVUFVZFo3VkxTZndfeVNYOERtWndVLUg1NHU0YVd2Tk56SUxVa2NoeTkxQTJ6V05WNy1kb19LYWQ3ZUFoUjBldXZXRDBQNm9uWXQ5OWUxdEdqSFNzMU5ncWVXS0I2dlFlSnVUMkk0MTlIYWkzRXUzVDVMREJBVlA5ZVVBdTgyT05CbEtObUJYN3dkRHRjSXY0czJnTXNueUR4RlB2d2ZORUpSNGFMNDNwQkNhUDNMQlg1RHpKUUVYNWJzaElXOExUMWpfREdkNmotUUQ3eGU?oc=5",
+   "desc": "RBI Governor Sanjay Malhotra announces next MPC meeting date; Dec 2026 policy review minutes to be published on Dec 18  Livemint",
    "source": "RBI",
-   "publisher": "Business Standard",
+   "publisher": "Livemint",
    "scope": "india",
-   "ts": 1796363329000
+   "ts": 1796363347000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTzBfQ0FoaFVYWGxvdFZnUnJ0NWZyZTNDOWs0TEs1ZXBVcTdTMGpwNl9ndXk3UWpQMHU0V3VieU56QnV6TERhLTNSNzN6SzZmSmtYZTNDVkRwU2FDRnBnbXRRb19fajlVaTlPU210OFpVeEowd3h",
@@ -969,7 +1089,7 @@
    "source": "Indian Economy",
    "publisher": "Business Standard",
    "scope": "india",
-   "ts": 1796363277000
+   "ts": 1796363274000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNZ3FxbnlTdHJvcXNMeFFVZDVlQU9ySk5PQ0NVTnRrZ1g5N0hXclNNOFJZVmVoZ3h6WVREbWZDZE1QMTlod2d2RVJtRG9KTXRjbFlJMURiOTZ6Y1dULXNCWDJwQzU2VDVQMlAzcElxUkVOTU5yNHR",
@@ -982,16 +1102,6 @@
    "ts": 1796363271000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU180cHlIVzRwRU9NdWNEWnMxNDNFWnpXc2wzbVJsM09MUmxKUGtyZ1JsSnhtcWlFZUV5b2ZIc2lybUY4YlVfZHp4WUkzdTVIUGJ5SHhNR0pWRWlRc01qczJ4Q3p1NVQzbzY0ZlFUWUwweGMzQ2I",
-   "title": "RBI Monetary Policy December 2026: Key Decisions on Interest Rates and Inflation - India News Network",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU180cHlIVzRwRU9NdWNEWnMxNDNFWnpXc2wzbVJsM09MUmxKUGtyZ1JsSnhtcWlFZUV5b2ZIc2lybUY4YlVfZHp4WUkzdTVIUGJ5SHhNR0pWRWlRc01qczJ4Q3p1NVQzbzY0ZlFUWUwweGMzQ2ItNS1UUi1vYXY5SENRWGlrU183Ym1NOTExZ2Y3V2t4YjhncUwwU2d2YjYyOEduX3pvLWdLQmFtckxDR0VhTTdDcmZy?oc=5",
-   "desc": "RBI Monetary Policy December 2026: Key Decisions on Interest Rates and Inflation  India News Network",
-   "source": "RBI",
-   "publisher": "India News Network",
-   "scope": "india",
-   "ts": 1796362976000
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeFBHT2w1Z1J1SVlLdUxLemlyMUR6ZDZmNF9YQXdiTEVYN01GSFVXVnM3UEdwYzBnLUNtYTRhUFNGSGtMeHZwc2Vjem5LWm91R2JnQW1SNG5WUTZsMm9XU0VMZGU2cWlqbEYxNGYwRnpoa1dSZEs",
    "title": "VIEW India raises policy rate by a surprise 50 bps as inflation risks grow - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeFBHT2w1Z1J1SVlLdUxLemlyMUR6ZDZmNF9YQXdiTEVYN01GSFVXVnM3UEdwYzBnLUNtYTRhUFNGSGtMeHZwc2Vjem5LWm91R2JnQW1SNG5WUTZsMm9XU0VMZGU2cWlqbEYxNGYwRnpoa1dSZEsyMGExT1RLc1ZvcWUzLVIzRlZhTWR4XzViX1g3TXFlRUhucTM4bUZTR0RNZVNBZ2gxM0kyT0J0Z0FQTjFGNTB2ejhP?oc=5",
@@ -1002,34 +1112,14 @@
    "ts": 1796362917000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMy00YU55Smt0U2RJbEREX04yVzc1LTRsVFZ6eHhfUUJJUUh3VmVlSkxUWVFmN1dKdGZ3R2s5Q2Q4OE5NbzR1NW1uMThDaUtzV2Fmd1FNbndpeFNXQ3U1YVYwTnE4a1FvTnhlcDhvWjFHNWY1Tkh",
-   "title": "Why RBI raised repo rate by 50 bps to 6% despite strong GDP growth - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMy00YU55Smt0U2RJbEREX04yVzc1LTRsVFZ6eHhfUUJJUUh3VmVlSkxUWVFmN1dKdGZ3R2s5Q2Q4OE5NbzR1NW1uMThDaUtzV2Fmd1FNbndpeFNXQ3U1YVYwTnE4a1FvTnhlcDhvWjFHNWY1TkhVa1R0d284VkpDdS00dnA5OVpOQjhZaGgxTjRJcTluUmtYQTBJTnluNjI1dXVLWWpyZXVoT3Eza2RnaFBMN0poQWxkZUlYTUJPRFhjZ2tCSUlpaUQ5WDFTb0R1VllVdUltVmxrU0FCRGtZb2xxUFNXajRUM2YzRF83eFNCd9IB9wFBVV95cUxQRkFFcDZPTE1nN19jRWxkMThiTlJEVHdQRi1CZVhFTFhoZy1hQWZRTk1RZGhfWm9MM2xJNFZzN0FYdm1wbHlpdVJPSm5CTlMybUJZUVJUR1liVDJQdjJmbkllSkVPZkhnMTFnRG1DX0hPMDZ3bzJwMHdlVkx0bFVlZVlJNW8tNnF1ZmFVR1R2LVd3QzYyandhWDhUZmJnaUxydDNBcjNvUXhKN1hFeUtOclBuXzNFb0wwV1lNMWYtYkEyVVdiUy13c3NkaURJaDE5U1FEdW1nZlI4UlMzZEVxLWhKWkx0cUM1bGlmX3Z6TGxPcG1rNUNN?oc=5",
-   "desc": "Why RBI raised repo rate by 50 bps to 6% despite strong GDP growth  The Economic Times",
-   "source": "Indian Economy",
-   "publisher": "The Economic Times",
-   "scope": "india",
-   "ts": 1796362630000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LMjFsT3RuMjAyXzFOeVJrVzEtUGVPM1paSm1wVGJjMkFNSW55c3NUNTI1Zm5yRF9meEFiSHdaNUFtUGozeUp2dWJEZDVVMFctbGtvcjJnaUdWdmZMNm91czB0S09vR2xZWDNZODJMZ3RYRDVYZmc",
-   "title": "Dollar Pushes to 20-Month High as Fed Rate Hike Bets Build; Yen Hovers Near 161 - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LMjFsT3RuMjAyXzFOeVJrVzEtUGVPM1paSm1wVGJjMkFNSW55c3NUNTI1Zm5yRF9meEFiSHdaNUFtUGozeUp2dWJEZDVVMFctbGtvcjJnaUdWdmZMNm91czB0S09vR2xZWDNZODJMZ3RYRDVYZmc?oc=5",
-   "desc": "Dollar Pushes to 20-Month High as Fed Rate Hike Bets Build; Yen Hovers Near 161  BigGo Finance",
-   "source": "US Fed",
-   "publisher": "BigGo Finance",
-   "scope": "world",
-   "ts": 1796362500000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjE1bktsb0F4RGF2clh5cGVJTzRkMDhTbjRycko0d0NXRVlLYW4tS2szNF84U0U1SjAxc2tIYmtLQjBuOWdBeXZzS21WbWZpOTFsNl9WbUtGWF9zUzZZU3lhSEFrNU40azVRdlZsRjVqa0RCdk9",
-   "title": "RBI raises interest rate to 6%: What it means for your EMIs, savings - The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjE1bktsb0F4RGF2clh5cGVJTzRkMDhTbjRycko0d0NXRVlLYW4tS2szNF84U0U1SjAxc2tIYmtLQjBuOWdBeXZzS21WbWZpOTFsNl9WbUtGWF9zUzZZU3lhSEFrNU40azVRdlZsRjVqa0RCdk9BWUxEYmRjaFpFV2l0Y0tFX25haExDV19hUmlyTXhtMXVEVnFXOE9HWmExbVVLcW93VVN1a21VdGJKMUtTVmF4czRzM2pLbTZHd9IBxgFBVV95cUxNU1ZLOXhCZC0yTmQwaUNjbHRiYkpCTFlwQVl3NFVsVzctSDVHTTNXVGJGQTQtdnFfOENXMzdZVjFzbzV0aVFtUUJvWm9vNV9oMWtaVlo1ZUp6Q1Y4OFl2UmduR05oZXN1TFFXX0N4NVdCdE82N0MzTmd4bnJnUEhZNUp5X2lQUEF3aTk0cHItMmVCSnlSVEVrZWtmbVp6eDJSTDM2bVJVQmZEYXlQQ0tlU0NYaDdhMG02c29FOVBXeXhHMTZ2R1E?oc=5",
-   "desc": "RBI raises interest rate to 6%: What it means for your EMIs, savings  The Indian Express",
+   "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ0UybzNOQVIwLUQ2a19WOHBLSXFNMEtOSjg4ME1WX3gwQ3EzZk1Xdkc0cXVXdThPMDlqcUxRZ055VVhkUHhqQUlNVWxtaktqTzFJZjVwdlBnQXhQOFpnTDNQQWlyR05Gd0E5bHkzRGhiYWJnMEp",
+   "title": "RBI Monetary Policy: Scale And Duration Of Rate Tightening Cycle Remain Uncertain, Says Governor Malhotra - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ0UybzNOQVIwLUQ2a19WOHBLSXFNMEtOSjg4ME1WX3gwQ3EzZk1Xdkc0cXVXdThPMDlqcUxRZ055VVhkUHhqQUlNVWxtaktqTzFJZjVwdlBnQXhQOFpnTDNQQWlyR05Gd0E5bHkzRGhiYWJnMEpoT3J5WVoyWlVSZzlBTmE0b1dvUjhibG1WUHR2aFRRUGdlRC1LZUlDMTdGTlhtX0xZbGFjQmtGWXV4cXpOMGJQTlJkT1hjSU9JX3BvTzJKZC1FNHZEOE9hSXY4eTRWcWN0cVpxODdNTzluOdIB6AFBVV95cUxOZEt1QXBwZUxsSnNUcE10WnE3SWRZZXdkMkMwRnhibUlZNUxDRmtLcHlMem5rUXYtSlptWFRGZFJhclVlNG82Mm1fcmZ2OUtDWHQ3bXlBbFZ5Tkw4b2MyUzZaZGkyQXFnREdHSlF0N3ZoZGJZb1E0QUw1SUZ3RVloYWJuWlY2ZmM2U1FFZFJQLWtGeDg0a0ZMbkVpcVp2VkZhc05xUlFIMEFNelJlUjA4a0w4V1ZNdTNOSjV3ZXpwdlhZM3JXTmwzYlgxT0ZYRG1QaU5pZlljSHB2bmNtaVdGNXhNMFRCOWF5?oc=5",
+   "desc": "RBI Monetary Policy: Scale And Duration Of Rate Tightening Cycle Remain Uncertain, Says Governor Malhotra  NDTV Profit",
    "source": "RBI",
-   "publisher": "The Indian Express",
+   "publisher": "NDTV Profit",
    "scope": "india",
-   "ts": 1796362444000
+   "ts": 1796362306000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPajFDSXVHRXZ1N3ROc094eFV0NUVPaDhTWUE1SFFDYjVpcXBKTXd6OEMtSjhzNndtSzdzcmN0X1FzaVRHUWV4Yy14SnVjNlJGSXNQenQzMHppdXEwbUl2cnozNkFubWVyVHFlOHpOM3BtNUQyU3h",
@@ -1053,9 +1143,9 @@
   },
   {
    "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWDJod2NmZzR1RWZlU0tjcjdlQUUzSVdCQVA2QXBpMno5RVFNTlF1bHY5TFZmd0FFeG9yUm5XRVVfR2dWNVB2Y3dkdkdVMGRQZW4tNTROWEl4NGEzQkdpV0RzaV9OQTRfVXMzQUY5aFVoRTNGWnp",
-   "title": "Reserve Bank of India MPC hikes repo rates by 50 basis points to 6% - The Hindu",
+   "title": "Loans to turn costlier as RBI raises repo rate to 6% - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWDJod2NmZzR1RWZlU0tjcjdlQUUzSVdCQVA2QXBpMno5RVFNTlF1bHY5TFZmd0FFeG9yUm5XRVVfR2dWNVB2Y3dkdkdVMGRQZW4tNTROWEl4NGEzQkdpV0RzaV9OQTRfVXMzQUY5aFVoRTNGWnpXVUEyUU1BbFNYZlp1MkRnQm96ek5NcFE5YnJhZG9RNko4NGlfNmpxME9fbGpiY3kxX0ZUWHlpSFHSAbQBQVVfeXFMTTk2N1p2MDc5ZEkya2Q4blV0T0JFbjZrT3ozM0dBbWI4ZVE5Uno3dXJmbDhCZVRLSEUwb3NXRlRRdjFnOEpZZFhwMExIcDlFZXgzRjVpbGoxQTBabXZ6NHkwRElQOE1kdUNobUowUTVvbkJmT3N3UjhfU3puaUphcGlWbnNjYXAzdV9Rb2YxRHJ2YlBzTmRuSFpSblBYanBRaGl2cV9fWTUzZWFWc29aMjVoSEdF?oc=5",
-   "desc": "Reserve Bank of India MPC hikes repo rates by 50 basis points to 6%  The Hindu",
+   "desc": "Loans to turn costlier as RBI raises repo rate to 6%  The Hindu",
    "source": "RBI",
    "publisher": "The Hindu",
    "scope": "india",
@@ -1082,36 +1172,6 @@
    "ts": 1796361240000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTXNBMGNhNHlCUDQtX0NtWmtXZ29kYm5nb29TYnUwb09Pc2tlQmhNSlo1UzE4Z0tfRU1qX3BkQ1haVHdJdFlGVldYY2dhMVRXWWJQZnBmYzlialA3cTRpbVh2Q3RjNDZQWnhBYWlELWlnRHhhNlN",
-   "title": "RBI Raises FY27 GDP Growth Forecast To 7.5% And CPI Inflation To 5.3% - Sahi",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTXNBMGNhNHlCUDQtX0NtWmtXZ29kYm5nb29TYnUwb09Pc2tlQmhNSlo1UzE4Z0tfRU1qX3BkQ1haVHdJdFlGVldYY2dhMVRXWWJQZnBmYzlialA3cTRpbVh2Q3RjNDZQWnhBYWlELWlnRHhhNlNfNHZBZzhCVnZUeUNHbFZTQ1BGazJWQ3B2bi15NVlnNm1URw?oc=5",
-   "desc": "RBI Raises FY27 GDP Growth Forecast To 7.5% And CPI Inflation To 5.3%  Sahi",
-   "source": "Indian Economy",
-   "publisher": "Sahi",
-   "scope": "india",
-   "ts": 1796361158000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLUNlbjRncmJoYmlpYzB3SE1HNW42ODlPNHQ5Tm5nU1ZuejhvUU5EQWxwWWVyZER5UDJUcnNzZHVLSUEzaTBvQmlJcEcwb0V4M0VtUzhtVHU4c1hGT3N6dVRnWXJYOWV6SlhOZkxLZ3RGUE9KaHV",
-   "title": "RBI hikes repo rate by 50 basis points to 6% to rein in inflation - PRESS Insider",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLUNlbjRncmJoYmlpYzB3SE1HNW42ODlPNHQ5Tm5nU1ZuejhvUU5EQWxwWWVyZER5UDJUcnNzZHVLSUEzaTBvQmlJcEcwb0V4M0VtUzhtVHU4c1hGT3N6dVRnWXJYOWV6SlhOZkxLZ3RGUE9KaHVFMnMxV1JpYU53T3NxOWhYTWhHalE?oc=5",
-   "desc": "RBI hikes repo rate by 50 basis points to 6% to rein in inflation  PRESS Insider",
-   "source": "RBI",
-   "publisher": "PRESS Insider",
-   "scope": "india",
-   "ts": 1796361020000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPX0ZCVlZrVzRYZjFwRjUyWGd4UlJnUmQzVXM2VEpiWmdsYWVRbW5QMlJWcHpzT1dZSUp3WDZTdUtjbVNtZlRPWHoxemx1WUZETm41aDhKQW0zaU96d3pOanBuS1pWaHd1OGFQZE9OZnYzWG5jSFJ",
-   "title": "Zee Business. . RBI Monetary Policy: Governor Sanjay Malhotra का Full Speech\n\nब्याज दरों में 0.50% की बढ़ोतरी\n\nFY27 में महंगाई का अनुमान 6% से ज्यादा\n\nFY27 GDP ग्रोथ अनुमान 7.1% से बढ़ाकर 7.5% किया\n\nMPC के 6 में से 5 सदस्य 0.50% दर बढ़ाने के पक्ष में\n\n#RBIPolicy #RepoRateHike #SanjayMalhotra #RBIGovernor #RepoRate #RBIMPC #InterestRates - Facebook",
-   "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPX0ZCVlZrVzRYZjFwRjUyWGd4UlJnUmQzVXM2VEpiWmdsYWVRbW5QMlJWcHpzT1dZSUp3WDZTdUtjbVNtZlRPWHoxemx1WUZETm41aDhKQW0zaU96d3pOanBuS1pWaHd1OGFQZE9OZnYzWG5jSFJReERMb0psaml5SHF5bmFmZ3p5Uk5HTG43SmUwM0UwM1BSQjVtQ0JlcFlRNm5NQ21ES3JMSGZ2ZEk4bklna21ZZXEta0U4enVncXFKbUxUWk5sU182bEh1eTlid09vV2YwOFRLZHZWM2VYUlIyVkhYNHE1QW5EVjBBazlBRTg4Y3Y0Ql91RjZneTFBWkpDaXpVd3dMTzhwR01KX3dPbWRKV3pOeXRta2cyc3hGZHpwUlVOYlhYM2NjeVZ3MEhXcWF2cXZBcUlLMzBJdE1SOHp5QTlBeGJwV1BOSW5jUDJTX3lYMUt4WUY0clZ3MmxfRHVYckZMOW1DaXNTMUkwZ212MFhlZDR3Q2FuMktCQQ?oc=5",
-   "desc": "Zee Business. . RBI Monetary Policy: Governor Sanjay Malhotra का Full Speech\n\nब्याज दरों में 0.50% की बढ़ोतरी\n\nFY27 में महंगाई का अनुमान 6% से ज्यादा\n\nFY27 GDP ग्रोथ अनुमान 7.1% से बढ़ाकर 7.5% किया\n\nMPC के 6 में से 5 सदस",
-   "source": "RBI",
-   "publisher": "Facebook",
-   "scope": "india",
-   "ts": 1796360921000
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUTc5SFJ0Z3hPQW1mcmtUZ09iSTNvd3BUaXRIcnM0RXU2X0l2WDhuRWpNWnpPSFFYWG5tek1ZU2Raam5UbEt6R0NReHM1ZGNBSkQyX1psQ1dKUzZZUHFtMFJZSHhUUTVmelRqVDVXY3p6aXJtNXR",
    "title": "RBI policy speech: What Governor Sanjay Malhotra said on rates, inflation and growth - CNBC TV18",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUTc5SFJ0Z3hPQW1mcmtUZ09iSTNvd3BUaXRIcnM0RXU2X0l2WDhuRWpNWnpPSFFYWG5tek1ZU2Raam5UbEt6R0NReHM1ZGNBSkQyX1psQ1dKUzZZUHFtMFJZSHhUUTVmelRqVDVXY3p6aXJtNXR5cE9UQ25aRDVUUjNqZC1YQnBTZlZiT2dqY3R1R2ZEVERQMVV3dVoxcWtQVmpCc0J1TVdlOGxEd21tQmJyMmROYVVSQllDcS1Na9IBxAFBVV95cUxOYW1sNUJqRXFjSmtHSVBnQ2dld19ycnNRZ2tORjJKQlhNOTBWTmwweXhaNkZGQ09kZGlDZDlLMURDeWdXWEoxaU9Tc0tQXzNpaHZKd0tMNDdKdUFONlh2OXNMRGNxdkRtLVpqV3pOTDFsY1lCV3BaU0dEQmdWU1BhZ1Y0eUtzZ01MNWlmbUp2NU95bEZtTlE2cERQNENpVEFxVTloR0xpdDlubGJVOTR2ck5OZ2taQmg3OXFhVnBZZDF5LWhu?oc=5",
@@ -1120,16 +1180,6 @@
    "publisher": "CNBC TV18",
    "scope": "india",
    "ts": 1796360866000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ1diQUdYbjN0WVRBNExpQVFtWXNEdGYwTU45ektkTmw5X1hWQmtKWElPNXgyUmZmaWk5TmkyOXhqa1FpMEFBZXR2QVRWQjZscVNlNm1hSDIydEtwdmtjTlFlcDRiQTVhTjFTU3pKaWczU1VsNXk",
-   "title": "U.S. dollar hits 21-month high as traders expect Fed rate hike - Ticker News",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ1diQUdYbjN0WVRBNExpQVFtWXNEdGYwTU45ektkTmw5X1hWQmtKWElPNXgyUmZmaWk5TmkyOXhqa1FpMEFBZXR2QVRWQjZscVNlNm1hSDIydEtwdmtjTlFlcDRiQTVhTjFTU3pKaWczU1VsNXk2LXdLTjhRc0NlNFdZVjhMV3RQYzlIRA?oc=5",
-   "desc": "U.S. dollar hits 21-month high as traders expect Fed rate hike  Ticker News",
-   "source": "US Fed",
-   "publisher": "Ticker News",
-   "scope": "world",
-   "ts": 1796360844000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV2FGYnJQZ1E0N0pEOXhhUjBuSzBqd25IOWp6RzZSVkpscFAxVlVRbGd5Z0h1eVV4N1Bpc3NFM0laTHhfTFlxWlJqdGFKN3VGYlNVWjhJTHplaTA4dVkxTUFJWTRYYk9sZ1U3TTVMbENDYlIxc3V",
@@ -1142,16 +1192,6 @@
    "ts": 1796360662000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxOcXRSQ0w1dHdlQnFDY1hLQlFObVNWVlVXNEtrdmZ3am1Ta2ZUdVd0bE1Ld1lvaVRnMWEyOGlqUzJma0NUZ1VLTTZ6bkhhWXZmb2ZPMUtsZVg5NVNtYXkzc2EycnZhQ2xIdjdqYWRCd09zR3ZINUl",
-   "title": "📢 RBI Monetary Policy \n\nQ3FY27 GDP अनुमान 6.9% से बढ़ाकर 7.5%\n\nQ4FY27 GDP अनुमान 6.8% से बढ़ाकर 7.1%\n\n#RBIPolicy #MonetaryPolicy #RepoRate #RBIMPC #InterestRates - Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxOcXRSQ0w1dHdlQnFDY1hLQlFObVNWVlVXNEtrdmZ3am1Ta2ZUdVd0bE1Ld1lvaVRnMWEyOGlqUzJma0NUZ1VLTTZ6bkhhWXZmb2ZPMUtsZVg5NVNtYXkzc2EycnZhQ2xIdjdqYWRCd09zR3ZINUl3NUw0TWlzZFFCWWZzWHBzQlVCbGpiYm9jV2JTd1ljTWs0bXBZelBRZGUzYzlrNmVRbzBqTmFIa3NZVzRnRU9zN29oSTVQLXIxcVNfZTBNT0Z6M1ZPeVZaZ2llRTZWcGl2a0piTDRqaTBzMkVPTFV4ZkZaSTIxcGZLUU9ySUpGWTdLN0FIRWVDVGxFZWE3QkhVUUg4VmRnTG5PUGdIQm9KZnpMSGtySXB0ZWNMSjR5NEVmN1F5LWtDVU4zVndsa0I1QXF3VGsxRjFJYzNIZG5CRDRNRnJqTTdDa0RKUU1hbUFqanc2VHgweW1UOUFGX0FnOHQzRGtCRzhuZXpILWptVWNodjFVc2xIelB1ZVdHRE9NRXJlVy1EdW5KMDVqTExzR2pXWjVNTDNGLThIRUVhV1lyY2JMS3FDYzh0VmNJcElrS0dwaC12cDhaRUU4UWFSMkN1dDluVVpjSHpyWmd6U2VoaERzTm03UzB5UQ?oc=5",
-   "desc": "📢 RBI Monetary Policy \n\nQ3FY27 GDP अनुमान 6.9% से बढ़ाकर 7.5%\n\nQ4FY27 GDP अनुमान 6.8% से बढ़ाकर 7.1%\n\n#RBIPolicy #MonetaryPolicy #RepoRate #RBIMPC #InterestRates  Facebook",
-   "source": "RBI",
-   "publisher": "Facebook",
-   "scope": "india",
-   "ts": 1796360639000
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSRlpxNkZfN2Z2UkUwdFVzZ2xqV1ZHMFRlRS1rWk9kNlExdWF5X3dRQ2czeFhrU2xwaWdmQXZVSldsalkzY0FMWmVfRFpRMlZLeWloRkRmZDJ6WEFUelpEM0dzeHRvWV83SExPVlp3?oc=5",
    "title": "Sensex, Nifty trade flat as investors await RBI policy decision - Telangana Today",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSRlpxNkZfN2Z2UkUwdFVzZ2xqV1ZHMFRlRS1rWk9kNlExdWF5X3dRQ2czeFhrU2xwaWdmQXZVSldsalkzY0FMWmVfRFpRMlZLeWloRkRmZDJ6WEFUelpEM0dzeHRvWV83SExPVlp3?oc=5",
@@ -1160,46 +1200,6 @@
    "publisher": "Telangana Today",
    "scope": "india",
    "ts": 1796360539000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMnZXNjlCNWhhZmk1MXI1ZmpfdTBrTEVIRldoazlGQ3BNeTJNXzZIeEltcXdOZm1raE1kbFVIMmVjcHVvbnpJQUxUbnlXVjFHTXd1M0FqTEZZTHpsRGtaamxIV1ZJcWl1QkhXR01pRURRRndETkl",
-   "title": "RBI raises repo rate by 50 bps to 6% as inflationary pressures intensify - The New Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMnZXNjlCNWhhZmk1MXI1ZmpfdTBrTEVIRldoazlGQ3BNeTJNXzZIeEltcXdOZm1raE1kbFVIMmVjcHVvbnpJQUxUbnlXVjFHTXd1M0FqTEZZTHpsRGtaamxIV1ZJcWl1QkhXR01pRURRRndETkljcnUtcGVKeTFfcWdIY1duVVdCemUyNjc3SEVRSm1lWkt0MURYQU1wdEpoMF9fVHVZNE5EUE1NN0pKbWhNN3JsOUJQUEdiMTF2MlVfRXfSAdABQVVfeXFMTlo4bkhScTJiUkNaYXB5OERHMlZYUXRSYlFqS3VVblJEaGN6OFZVQ19IM3otLXctbUVhSGRCdWt4bTZuY0R1aGpieWlDTmN5VVhMMUZoVmFVM3MxTEFHeXBqTUZqN3g5aUlKbzdPMnRQbXFqeXdPX3NaLTdFeEdCekpfcjVVT0JYY2ozQ09kczRzQmtnTnZIOUt3LS1NbVAzcnpxUDVGSk12OU1sMllLYW91SThwYmRVaWxxNmJhclJGSGJqbUdtVHpDanFsbFNmeg?oc=5",
-   "desc": "RBI raises repo rate by 50 bps to 6% as inflationary pressures intensify  The New Indian Express",
-   "source": "RBI",
-   "publisher": "The New Indian Express",
-   "scope": "india",
-   "ts": 1796360466000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUldWLUswaXV2RV8zTkJkUDc5TDBqTGlOQ1JrN0huQTJySjBPTld3Mm9leUI3NXNCeWg1aTNsTUVadW9uaVlCR2Uta1pQVGFrVVB1TXVpYjRnQS15SjhYbXVjbkY0RVUybHRvS0ZKUGFQdWZZVVh",
-   "title": "RBI raise the Repo Rate by 50 bps to 6.00% in December, vs. 5.75% expected - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUldWLUswaXV2RV8zTkJkUDc5TDBqTGlOQ1JrN0huQTJySjBPTld3Mm9leUI3NXNCeWg1aTNsTUVadW9uaVlCR2Uta1pQVGFrVVB1TXVpYjRnQS15SjhYbXVjbkY0RVUybHRvS0ZKUGFQdWZZVVhfWFdDSHNjSGgzZW1kWUFyd21DWXV2M0xCdV9Qbm1UbFJtV19Rc09McWxnT2RnMmtGQ2phVGU1UG1B?oc=5",
-   "desc": "RBI raise the Repo Rate by 50 bps to 6.00% in December, vs. 5.75% expected  FXStreet",
-   "source": "RBI",
-   "publisher": "FXStreet",
-   "scope": "india",
-   "ts": 1796360414000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNExMNnFOWkZXUG5CbFA3V0VJbGJLbFJfd0QxS1lnaDZ1MXZDV0l5UUVtU3A5NGs0VWRSTGU5UFhOdGtFUHVid3RNUEM1ajVXYmlfeW5NLUY1WW4xMjJ6S0RSanNRS19LUklGOGVEQjU3YXVFakd",
-   "title": "RBI MPC hikes repo rate by 50 bps to 6% in Dec policy, maintains calibrated tightening stance - bfsi.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNExMNnFOWkZXUG5CbFA3V0VJbGJLbFJfd0QxS1lnaDZ1MXZDV0l5UUVtU3A5NGs0VWRSTGU5UFhOdGtFUHVid3RNUEM1ajVXYmlfeW5NLUY1WW4xMjJ6S0RSanNRS19LUklGOGVEQjU3YXVFakdTM002b19HTWkwZmZqSnBrdVliLVJpNW9MaXZZOEV1S0JTYk5pS01ndmRhOU9zekduYU9YUkRhZ1dTWWJmNGFEc3hBRF9UeGJuZWJsekNFeVR2VS1abER4SmlsV0RiaGRRY1FkRjRnOHhoaGc1bVVuak3SAewBQVVfeXFMUGZCUjdBdnRmMDRoRksyV2luTHg0WUNsYk1OX01qQWtJajBJSkp2MmYtLVV2WmVOWUg0YkRxSDJsUl9udXhZMFR5OHZxNDNOd0hCNjh2WUR6WUM3aS04ZmhyQXZ0YTZrdUVITU5CcDJzV1o1aENDVVpzQ21DZU55V0V0d3dRdlVIdEFFX3dWdk51YndxMHJMbzBVbGx2SUFiZ3VRM3dZWXdqSXppU1hkNUYxamg3VXpHY1ducEZiVnBJY0VLdVNuTDRXbFg0dW5paVVNVnhCM3ZIRXpsTHZ0QkZhNjI5aU5nMWJQYzY?oc=5",
-   "desc": "RBI MPC hikes repo rate by 50 bps to 6% in Dec policy, maintains calibrated tightening stance  bfsi.economictimes.indiatimes.com",
-   "source": "RBI",
-   "publisher": "bfsi.economictimes.indiatimes.com",
-   "scope": "india",
-   "ts": 1796360192000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOWFhcXl0eVZJSWppdmZsX1YwSC0yUTJEcENyNGstTG1BM1JXaTA5bGtoV21YTVo5OHl4amNRQUtRSERzSnpnclpycW56aVVCelV0RlVkazBKNjZmc0pmbFNEeUQyTkRFLUhWejE0ZDFXbHJMQm5",
-   "title": "India VIX Rises 1.5% to 15.58 Ahead of RBI Policy - HDFC Sky",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOWFhcXl0eVZJSWppdmZsX1YwSC0yUTJEcENyNGstTG1BM1JXaTA5bGtoV21YTVo5OHl4amNRQUtRSERzSnpnclpycW56aVVCelV0RlVkazBKNjZmc0pmbFNEeUQyTkRFLUhWejE0ZDFXbHJMQm5lVEJzRVprbVAzTnNPZkF1NFpBUVIyd1dfWGpUd2lMY092cXJ3Wk5YVWs4YTVKWGFiMFZib18wai1URkFZS2ROb0F2LUdlNXJubw?oc=5",
-   "desc": "India VIX Rises 1.5% to 15.58 Ahead of RBI Policy  HDFC Sky",
-   "source": "RBI",
-   "publisher": "HDFC Sky",
-   "scope": "india",
-   "ts": 1796360129000
   }
  ]
 }
