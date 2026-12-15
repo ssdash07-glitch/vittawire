@@ -1,15 +1,685 @@
 {
- "updated": "2026-12-15T03:28:10.530486+00:00",
+ "updated": "2026-12-15T23:48:38.092042+00:00",
  "items": [
   {
-   "id": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQclp6UTJoekFzbF9fY2xRaUVMNlZacW1xdmFEc2Z4SmZFSnVlYkN6MjVhUE5BQ2Q0dE96amJCc0g1cmtVWUtMZU1MRU9UVjBmdjV2czZoWGVfVkV1QjVnLXlrdlBRckJjNy0zWE4yRDBpVnZrX1h",
+   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOem54TUFGb1lkZTBfdm5MTzZfb3N4Z2xNbm1Wb0d1Uk8yM2E2QmpkTkVEQnhNUlhGaFNldjlMSnJBNG9oTFA5dDVQa0pvWDlnREZSN1NORzExV3Q4NmZmM01zSmFjQ3NLN1RHcENDcFZtZTdfbG1",
+   "title": "Federal Reserve Vice Chair Williams stated that further interest rate hikes may be necessary next year, while JPMorgan lowered its S&P 500 target to 7,700 points. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOem54TUFGb1lkZTBfdm5MTzZfb3N4Z2xNbm1Wb0d1Uk8yM2E2QmpkTkVEQnhNUlhGaFNldjlMSnJBNG9oTFA5dDVQa0pvWDlnREZSN1NORzExV3Q4NmZmM01zSmFjQ3NLN1RHcENDcFZtZTdfbG1ZMmhxRzBGSWpJWjRiOTZsclNWTDBwYmFPM2h4WVNOeEptS2hURDJzN3Bmak5ZZHc5WTJkQ1doZFlBd2xhbw?oc=5",
+   "desc": "Federal Reserve Vice Chair Williams stated that further interest rate hikes may be necessary next year, while JPMorgan lowered its S&P 500 target to 7,700 points.  Moomoo",
+   "source": "US Fed",
+   "publisher": "Moomoo",
+   "scope": "world",
+   "ts": 1797374105000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdndoaFBVSWRnV1h2MFNGNlVialMycEtHSXYtbGFKdGNIOUMzZ1U5cWRTREF0djhFQ0ZqSXZub3BIU0FkZkJJa1ZjMHlCcnhWVjAyVVR0YzBLUC1MT210Z1VJMXNpSVJ5SkNkMDJDQjYtRDYwVGR",
+   "title": "US President Trump says the Fed should 'wise up' and lower interest rates, adds US should have lowest interest rates - Newsquawk",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdndoaFBVSWRnV1h2MFNGNlVialMycEtHSXYtbGFKdGNIOUMzZ1U5cWRTREF0djhFQ0ZqSXZub3BIU0FkZkJJa1ZjMHlCcnhWVjAyVVR0YzBLUC1MT210Z1VJMXNpSVJ5SkNkMDJDQjYtRDYwVGRGVXdpZ1dsWkxBZmdKVFM3aDluekE4UmMtcFJURGNDTEJuckRiOGhZeEZCMlYtNWZYM1RqYUdVSUd5cnJoakN3eDdqU3NLZGtpMHFSbXMwQ2ZYdFJWbk1FVEJKTzhwckZ1NTB5MWJ6N24yV1hNOA?oc=5",
+   "desc": "US President Trump says the Fed should 'wise up' and lower interest rates, adds US should have lowest interest rates  Newsquawk",
+   "source": "US Fed",
+   "publisher": "Newsquawk",
+   "scope": "world",
+   "ts": 1797373462000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU0dIc2lwdnZzOVJXMHVKRlI1ejN3aXZuSGI0VXprYTlLMDZkQ1FkN2djZVluckpzWGVRcjRvb1N2ZWNQOEEzV1lES0g4SUs2NzdwbkV4M3JoQTlWdjMycTV0NG1Cc1NSb2ZDRVJOX2RHVGtyY3Z",
+   "title": "New York Fed President Williams stated that the Federal Reserve needs to raise interest rates further to curb inflation. - 富途牛牛",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU0dIc2lwdnZzOVJXMHVKRlI1ejN3aXZuSGI0VXprYTlLMDZkQ1FkN2djZVluckpzWGVRcjRvb1N2ZWNQOEEzV1lES0g4SUs2NzdwbkV4M3JoQTlWdjMycTV0NG1Cc1NSb2ZDRVJOX2RHVGtyY3ZBRGNpT1FReXJvLWZPM0lUZTRaVWg4Nk5ZWGt3WXRkNnJqQTFxUGwtTDlvbWZRUXNtVk9VUQ?oc=5",
+   "desc": "New York Fed President Williams stated that the Federal Reserve needs to raise interest rates further to curb inflation.  富途牛牛",
+   "source": "US Fed",
+   "publisher": "富途牛牛",
+   "scope": "world",
+   "ts": 1797373353000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUHVNelo1UmRFOC1lSzJ2VG4ybU1hYUxnX3huX21KbDJLUENQMzBKN1VsMmNyb3RmT05jMmR0SDh3V1dKUmtGNlJiNlhJWjlIY0xkbVVoY2drWUNJaUJ3Uk1QZzhqUGotMXFRLUdYek00cUZ2NjZ",
+   "title": "New York Federal Reserve president forecasts more rate hikes in 2027 - The Hill",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUHVNelo1UmRFOC1lSzJ2VG4ybU1hYUxnX3huX21KbDJLUENQMzBKN1VsMmNyb3RmT05jMmR0SDh3V1dKUmtGNlJiNlhJWjlIY0xkbVVoY2drWUNJaUJ3Uk1QZzhqUGotMXFRLUdYek00cUZ2NjZMX2tPdGdKUVVOR21fLW7SAYoBQVVfeXFMTWRqeVlXb3h0T3IwejZvZ1ZjSG9aWXdHZkI0cElETlk2c1BsbUNXRGF2X28wbzBXdmp4WE0xdGtFWXBEVEdaNjdEcWlfNG9nelg1bUtkVF9TYXFMSlJPamthRHIyUGhlU19YeV83a3VfYUdpZ2pnS2NyVE1OSi1IWW5zWGtRUm5oM193?oc=5",
+   "desc": "New York Federal Reserve president forecasts more rate hikes in 2027  The Hill",
+   "source": "US Fed",
+   "publisher": "The Hill",
+   "scope": "world",
+   "ts": 1797368520000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcUhYakY3N096dzJvRnBjOWFZbTY0Q1dDTE5GSk5kaG11SGdWRkJZcmVDaGJtTHBCSEN6VEN3ZHcyOWl6QVFhVnpZVUVDaFpzeWl5aGE4aGpYNVNnMUd5SWV4c2tsSmxaWlllVGlBS3dGU3BRLVd",
+   "title": "NY Fed president says more tightening needed to curb inflation - Crain's New York Business",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcUhYakY3N096dzJvRnBjOWFZbTY0Q1dDTE5GSk5kaG11SGdWRkJZcmVDaGJtTHBCSEN6VEN3ZHcyOWl6QVFhVnpZVUVDaFpzeWl5aGE4aGpYNVNnMUd5SWV4c2tsSmxaWlllVGlBS3dGU3BRLVdKQ0Z4ZlZ0SmpoVGxycmJzVWQ3SFNNT2xB?oc=5",
+   "desc": "NY Fed president says more tightening needed to curb inflation  Crain's New York Business",
+   "source": "US Fed",
+   "publisher": "Crain's New York Business",
+   "scope": "world",
+   "ts": 1797367920000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEVqRnFqNDk3VHdQdGV4a2xwbTRLUmR2YzZxdzBTV2JyMkV5ZVpady1BdjRoZTVlZ3JDMjlWd2F1bkZ0RGRHblZKRHFod1MyY01zMnIwWVh5MWc0U0Z6alJWUGpxeHc4QjRuXzYxNUVSOTRMN0N",
+   "title": "Dollar hovers around one-year high ahead of central bank meetings - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEVqRnFqNDk3VHdQdGV4a2xwbTRLUmR2YzZxdzBTV2JyMkV5ZVpady1BdjRoZTVlZ3JDMjlWd2F1bkZ0RGRHblZKRHFod1MyY01zMnIwWVh5MWc0U0Z6alJWUGpxeHc4QjRuXzYxNUVSOTRMN0NPS2ZDai1Wdkl6LXZOM3NKWWI3cFRuRGNzOW5aZTEwblVUbkVzMUs5UmNneEVqOWFhQXV4SDdG?oc=5",
+   "desc": "Dollar hovers around one-year high ahead of central bank meetings  Reuters",
+   "source": "ECB / Europe",
+   "publisher": "Reuters",
+   "scope": "world",
+   "ts": 1797367222000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRGc3VTVpa1FCNk5tTlUxREl5ei02eW55bjd3d2FtVVZEakJldFN4UmdJUWt4dTk1QkQ3blY3aHVneUVKLUlKLWtPcHBZa3hBSjZydEt6MjlDY1BaYTBSZmtPMThvUjlJQUVWQXRNSFZwelJrYVg",
+   "title": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRGc3VTVpa1FCNk5tTlUxREl5ei02eW55bjd3d2FtVVZEakJldFN4UmdJUWt4dTk1QkQ3blY3aHVneUVKLUlKLWtPcHBZa3hBSjZydEt6MjlDY1BaYTBSZmtPMThvUjlJQUVWQXRNSFZwelJrYVg1X0xUTjc2YmkwTGViSENPOVJjV29SR1NTaDQ1WGxHMjJhMjlvRDdZUQ?oc=5",
+   "desc": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer.  Yahoo Finance",
+   "source": "US Fed",
+   "publisher": "Yahoo Finance",
+   "scope": "world",
+   "ts": 1797365102000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh",
+   "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+   "desc": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive  Reuters",
+   "source": "US Fed",
+   "publisher": "Reuters",
+   "scope": "world",
+   "ts": 1797362362000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcXI5T0NmQmtaNXNSeGxnS1hudUxiUGM0emhaX19GenRaY25ZVFJtX0pNWTZIS3kzeVhqY01ELVpLOF9zbWZCbnBKSkxjQ0tOZWFzQmNSYjNpWV9RSlpRM0FWZzBMdF9KUjBrN2FXWVdDSGV1ek1",
+   "title": "Shedding the IMF cloak - Economy - Al-Ahram Weekly - Ahram Online",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcXI5T0NmQmtaNXNSeGxnS1hudUxiUGM0emhaX19GenRaY25ZVFJtX0pNWTZIS3kzeVhqY01ELVpLOF9zbWZCbnBKSkxjQ0tOZWFzQmNSYjNpWV9RSlpRM0FWZzBMdF9KUjBrN2FXWVdDSGV1ek1xUnM0YmhnRG9wZGNrRXpHYXpnRkxDSXAyWUJVM05Sb29EaU5jekpyRjc1YThROWg4RUdEUQ?oc=5",
+   "desc": "Shedding the IMF cloak - Economy - Al-Ahram Weekly  Ahram Online",
+   "source": "IMF / World Bank",
+   "publisher": "Ahram Online",
+   "scope": "world",
+   "ts": 1797362333000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWkdfRGR5cVFpNWFOV1NYTUFqTHhnRWgzQ1NWaURtRm0xUWJJYXZOcm9vcHdTQW81TnQ1WmxMazBDcjY3QXA1S3pWeEtFSkhEM0NHd0tMQUtIWkZsVUlQaE54QnBwZWh6TGdLRkJEVXJHdlEzQ1R",
+   "title": "Sanjay Malhotra: The RBI governor rewriting India's monetary and regulatory playbook - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWkdfRGR5cVFpNWFOV1NYTUFqTHhnRWgzQ1NWaURtRm0xUWJJYXZOcm9vcHdTQW81TnQ1WmxMazBDcjY3QXA1S3pWeEtFSkhEM0NHd0tMQUtIWkZsVUlQaE54QnBwZWh6TGdLRkJEVXJHdlEzQ1RHeVpRc0g4RlhhZ2VQaHVCY2RRaV9BRk0zeHRWTzVrQjZBOUlLOVBzX3VENldMYlhJSkhUMmpNRUxwaWRtMFhSRExfelNPQ25kZjdCem5idTF1RktyTi1ZeWlTTTZhQzlkX0RNSU5pX05MZTl1clhGT0NlbTdRX0ZXTVBHX2V2cUdiUFJ6Z1dmQdIBgwJBVV95cUxNMlVRbUt6RWNUZmtzWVlBMnhZSFZyUzlBVEhfeXdveEdLX3d0VENlM0hhQTNnajRXRXVQUFdLbXV5bWctbGJZcXV4dzQtUFpoRDBfcThyTDc5ZjlPNkdrVlk3RDhZMVppc1NuQlBEdjdkY1NWTEFINEd2ZHJwa090b3lvejRRT1dzUFNld1VoSGp6ei1sVmhiQW5iaHhuNlFMUFpiVUdoM05USm5FS2hyc1B1Qi1tbFRmblF0bUtZRzhRMC1nTVpqdktkSHZoam1xa2xZOGZFTjQwWWtLcmlnbHk5aHZRYjNXMkx3d2dvTG9qYkNwNjl1LWJNekhVRWZJenVv?oc=5",
+   "desc": "Sanjay Malhotra: The RBI governor rewriting India's monetary and regulatory playbook  The Economic Times",
+   "source": "RBI",
+   "publisher": "The Economic Times",
+   "scope": "india",
+   "ts": 1797360426000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGFmaWZrSU1yclhiS0hxbWFEWmZYaE1VV0tsYl9aWjhTOU5PM1dLMWZNTGhaeFhBdUt2VUFoRHdwMW5kR3F6N3ZLeFJ1RkRKNDVYSmhfdW1mbVNDM0RwRHMwd1dMWVdxNDdmcXhWTndKRm5lTW5",
+   "title": "USD/JPY Eyes Resistance, GBP/USD Eyes Support - Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGFmaWZrSU1yclhiS0hxbWFEWmZYaE1VV0tsYl9aWjhTOU5PM1dLMWZNTGhaeFhBdUt2VUFoRHdwMW5kR3F6N3ZLeFJ1RkRKNDVYSmhfdW1mbVNDM0RwRHMwd1dMWVdxNDdmcXhWTndKRm5lTW5OWnBJTHpMeGYxVXNUMUtmOG9NVlRWVWhhNU5PcjhnNEE?oc=5",
+   "desc": "USD/JPY Eyes Resistance, GBP/USD Eyes Support  Forex.com",
+   "source": "ECB / Europe",
+   "publisher": "Forex.com",
+   "scope": "world",
+   "ts": 1797360426000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSTk3VmktX0ZkLXB6VndpNlNORHhGWEF1dkZDVmRTbjM0UklvVi01cTljTnU2NFAwWlpiZW1KM19RemlBZGh3OHNNM1BDZHBTTE9TMEVyRk9qcEpOT3Z6RVZHcndIU21LNEFieTlGME5RMExZS29",
+   "title": "Fed's Williams signals further rate hikes in 2027 - Breakingthenews.net",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSTk3VmktX0ZkLXB6VndpNlNORHhGWEF1dkZDVmRTbjM0UklvVi01cTljTnU2NFAwWlpiZW1KM19RemlBZGh3OHNNM1BDZHBTTE9TMEVyRk9qcEpOT3Z6RVZHcndIU21LNEFieTlGME5RMExZS29rR1RiMERXNnV0Nk1VdFBtS1dXVlJzR2RJUkNtZEg4X2pJeVh3?oc=5",
+   "desc": "Fed's Williams signals further rate hikes in 2027  Breakingthenews.net",
+   "source": "US Fed",
+   "publisher": "Breakingthenews.net",
+   "scope": "world",
+   "ts": 1797359460000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRnMzdnhkdVNmMDR5WmdNREdYM1dVdWVyOV9JeFZUSDJRZFpzMVh3T0VhRmhfcTVSYXZaR093alJBS0MyekRnelhjT1ByOUg2dXItdndOZjhORllMR1pSZVRPWDZScjV1QVBkd2hqN1Jvc2NFUGZ",
+   "title": "High Wholesale Inflation Despite RBI Rate Hikes: Why India's Economic Growth Isn't Reflecting Kitchen Reality - Dainik Jagran MP CG",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRnMzdnhkdVNmMDR5WmdNREdYM1dVdWVyOV9JeFZUSDJRZFpzMVh3T0VhRmhfcTVSYXZaR093alJBS0MyekRnelhjT1ByOUg2dXItdndOZjhORllMR1pSZVRPWDZScjV1QVBkd2hqN1Jvc2NFUGZKaVBlUGJHSkRSWFJTT0pSSkRr?oc=5",
+   "desc": "High Wholesale Inflation Despite RBI Rate Hikes: Why India's Economic Growth Isn't Reflecting Kitchen Reality  Dainik Jagran MP CG",
+   "source": "Indian Economy",
+   "publisher": "Dainik Jagran MP CG",
+   "scope": "india",
+   "ts": 1797359439000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWTJSQkZRVk9nSldkS0lqSHAxM0lqOVZHcjZkYmxac2tPT0lQaEl6eXVDZTBpWTVQUmN0N3ZQb0FzdDZfZG84T1YzVmV2dnN4cEZob1hSYm5Zekh0bGZoV1RrYXlBQmRfSVo4T2czTlFwWlVkYWN",
+   "title": "European Stocks Fall To Multi-Week Lows Ahead Of Central Bank Decisions - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWTJSQkZRVk9nSldkS0lqSHAxM0lqOVZHcjZkYmxac2tPT0lQaEl6eXVDZTBpWTVQUmN0N3ZQb0FzdDZfZG84T1YzVmV2dnN4cEZob1hSYm5Zekh0bGZoV1RrYXlBQmRfSVo4T2czTlFwWlVkYWN4eGg4OHdObnpCVlR0RkFxQ2p2TmM0VWM2ZThlNDFqNmpfS25YbTVDUQ?oc=5",
+   "desc": "European Stocks Fall To Multi-Week Lows Ahead Of Central Bank Decisions  Nasdaq",
+   "source": "ECB / Europe",
+   "publisher": "Nasdaq",
+   "scope": "world",
+   "ts": 1797359400000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04NXZfLTlEU3FzVzdkbWlVVmNQUm5EMUV0WW0tY2VCeW9pUTMxZ1RfUkQ3cThhLXBteEpzZ3ZwVkpQZUFValZ0ZWdIVmJZWGhleDRiRzRTUElZYWpDRmpwZHZJNlhXWGxSTmlrR2JBUGdzdVE0UHB",
+   "title": "New York Fed President Williams points to more rate hikes, cites AI's impact - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04NXZfLTlEU3FzVzdkbWlVVmNQUm5EMUV0WW0tY2VCeW9pUTMxZ1RfUkQ3cThhLXBteEpzZ3ZwVkpQZUFValZ0ZWdIVmJZWGhleDRiRzRTUElZYWpDRmpwZHZJNlhXWGxSTmlrR2JBUGdzdVE0UHBuOHNMSS3SAYIBQVVfeXFMTU55VnZRaDUwSzFPWXZRMUY0NVdzRmNjRi1iUEEyNlJJNU96NXNQcG1SZDZNRVV5X01ObTlTWElYcTRaQ3dLVGpSSXgtRXNlQTFfTDFCbTdYUThLU3Rhd2tLUXdRamhoM08xaUp1ZVdsbk9tV2cxNU1BV0I5aElLME94UQ?oc=5",
+   "desc": "New York Fed President Williams points to more rate hikes, cites AI's impact  CNBC",
+   "source": "US Fed",
+   "publisher": "CNBC",
+   "scope": "world",
+   "ts": 1797358505000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42ZGpjTERNdHlUdG1ZWXZldDREOWE4NFNHdmtPNm9ZMDM4SjI0cms4c1VGdEFjaDhOUnJhSmJVaHpva0V4X28xZDR4UnhMMlJCYVRkTUVSMzVOMnVCclpUaUJXaTVqaXM?oc=5",
+   "title": "News by CNBC TV18 on TradingView, 2026-12-15 — cnbctv:d652ad329094b:0 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42ZGpjTERNdHlUdG1ZWXZldDREOWE4NFNHdmtPNm9ZMDM4SjI0cms4c1VGdEFjaDhOUnJhSmJVaHpva0V4X28xZDR4UnhMMlJCYVRkTUVSMzVOMnVCclpUaUJXaTVqaXM?oc=5",
+   "desc": "News by CNBC TV18 on TradingView, 2026-12-15 — cnbctv:d652ad329094b:0  TradingView",
+   "source": "SEBI",
+   "publisher": "TradingView",
+   "scope": "india",
+   "ts": 1797354994000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVkhteVZjc1dIQWozcHVVZGxTb1N0U0N3LVljQ2hsV2RRRlI1S29fTFF2aVE5RHJmR1c4emJ0R3NNbmlZeHFjWWQwdmZ1WjJFR2tkSnhTc3BRVm5oS3lVQzFjZkF4Rk9jdHRsZ3BzMU9RX0RsRHR",
+   "title": "European stocks drop 1.2% as banks and oil majors slide before rate hikes - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVkhteVZjc1dIQWozcHVVZGxTb1N0U0N3LVljQ2hsV2RRRlI1S29fTFF2aVE5RHJmR1c4emJ0R3NNbmlZeHFjWWQwdmZ1WjJFR2tkSnhTc3BRVm5oS3lVQzFjZkF4Rk9jdHRsZ3BzMU9RX0RsRHRXYllyVGMzMC1oUHJFWm9hUE0yaGgyMEQzQmptSkNfaXFvcQ?oc=5",
+   "desc": "European stocks drop 1.2% as banks and oil majors slide before rate hikes  MLQ.ai",
+   "source": "ECB / Europe",
+   "publisher": "MLQ.ai",
+   "scope": "world",
+   "ts": 1797353760000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ2hpd2RmZkZtZS1iNFVpbXlVWXI5Zmh2Z0FVcVBXVWxMZXl5U01PM1hqM1RoYm9YTVJaODE1RGg1NFlVYTVmWDB5NWQ0YjBLbEx1YUpmMnFIVWt6MEk1RG5BV0dPcjF2NVBBeVJNZGdrTWlkblp",
+   "title": "Europe closes lower with central banks in focus - Breakingthenews.net",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ2hpd2RmZkZtZS1iNFVpbXlVWXI5Zmh2Z0FVcVBXVWxMZXl5U01PM1hqM1RoYm9YTVJaODE1RGg1NFlVYTVmWDB5NWQ0YjBLbEx1YUpmMnFIVWt6MEk1RG5BV0dPcjF2NVBBeVJNZGdrTWlkblpXdlR3a0V0czNPN2NlVXl5UFZpdENaWnpvcFZ4SXF5MWJj?oc=5",
+   "desc": "Europe closes lower with central banks in focus  Breakingthenews.net",
+   "source": "ECB / Europe",
+   "publisher": "Breakingthenews.net",
+   "scope": "world",
+   "ts": 1797352560000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTVpwSVZFMlR1UVZUUWtGa1piQXlubnc1UXl4VlZlU1NlY3c3TTdoR3RvYzNmMFY5QnFlRDY4SEtMNXFVT0twZ3pnVUNHLU8tWkxvV3owVGlHSTFsRXVlOHhkVFZ4RG9OU1JKa084a3BoUWFIdHJ",
+   "title": "US Stock Market Faces the Prospect of 4.5% Fed Interest Rates in January - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTVpwSVZFMlR1UVZUUWtGa1piQXlubnc1UXl4VlZlU1NlY3c3TTdoR3RvYzNmMFY5QnFlRDY4SEtMNXFVT0twZ3pnVUNHLU8tWkxvV3owVGlHSTFsRXVlOHhkVFZ4RG9OU1JKa084a3BoUWFIdHJmb1JINm5Ma1JXWTJMQkJFMFF6eWdsMDE4Nlk2TDU5NEE0MnhISnNwMGE5?oc=5",
+   "desc": "US Stock Market Faces the Prospect of 4.5% Fed Interest Rates in January  Coinpaper",
+   "source": "US Fed",
+   "publisher": "Coinpaper",
+   "scope": "world",
+   "ts": 1797351970000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaTdpY28tRFhMcTBkWTlDRzdVT0Rxdy1FM0E4QTF3WDZNOEhiZTQta0dSU1otWExjYkw3VGY3eUNTNGFqUjhNOHJ6dlYtTkdsTTdvbUNHVEQwa3JqVmlMTmJrR05HWUNtT1g1em01X0VnU1FGMGp",
+   "title": "SEBI Rationalises Remuneration Disclosure Norms For Mutual Funds' Executives - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaTdpY28tRFhMcTBkWTlDRzdVT0Rxdy1FM0E4QTF3WDZNOEhiZTQta0dSU1otWExjYkw3VGY3eUNTNGFqUjhNOHJ6dlYtTkdsTTdvbUNHVEQwa3JqVmlMTmJrR05HWUNtT1g1em01X0VnU1FGMGpEbThvVVhNX0xGWGpWdzV1am5mb01mZzdRX1R5UXJoX0RFUWpSSTRJVE56XzhHZXZ2RVJ0V1FfZmM2dERzTmlNWHoxb19r0gHDAUFVX3lxTE4yMWxZenBFUjgzYUtGS1oyRGh4elRVRVBpQ2FXMnZFc2ZQRmx2N2pQOU1Gb1VhTjFrUnI2TmxXcTlzYlVkTVdwaTdpOG1aa0dBUzdWTFpoemU4ZkIydkwwM0s1OXF1WW9OM1BReDdzV3hmWWZBNDFLa2xoak43cFp4X252QmZaX0JwSU4xNWVrQUthYkwxRmtuckxyai10VEVVV1J2QTRmZnJ0RjJ3TVdsVW5wbk1zMExUT2ZCSzJVbjlMWQ?oc=5",
+   "desc": "SEBI Rationalises Remuneration Disclosure Norms For Mutual Funds' Executives  NDTV Profit",
+   "source": "SEBI",
+   "publisher": "NDTV Profit",
+   "scope": "india",
+   "ts": 1797348762000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ha2g5VERQQzBaakRxX001X19PdE05M2l4cmVQQXlhY2VKOE5mU0NzVHJsQlRwcENjRFdHWVFYRU5Gc1Q1S2hwdmF6ekxHdzFxYWVKVk5rM1k?oc=5",
+   "title": "Will the RBI Cut Rates? Six 2026 Decisions, Zero Cuts - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ha2g5VERQQzBaakRxX001X19PdE05M2l4cmVQQXlhY2VKOE5mU0NzVHJsQlRwcENjRFdHWVFYRU5Gc1Q1S2hwdmF6ekxHdzFxYWVKVk5rM1k?oc=5",
+   "desc": "Will the RBI Cut Rates? Six 2026 Decisions, Zero Cuts  Phemex",
+   "source": "RBI",
+   "publisher": "Phemex",
+   "scope": "india",
+   "ts": 1797348646000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLUJMT0tLbDQxSDU3djJaM2FhclI5c0FaRGdDSHdta2NQcTN4eVRKYkhWWUl4eDMtTDN4QWN1dXpGb1pBMzhodnRrVWI4LXU3MW5uS2JxRWxobU5Ma29BVTU2UzNTcWNLcFI2YUJNQ1pRc1hiNWU",
+   "title": "Stocks Climb as Oracle Earnings Boost Market Sentiment - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLUJMT0tLbDQxSDU3djJaM2FhclI5c0FaRGdDSHdta2NQcTN4eVRKYkhWWUl4eDMtTDN4QWN1dXpGb1pBMzhodnRrVWI4LXU3MW5uS2JxRWxobU5Ma29BVTU2UzNTcWNLcFI2YUJNQ1pRc1hiNWU1c1NXcWgtRklSQzd4SmtFSmZia0prMXZuaC1nZzlBXy0zLTJzR293OFJNX0cySEdoQUppYlptTXhfRFU3dw?oc=5",
+   "desc": "Stocks Climb as Oracle Earnings Boost Market Sentiment  TradingView",
+   "source": "ECB / Europe",
+   "publisher": "TradingView",
+   "scope": "world",
+   "ts": 1797347734000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3c",
+   "title": "U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
+   "desc": "U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data  WSJ",
+   "source": "ECB / Europe",
+   "publisher": "WSJ",
+   "scope": "world",
+   "ts": 1797346320000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNFlmOXNmUy1Fa0htOUQ1bWo0YVN5NlUzZmIyMU5mQk5vcS1SZGpudXRaX2p4UmRGNTF6bVdKaDF6SWdBN0ZkdGZ6aEtCcXVCRU1GT3U2WDdtR2I0VHM0WWVTdTA1ZHVDTTNPUmVXbUNna3hrS1R",
+   "title": "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNFlmOXNmUy1Fa0htOUQ1bWo0YVN5NlUzZmIyMU5mQk5vcS1SZGpudXRaX2p4UmRGNTF6bVdKaDF6SWdBN0ZkdGZ6aEtCcXVCRU1GT3U2WDdtR2I0VHM0WWVTdTA1ZHVDTTNPUmVXbUNna3hrS1R6dlVWaFk4RmhDTE55d1hSSEJRS0xRRHotTkxnbkxvN2ZkT3loNllQeUdXM1RuaW1qaDhKV3Z5N2lHZktLRXQ0QUt4TUhKODRtNHhkOTBkcDV4eUh4VEdjamd5OFV5SHI3bDVEWXVXaWxKN2hrY1ZuUjlGSkhnS2JzaWNfQdIB9wFBVV95cUxQeV9JYUpWa0dzaGVibWpXUC1HRE1lajhHOGVXRzBrQzJ1aDM4V2NDRkVQSWFnUWQwQU9tU3pFeEpIeGJxMmZIbmxTZlJIa1JQQlhPU0tGN0l5d1R2TExLMTAwUHBOY3N5X3lrWDA5RllBS0N1ZG1PejF6YlNqSXhOTVp0ek01WWhtbFdTVm9OY19Cejh0QzVlNDNmWWdMTFFiYjBtelFFUTRTNi0xUWdIeC1KOXFHbTNIbnBYRXR5RUVtTmhZNUJvbEVoVUdwR1JBdXVNZENnNnI4S2MyVkFEMTM2MU9EVU5SU0FTa09NLUtXdWJGS0JF?oc=5",
+   "desc": "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services  The Economic Times",
+   "source": "SEBI",
+   "publisher": "The Economic Times",
+   "scope": "india",
+   "ts": 1797346310000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNczR4Z1JuYmtCUDhnejh1TnFaRHNyY0ZKZTQ2LTJnUThvWWJ2dlBEeUM2OWhldGNES2kzeFhzY2Q0S1JGaVl5a1A0eFU0cVctOHZQWUMxcHA5WTZXOGFBTEM2NW1weFZpYzJ3cUVZR1Z4QmYzTW9",
+   "title": "Kevin Warsh’s Interest Rate Hikes Just Pushed Wall Street’s Most Famous Recession Indicator to a 2-Year Extreme - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNczR4Z1JuYmtCUDhnejh1TnFaRHNyY0ZKZTQ2LTJnUThvWWJ2dlBEeUM2OWhldGNES2kzeFhzY2Q0S1JGaVl5a1A0eFU0cVctOHZQWUMxcHA5WTZXOGFBTEM2NW1weFZpYzJ3cUVZR1Z4QmYzTW9nV2FoTmgxWHpNZ01GVU51QTdRcjZVYklaekVoUDRkdXhsN1ZYUkQyb19zY2J3QkJsLURvTDZldHE0MjJsRnJCcjdSYkw0Y0V2dDdKQTVjSXZ3YzJYaFJQVmtKdmNVY3ZXVHl6dU9RTXYwaFp4c0MxOU5U?oc=5",
+   "desc": "Kevin Warsh’s Interest Rate Hikes Just Pushed Wall Street’s Most Famous Recession Indicator to a 2-Year Extreme  24/7 Wall St.",
+   "source": "US Fed",
+   "publisher": "24/7 Wall St.",
+   "scope": "world",
+   "ts": 1797346140000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00bmZGMlRjQkpIVThKQ0ZXUjFMOVRzWXZGWFhKdGZBUzlDcmdOYjl2SWtVTGhMMnBIUVRTTXk2ZkxLcXB3dGhaUUN0NzVOclUwMm12Tk1YVm1hUDF3TjJKbHBkWWY0V1kzYWhOQ29JQUk3cmQ3bXc",
+   "title": "Bitcoin Slips Under $44K as Dollar Hits 21-Month High Ahead of Central Bank Decisions - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00bmZGMlRjQkpIVThKQ0ZXUjFMOVRzWXZGWFhKdGZBUzlDcmdOYjl2SWtVTGhMMnBIUVRTTXk2ZkxLcXB3dGhaUUN0NzVOclUwMm12Tk1YVm1hUDF3TjJKbHBkWWY0V1kzYWhOQ29JQUk3cmQ3bXc?oc=5",
+   "desc": "Bitcoin Slips Under $44K as Dollar Hits 21-Month High Ahead of Central Bank Decisions  BigGo Finance",
+   "source": "ECB / Europe",
+   "publisher": "BigGo Finance",
+   "scope": "world",
+   "ts": 1797345300000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWt2ckVhLXBKdmQ3bnRJc0t4cDl5VzY0YjZ4OGk0T1FENTBBajZOSDVrSzBwVXhUamN2NUtsb0dHM1ptYWZ6cGUwTjJucFRfUXppR1hNQmpfV2F3ZzJIeG9TcDh0UDhzUHJNU0EtWnY2aGFzZ3h",
+   "title": "IMF Approves Rwf52 Billion for Rwanda After Positive Assessment of Economic Performance - Taarifa Rwanda",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWt2ckVhLXBKdmQ3bnRJc0t4cDl5VzY0YjZ4OGk0T1FENTBBajZOSDVrSzBwVXhUamN2NUtsb0dHM1ptYWZ6cGUwTjJucFRfUXppR1hNQmpfV2F3ZzJIeG9TcDh0UDhzUHJNU0EtWnY2aGFzZ3hXcS16VnZlX3Bzdk5RdEdhWHpwSS1iYUJnQlhyZ2d1OU40NWRwb1Z2NlpYRjE3ZDJWZ3MxQ2lfWkVJRTFZRjJIdm1VREE?oc=5",
+   "desc": "IMF Approves Rwf52 Billion for Rwanda After Positive Assessment of Economic Performance  Taarifa Rwanda",
+   "source": "IMF / World Bank",
+   "publisher": "Taarifa Rwanda",
+   "scope": "world",
+   "ts": 1797340534000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT3Q4QmdvTmRnU0JJMFpWS2lfcFp6Wk5TNk01SnI0blozUG1lRFE3ZWdEa3hKMG50VDhxV3VaR0VsZ1QwQnFfN1hRX05FM3QwQUdzdHVwbDdyal9XWEpvTHNLRXlvam1aVFk3YXB5b092ajJzVTF",
+   "title": "US dollar rises before a slew of central bank meetings - The Business Times",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT3Q4QmdvTmRnU0JJMFpWS2lfcFp6Wk5TNk01SnI0blozUG1lRFE3ZWdEa3hKMG50VDhxV3VaR0VsZ1QwQnFfN1hRX05FM3QwQUdzdHVwbDdyal9XWEpvTHNLRXlvam1aVFk3YXB5b092ajJzVTFpV09sV2o1V0VtN1FqTzVOZG5SNzBXd2tpUlRYRElKRzZINzdFMmp4TmhKRkdOckEwMHROMkx4ZWFDeDV6VS1yN2EtWVM4SA?oc=5",
+   "desc": "US dollar rises before a slew of central bank meetings  The Business Times",
+   "source": "ECB / Europe",
+   "publisher": "The Business Times",
+   "scope": "world",
+   "ts": 1797339900000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaHFpMUMyeGxFc3VKSnF4RVhiQ2VqQzB3MC11cTR6VTBmUU81R0hWQmlaVFpDNzlwUy1QakZsNWgyY2VsZjlBdGJkY0pZa1pNWjZmWDBYbk1QbXdFZWNWLTY2Sm5HU0xIMmx6RTNSRE42TWxCWmd",
+   "title": "IMF clears Sh4.6 billion for Rwanda after successful review of economic programme - The Eastleigh Voice",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaHFpMUMyeGxFc3VKSnF4RVhiQ2VqQzB3MC11cTR6VTBmUU81R0hWQmlaVFpDNzlwUy1QakZsNWgyY2VsZjlBdGJkY0pZa1pNWjZmWDBYbk1QbXdFZWNWLTY2Sm5HU0xIMmx6RTNSRE42TWxCWmdUS0hDNktOTW1VMmczSG56Snhkb25Kb2VmU1Y5OFZzSU1CenRNbTZ6aUw0STFFMHFXVDNPVFo4dkhOblVpVHdpWU9kVWpheGhqUkR1MVU?oc=5",
+   "desc": "IMF clears Sh4.6 billion for Rwanda after successful review of economic programme  The Eastleigh Voice",
+   "source": "IMF / World Bank",
+   "publisher": "The Eastleigh Voice",
+   "scope": "world",
+   "ts": 1797339873000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZzJkN011c1phbnNUV3ctZ0ZDZ3l0QWFrUjN3NUk3YzJweWxJMnluR2lzeVA5OGVQeFJaamZCWmJRdm0yaU5YTGlIM1BDLURPMVhlR3E5TUY4eVQ3LTNGTHpwZmp4anM0NlI0N0ZGUkIxS3c4Zzh",
+   "title": "Sebi proposes uniform dormancy rules for demat, trading accounts - Fortune India",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZzJkN011c1phbnNUV3ctZ0ZDZ3l0QWFrUjN3NUk3YzJweWxJMnluR2lzeVA5OGVQeFJaamZCWmJRdm0yaU5YTGlIM1BDLURPMVhlR3E5TUY4eVQ3LTNGTHpwZmp4anM0NlI0N0ZGUkIxS3c4ZzhoWmtRb3ctRnVTdFJBZkNlV3UweXM2OTJSMUp1c3QzSElTV1pUczItODB3bVZjQkFEMklLVDJuOGfSAbsBQVVfeXFMTnEwT0R5QkJUMlRGTmJ3bFoxdEM1WWhNX3dPTHhyUk81UXZLTjNEY0FzOUtaeldHNXlxeTFxdXlPcDBDb0duVjdJeWRmSUQtVFZ6YVRMd0E4NWpDay1JZ3E4TjVMVWpiSG1yUTBfLXIxZExMaTBKVmtMRUtVUWw0STZXdktKZjNGNGpTYk5MU3E2aTlTT0dkRExpdGRuNzZBWjFPc2pKdERVdngzQzZQbmZfOUpwVUQyMmVkQQ?oc=5",
+   "desc": "Sebi proposes uniform dormancy rules for demat, trading accounts  Fortune India",
+   "source": "SEBI",
+   "publisher": "Fortune India",
+   "scope": "india",
+   "ts": 1797339574000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMHVkcy1SODA2WllYd3FCei05V2ZlNGpEaGlXMHZlVGQ2MXVfa0ZTOTFveDAyRXA3aGl5WVVpZ25DbU5FVTdyZE95NUFON2VYVC1MZ254REJDM2JidV91OGJBYkQ2Ync5WnRUTUZsUmd3ZEwtMXR",
+   "title": "The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMHVkcy1SODA2WllYd3FCei05V2ZlNGpEaGlXMHZlVGQ2MXVfa0ZTOTFveDAyRXA3aGl5WVVpZ25DbU5FVTdyZE95NUFON2VYVC1MZ254REJDM2JidV91OGJBYkQ2Ync5WnRUTUZsUmd3ZEwtMXRIT2RhbEFZSDg3cmtTNExQUnlWTGl3SDJJUjJzTXJocEN3cDRwRndxanNtbVBHRDJHOENaUUZNM2haSkMzeENQN2xpdFRlUFZOMnVzUFZCb0o5WVVFdGItaWxHbW5nWklyNW1rZGhlaUVjNElMZk1sNzlTRGpGRFVEaC02aWdJTkkyZWlqaUc4YWV1OVlTdDA3dkhIUQ?oc=5",
+   "desc": "The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF  The Globe and Mail",
+   "source": "US Fed",
+   "publisher": "The Globe and Mail",
+   "scope": "world",
+   "ts": 1797338422000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNUgxZl9Kam44WnZxN2w3QUt5N0xYcUV2T2N2X0FBblVmcDFRYXgzNy1xNDdqZS1jWlViYVBMMjBzUjJTakxSVGg0dWNMZmlweW9YaGJ5QVhRb2tqYnNyMTZNeXZNZ1hjSU1TX1BZdER4Uzk1dnp",
+   "title": "RBI proposes closer checks on private equity stakes in Indian lenders - PRESS Insider",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNUgxZl9Kam44WnZxN2w3QUt5N0xYcUV2T2N2X0FBblVmcDFRYXgzNy1xNDdqZS1jWlViYVBMMjBzUjJTakxSVGg0dWNMZmlweW9YaGJ5QVhRb2tqYnNyMTZNeXZNZ1hjSU1TX1BZdER4Uzk1dnplbkZpWlFqWXczY0x1VQ?oc=5",
+   "desc": "RBI proposes closer checks on private equity stakes in Indian lenders  PRESS Insider",
+   "source": "RBI",
+   "publisher": "PRESS Insider",
+   "scope": "india",
+   "ts": 1797338400000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWThIenBRbUJJa0hKWWlPNzg3RXQwTTRpNF9IREdxNkRubkx5dExzYTgza1M0NDJrZFdtQlE3T1ZYeDM4ZDhhN0FVQWdNNGtDRXIyWDR1Nldia0JEc2xDZXhabGlCal95Wjk4OWR0WThmdjZ4REh",
+   "title": "2027 Inflation Forecast and What It Means for Interest Rates - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWThIenBRbUJJa0hKWWlPNzg3RXQwTTRpNF9IREdxNkRubkx5dExzYTgza1M0NDJrZFdtQlE3T1ZYeDM4ZDhhN0FVQWdNNGtDRXIyWDR1Nldia0JEc2xDZXhabGlCal95Wjk4OWR0WThmdjZ4REhOYlVEeWs3aklfY2RuelVuN0dhZ1p1dTk0QUp4SG1kcTBJaHotNmhZZw?oc=5",
+   "desc": "2027 Inflation Forecast and What It Means for Interest Rates  Forbes",
+   "source": "US Fed",
+   "publisher": "Forbes",
+   "scope": "world",
+   "ts": 1797338160000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGZaLXFOV1RwWGZqcFRUQnppejBHNVlJeTEyQnBPWGdkeGlodTk4ZkFJMENtel91c3RyWElpZElldkVCTjF4dVd0bE4wQTl2OGpJbUJ0NmtEb3F2Ym83blpnLTJRbmVkMXBSVS1jYXd0S2JQQk8",
+   "title": "Bank of England has no specific plans for an AI bubble pop - POLITICO.eu",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGZaLXFOV1RwWGZqcFRUQnppejBHNVlJeTEyQnBPWGdkeGlodTk4ZkFJMENtel91c3RyWElpZElldkVCTjF4dVd0bE4wQTl2OGpJbUJ0NmtEb3F2Ym83blpnLTJRbmVkMXBSVS1jYXd0S2JQQk8ycU5JWk1sOG54OG5vNmtwXzk4Mzg0?oc=5",
+   "desc": "Bank of England has no specific plans for an AI bubble pop  POLITICO.eu",
+   "source": "ECB / Europe",
+   "publisher": "POLITICO.eu",
+   "scope": "world",
+   "ts": 1797337860000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUC1oVE9XaE9YRUJnNjV6dlJYc2FEeWV2bmNYNWE1ZWhGeHhsZmlubEYzaDBWMEpING82Z3VUS1gwZmt0OWFOdnBvODEtMlotMU8tRHpRWXJNdE91VERXYUFiaHQtWElhNnpDRnJkb2FQRzRXalN",
+   "title": "Federal Reserve independence triumphs over Donald Trump - Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUC1oVE9XaE9YRUJnNjV6dlJYc2FEeWV2bmNYNWE1ZWhGeHhsZmlubEYzaDBWMEpING82Z3VUS1gwZmt0OWFOdnBvODEtMlotMU8tRHpRWXJNdE91VERXYUFiaHQtWElhNnpDRnJkb2FQRzRXalNjU1hXUWFPUGplamlQMUk?oc=5",
+   "desc": "Federal Reserve independence triumphs over Donald Trump  Financial Times",
+   "source": "US Fed",
+   "publisher": "Financial Times",
+   "scope": "world",
+   "ts": 1797337808000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOXo3bXBDSmlpdUxFd1JfZHZ2cHppZUpyRHNoelFreDNiT0owT1lINUhaSzdMNUFTZ1Z6T0hrcUVZVGpFeXd2QmtFRmoxdDZNOU15SkhpRkZ4cF8wa3F3Nld1ZHJXR0hMOEx3NVh4WVFDWlY3bkt",
+   "title": "The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOXo3bXBDSmlpdUxFd1JfZHZ2cHppZUpyRHNoelFreDNiT0owT1lINUhaSzdMNUFTZ1Z6T0hrcUVZVGpFeXd2QmtFRmoxdDZNOU15SkhpRkZ4cF8wa3F3Nld1ZHJXR0hMOEx3NVh4WVFDWlY3bktOSEcydUlZNlhOd0dZOWtNUXNFcHJtWjQzQ296RU1ieXZxTGx2UWthSmxZd2l2RGpCeXJjRU9HVDJDdEtWSGFmUWVFNVZqdnYtYw?oc=5",
+   "desc": "The Federal Reserve's December Interest Rate Hike Is Bad News for This Popular Vanguard ETF  The Motley Fool",
+   "source": "US Fed",
+   "publisher": "The Motley Fool",
+   "scope": "world",
+   "ts": 1797336722000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU0JaWVd3ai1CNTJ4bFRHNkl4c3kteEZpU29Pc0hMWXltRldpaXh1VmhHeEttRmZlYVAwX2RsR2RWaGhxNXFuRHpJVWduX2puVXMzSUpxblBNR3hVeURNaEs0NFZaWDUzSmM5Q2RXQUpUU0o2YnV",
+   "title": "IMF approves $35.7 million for Rwanda following successful economic programme review - igihe",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU0JaWVd3ai1CNTJ4bFRHNkl4c3kteEZpU29Pc0hMWXltRldpaXh1VmhHeEttRmZlYVAwX2RsR2RWaGhxNXFuRHpJVWduX2puVXMzSUpxblBNR3hVeURNaEs0NFZaWDUzSmM5Q2RXQUpUU0o2YnVFb2dlQnVoazNJMDlPQWdobWM2TDJYUFp6VVAyaXhBV3dRV2FWWU1GcW1sSkNNRXdEZWZQV01yajByZ19hdTNhV0FwT0NLNg?oc=5",
+   "desc": "IMF approves $35.7 million for Rwanda following successful economic programme review  igihe",
+   "source": "IMF / World Bank",
+   "publisher": "igihe",
+   "scope": "world",
+   "ts": 1797336231000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOam5CX1NhYmhpSzNucmtSUFlZN1MwRjBoNHRyalJSdzRZek9ocXZTSGlYXy1sZFRvYm9fZVRQS1FUSU1BOUF5MWo3UnVIbDNUN0ZvOFgxN1p0RHZKTzRWdUh6MjA3ZVdlRmJmQjNxQVlBTGxhSnJ",
+   "title": "Market Minute: Global central banks poised to raise rates - The Real Economy Blog",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOam5CX1NhYmhpSzNucmtSUFlZN1MwRjBoNHRyalJSdzRZek9ocXZTSGlYXy1sZFRvYm9fZVRQS1FUSU1BOUF5MWo3UnVIbDNUN0ZvOFgxN1p0RHZKTzRWdUh6MjA3ZVdlRmJmQjNxQVlBTGxhSnJYZTRaQTc3ZjZRb3oxejZOS2NMQkJNUnoxbl8?oc=5",
+   "desc": "Market Minute: Global central banks poised to raise rates  The Real Economy Blog",
+   "source": "ECB / Europe",
+   "publisher": "The Real Economy Blog",
+   "scope": "world",
+   "ts": 1797332409000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ1c1RHN6ZHN1S3lTUUlwLUVoSVZvdi00UVdRLWNjb2RZWnA0R2hSTnhZM0ZvNmlIR2xaVl8zNkJFSGJwM05adVBqd2ktWjlubENxWUZWRmxpUmYzakJDamU5djZQZlVKUWVURXRUdnhyY3JsZ2V",
+   "title": "Quincy broker expects Fed rate increase to slow housing market, here’s why - WGEM",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ1c1RHN6ZHN1S3lTUUlwLUVoSVZvdi00UVdRLWNjb2RZWnA0R2hSTnhZM0ZvNmlIR2xaVl8zNkJFSGJwM05adVBqd2ktWjlubENxWUZWRmxpUmYzakJDamU5djZQZlVKUWVURXRUdnhyY3JsZ2VpUWIzajBtbUJTa0FQeXdLUzA4WExab3BuNmUwMVBVZWpJNkxRQVNnekVab1R6VdIBuAFBVV95cUxQeXhNbDFHVFZjMDF2anlBOUg5T2pzcy1sOG5yMEVPa1JCRXFSbVJVcFNEbUtNcHhjU2ZfdmNmX01sQ0ZyZm5ndm5tRDVFazduRHBRcVBZS0c4bXBFRGZXUFVCS1pGX1JFUTBwSkR0bWN5b2JLZmZUU3VrMllnZkZRdzVyZ2pmZXBwdjVpQ0kxTEE2bG9vNVN1MHRXUkE1MGpDVnN3VVdJV1pYaUE4cXhwcFQ3SHdXeTdJ?oc=5",
+   "desc": "Quincy broker expects Fed rate increase to slow housing market, here’s why  WGEM",
+   "source": "US Fed",
+   "publisher": "WGEM",
+   "scope": "world",
+   "ts": 1797332100000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT1pPcnBiRE9KM3VheG1KQ3Y4Z0NBRmtiTlBSckloVmYxR08xTktuSzJ0Yno3YkNVbUpUZEptbDJNYTVUSFEzMUttcDlxN05ScTFVekZkYWxyUno2b3FnRVptSE90S25NUDdFaUVpV2FkcmtaeTd",
+   "title": "Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT1pPcnBiRE9KM3VheG1KQ3Y4Z0NBRmtiTlBSckloVmYxR08xTktuSzJ0Yno3YkNVbUpUZEptbDJNYTVUSFEzMUttcDlxN05ScTFVekZkYWxyUno2b3FnRVptSE90S25NUDdFaUVpV2FkcmtaeTd3aHRDaVNqVXdMVmdYZEhXZ19zZHlMMURBbnpYQ1d3Q29V?oc=5",
+   "desc": "Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed.  Nasdaq",
+   "source": "US Fed",
+   "publisher": "Nasdaq",
+   "scope": "world",
+   "ts": 1797331800000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3NMLXhhYU1lOVVLWU9sY0k0SDUyQnEwMG9SZ1RzNHZobTIyYk9KWGJlOGhic3FKdlQ2NXlIVDF6SW1oRlNWZlY2NHlNLWlnNGoybzAwLWlkV3V1Q1ZtM21KS2FLTy02NEF6VjY4UmFNc2hYa21",
+   "title": "Will the Fed raise interest rates this year? Divided economists weigh in - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3NMLXhhYU1lOVVLWU9sY0k0SDUyQnEwMG9SZ1RzNHZobTIyYk9KWGJlOGhic3FKdlQ2NXlIVDF6SW1oRlNWZlY2NHlNLWlnNGoybzAwLWlkV3V1Q1ZtM21KS2FLTy02NEF6VjY4UmFNc2hYa21mRURlSkJYZWxtc1R3VmRYZFlKNUU3NzZiMkZGNGJZcG1xZUNCN0RQNkRndEVPb9IBqgFBVV95cUxOU1FSZ3pWOURaQUxBS296TzBtRFFGclJXTnpLYWwzZXU1Q01kcVZUczBxUDAwR3FaYmFZdzlXUWM2T0Q3TDVldm9nSVY4OERYRUtkdm5sdndPSU1ETU1yc3BuMEpXLTd2VFFZRTVQcWdMZFdEZ0EzYjhTS200RFBkZy1jbE01WVhVbEgyX1Z2dXc4MWxmbXd6cl9pSlp2TDRldkdkS2hwOVE0Zw?oc=5",
+   "desc": "Will the Fed raise interest rates this year? Divided economists weigh in  ABC News - Breaking News, Latest News and Videos",
+   "source": "US Fed",
+   "publisher": "ABC News - Breaking News, Latest News and Videos",
+   "scope": "world",
+   "ts": 1797331464000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFhRcGMyVnpVdlI4NTRmTEZJdjUwSGxHX05lVlpBUDE4RzJraDlVcU9EZUlDR2V5YVJmTDhyamQ3ZXlPU3VpUGVMRk95LXVHTWFlXy1DMVNLQjMtMEJPM2ZMeHFEU0ExamFqMzVDZ2I0a25fRmV",
+   "title": "Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFhRcGMyVnpVdlI4NTRmTEZJdjUwSGxHX05lVlpBUDE4RzJraDlVcU9EZUlDR2V5YVJmTDhyamQ3ZXlPU3VpUGVMRk95LXVHTWFlXy1DMVNLQjMtMEJPM2ZMeHFEU0ExamFqMzVDZ2I0a25fRmV1eHJoa2NmVE1ZSmhuMmJhaldfN094WW1fOUFtbkpjMnlwT3U5SFd5bjJzSm9tOUxxUkdvSFZyRlE?oc=5",
+   "desc": "Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed.  The Motley Fool",
+   "source": "US Fed",
+   "publisher": "The Motley Fool",
+   "scope": "world",
+   "ts": 1797330602000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeTlGZzVTaWgzRXFLZGF4VmM1enh4NkoyQThoT09BOEgxM0o4SEJNV3Y4YVZhLU9XQ004eW5FTzU5anFNUmNWcERWcFdhdTdTNG9zUnM4RDlJbnRZM1RoVjdLVzJXd3VXeGlOY2o5WmlLbDZ4N1B",
+   "title": "Interest rates, AI and energy prices: What to expect in the economy in 2027 - The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeTlGZzVTaWgzRXFLZGF4VmM1enh4NkoyQThoT09BOEgxM0o4SEJNV3Y4YVZhLU9XQ004eW5FTzU5anFNUmNWcERWcFdhdTdTNG9zUnM4RDlJbnRZM1RoVjdLVzJXd3VXeGlOY2o5WmlLbDZ4N1Bxa3d4UEkxeUlWVmZJR2VfWG5NbWRvWVFQb0hsRU0zeFJjNmRiRU00c0ZWZmMw?oc=5",
+   "desc": "Interest rates, AI and energy prices: What to expect in the economy in 2027  The Business Journals",
+   "source": "US Fed",
+   "publisher": "The Business Journals",
+   "scope": "world",
+   "ts": 1797328800000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjJ2NlRhMEQxcUhmODZGMm4xZ216OTFtbDVuZUJYX1pFVU1lcVdjV05BRGFXYXoxbFJGS0RSbUpkVHNRZTFKSElzdWdiT2JnT2dWM1doSjdwN0dDamJkand2Si1scURpQVdiRWNVcE9OeldmMXl",
+   "title": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjJ2NlRhMEQxcUhmODZGMm4xZ216OTFtbDVuZUJYX1pFVU1lcVdjV05BRGFXYXoxbFJGS0RSbUpkVHNRZTFKSElzdWdiT2JnT2dWM1doSjdwN0dDamJkand2Si1scURpQVdiRWNVcE9OeldmMXlEQTk4SXBwMmdwM205SVlJNFZ6U3pWUTFtLUJNbC02bHBWeG5PMS1hVFlSWmpoMVpXdFFxSFcyQnE1UG9YSHRFNUQ1QXdoZWt3?oc=5",
+   "desc": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next.  Nasdaq",
+   "source": "US Fed",
+   "publisher": "Nasdaq",
+   "scope": "world",
+   "ts": 1797328500000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdDBVaGxSUG5RQ0FNekhJVHBHd083N1E5dS1meFNjWHJjR1l5WFJ3RnlxTm9mM25ONXJycjJhUW8yelotVUtuRDg5MGlxYndBbUsza1VxZW41S0ZyQWtYRlJOUzVqa0ZoMUVhenAyU0V3ckF3MWd",
+   "title": "European Stocks Decline as Oracle Results Renew AI Spending Concerns Ahead of Central Bank Decisions: DAX, CAC, FTSE100 - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdDBVaGxSUG5RQ0FNekhJVHBHd083N1E5dS1meFNjWHJjR1l5WFJ3RnlxTm9mM25ONXJycjJhUW8yelotVUtuRDg5MGlxYndBbUsza1VxZW41S0ZyQWtYRlJOUzVqa0ZoMUVhenAyU0V3ckF3MWdmRjFKYjhFb2E3b1dacW12bFEtZlNVVEd5ZkY?oc=5",
+   "desc": "European Stocks Decline as Oracle Results Renew AI Spending Concerns Ahead of Central Bank Decisions: DAX, CAC, FTSE100  Yahoo Finance UK",
+   "source": "ECB / Europe",
+   "publisher": "Yahoo Finance UK",
+   "scope": "world",
+   "ts": 1797327988000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd2szcHAzaG1zMnJZbzc0Sm5NLUlTWFNIbnVmV3VCTGt6eUVwbU5qYmVaYi1jZkxsNm55a3ZXNEh0VE8taVBGZ3B0SFgwaDdrc0NFVGVTbFNMX19rOWt1RHJ6NzFqZ09aNW1mV1Fvdjk0dGxUX2V",
+   "title": "US Dollar Hits More Than 20-Month High Against Euro As Investors Await Central Bank Decisions - Arise News",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd2szcHAzaG1zMnJZbzc0Sm5NLUlTWFNIbnVmV3VCTGt6eUVwbU5qYmVaYi1jZkxsNm55a3ZXNEh0VE8taVBGZ3B0SFgwaDdrc0NFVGVTbFNMX19rOWt1RHJ6NzFqZ09aNW1mV1Fvdjk0dGxUX2VEU1pCVnZyZHJ4M0lOR2ljMV9iZEZGd1RTc0ZWcUNJX3VQTnVENkw2RGxNQW1jejZJakM4UUFFSXUtUmxrRVlHUQ?oc=5",
+   "desc": "US Dollar Hits More Than 20-Month High Against Euro As Investors Await Central Bank Decisions  Arise News",
+   "source": "ECB / Europe",
+   "publisher": "Arise News",
+   "scope": "world",
+   "ts": 1797327181000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUVUzWmRIWXJyTU94cFJlY0JiSjByYTJKSm9oRXJWdzFSMDZnWHFaYjc4akhhX1VfeDNCMi1YVmcwUmtNMjlUZms0cFFJOUtHcy1jeXZhbFhNZHFqd2VHOHFtXy02eURhbkttS3MxcjRWdm4wZDB",
+   "title": "Is Crypto Legal in India? 2027 Legal Status, Rules & Regulations, RBI & More - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUVUzWmRIWXJyTU94cFJlY0JiSjByYTJKSm9oRXJWdzFSMDZnWHFaYjc4akhhX1VfeDNCMi1YVmcwUmtNMjlUZms0cFFJOUtHcy1jeXZhbFhNZHFqd2VHOHFtXy02eURhbkttS3MxcjRWdm4wZDB3LUljYnpMeDVSaXlzeHhpY055SFFiS18wcF9SNnlqZU5BTUgxSUQzSUtWQlpJWFJqLTV1MHVDU013QlV5VdIBuwFBVV95cUxNUGxEQ3VQOXJ3Wnl6RldQOXVkRTZsZ2g2TWhVaUt3eTdUaUhnNnB2MHFWd1RKbWh3XzhzNXVQd2VlZzBaTnlDNHlGTXBwendRSWVKbi1yTFJ1UHF4Y3JYYVBoajZLbFVqSjM2TDhfdnRud1V5R2t5RVNISXVaeUdLSnRfRzlvX2Iyc3JQSWVHR19VcjZYVnBLS2JKOUJ3NWpOSVI3alhqMVQ3ajFuNDRDU0dram1MTjVTM2JZ?oc=5",
+   "desc": "Is Crypto Legal in India? 2027 Legal Status, Rules & Regulations, RBI & More  NDTV Profit",
+   "source": "RBI",
+   "publisher": "NDTV Profit",
+   "scope": "india",
+   "ts": 1797326936000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbldzSmJwSVRReFlZTElEMjUwOGQtRktaQjVzZGFDU2hMN1NmUW9hQ0tvcFc2ZlBYSUJMVVc3YkYwUXRiLVRCazRZNGZpMGtLSWxNd2pBaVBEQzBkbEYxNTkxSE5MaWRUVnd6ZEpFR2VuazdGeUs",
+   "title": "Sri Lanka Weighs Further IMF Assistance as President Stands Firm on Economic Reforms - DD News",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbldzSmJwSVRReFlZTElEMjUwOGQtRktaQjVzZGFDU2hMN1NmUW9hQ0tvcFc2ZlBYSUJMVVc3YkYwUXRiLVRCazRZNGZpMGtLSWxNd2pBaVBEQzBkbEYxNTkxSE5MaWRUVnd6ZEpFR2VuazdGeUs0em82VWxSSTlKWV91ZkM0bUZnOFBxUGJfZm5aNFVCckNtVWgyV0VHLWZ1d19YbGdBWDlJTkM2S0RZ?oc=5",
+   "desc": "Sri Lanka Weighs Further IMF Assistance as President Stands Firm on Economic Reforms  DD News",
+   "source": "IMF / World Bank",
+   "publisher": "DD News",
+   "scope": "world",
+   "ts": 1797325626000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVFRKU21DMWp6TUstbTdpeDZaX2FaeVdreWVfdU5aUnhxNVcxRTJpY0xFX3I3aHY0YTNuMjBtLVZYWlljRGJ6ZHJEZEJSeDFsbEs5V0k2a19iWlh0eUZMZXJYd3ZHbThVUkI5LUpyOFdDcXh5YWZ",
+   "title": "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVFRKU21DMWp6TUstbTdpeDZaX2FaeVdreWVfdU5aUnhxNVcxRTJpY0xFX3I3aHY0YTNuMjBtLVZYWlljRGJ6ZHJEZEJSeDFsbEs5V0k2a19iWlh0eUZMZXJYd3ZHbThVUkI5LUpyOFdDcXh5YWZtY2tCTXlUeGg1dU9wbk5nZi02dS1pNWJvUW1aZmNWZGh0X2xQQXhmTS1DTGhaU2xoMjlJT3lRSFRSaTh2QmVkTDNGWHRhRHZGek1WSE5j?oc=5",
+   "desc": "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates  The Motley Fool",
+   "source": "US Fed",
+   "publisher": "The Motley Fool",
+   "scope": "world",
+   "ts": 1797325561000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcHZZNHMxWUVGSHRQeTk4NFlENG9pcVUtRVR0S2lIeDZZWk1XT1NDdjAxRU5UQlNyYldiNW10N2RocVpJUFZXbENKRVI3a050Mlo5OGwtbURRWEJpUXhIOVYwUEQ0RmplZmwydjA1VVZaWmJwVk9",
+   "title": "Bank Negara Introduces Revised Basel III Counterparty Credit Risk Rules Effective July 2028 - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcHZZNHMxWUVGSHRQeTk4NFlENG9pcVUtRVR0S2lIeDZZWk1XT1NDdjAxRU5UQlNyYldiNW10N2RocVpJUFZXbENKRVI3a050Mlo5OGwtbURRWEJpUXhIOVYwUEQ0RmplZmwydjA1VVZaWmJwVk9lcEpmS2pFa0trR01OcEtSR1U4Q0cySzlvSzdpZjFTSDJtXzBHRVZuVHBHUlRCckFYU2laaGFzakNpU0wwaEFKdTlvUWVobnBGWFdyWkgzWk1MSHZJeGxRVjZCWkE?oc=5",
+   "desc": "Bank Negara Introduces Revised Basel III Counterparty Credit Risk Rules Effective July 2028  BusinessToday Malaysia",
+   "source": "Global Banking",
+   "publisher": "BusinessToday Malaysia",
+   "scope": "world",
+   "ts": 1797325539000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNamZwdkdtaHV6MnNPR3BGOFlXYUNfXzBGZmFUTVJheXE2RGVpSHdmbHdOMW9LZlRIeXFyMDlEZ1dvNmdnRUtVUHlIS181YzRwWVFiRkpxZW5TWEh0LXhZQ0YyRXBFbk1wQm1WNmZ5OV9SN0hWQno",
+   "title": "Europe indexes slip as investors brace for central bank interest rate decisions - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNamZwdkdtaHV6MnNPR3BGOFlXYUNfXzBGZmFUTVJheXE2RGVpSHdmbHdOMW9LZlRIeXFyMDlEZ1dvNmdnRUtVUHlIS181YzRwWVFiRkpxZW5TWEh0LXhZQ0YyRXBFbk1wQm1WNmZ5OV9SN0hWQnoxTy1BSVlRNWtZUmV3U3ROQXJITjR3LVhJWEljTjQ3YWJoQlhfQWladkhOUG41OFEwQnc1ak9iVVhxdUQtU0RtT1FTaUFEZ0lNb1EwQl94SXNPWXBUd2tzSXlNbzRSbmVzSFJ3QQ?oc=5",
+   "desc": "Europe indexes slip as investors brace for central bank interest rate decisions  TradingView",
+   "source": "ECB / Europe",
+   "publisher": "TradingView",
+   "scope": "world",
+   "ts": 1797324353000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2t2ZVFtRUZwS3ppYzlzX01CQW9GMlVTTXNmRlB2YmFIRlQ5T2hoUEE3Tk5lTlIxOWJHTGYtNnhjZDZiOVVBdVhXa3ZEUGsxd1o0RVhTN192b2tTQ21kcVNEWS1JYTFKbGRIbjVXbWhkZU9zczM",
+   "title": "European shares fall on fresh AI headwinds from Oracle earnings - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2t2ZVFtRUZwS3ppYzlzX01CQW9GMlVTTXNmRlB2YmFIRlQ5T2hoUEE3Tk5lTlIxOWJHTGYtNnhjZDZiOVVBdVhXa3ZEUGsxd1o0RVhTN192b2tTQ21kcVNEWS1JYTFKbGRIbjVXbWhkZU9zczMtNFNGTDN2NVZxOENiZGJwam5oWEdUTllFOWdVbHFoLVM1MmRn?oc=5",
+   "desc": "European shares fall on fresh AI headwinds from Oracle earnings  Yahoo Finance",
+   "source": "ECB / Europe",
+   "publisher": "Yahoo Finance",
+   "scope": "world",
+   "ts": 1797324196000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTFdWQWhOQXpWNkxJZkJtTDAyVFBqWkJpSklBZkhuczJOQmdLR28xZjdzU3ZMUk5CTDBPMjVmcTNISEc0QV9EYkNUcDNlNU9rU2plWUlGdDJoeF9hQ1dtYUVLb2hTUGF1RmZ3NUR6dzFhX2p5VGV",
    "title": "Axis Securities settles Sebi proceedings over compliance lapses for Rs 2.51 cr - ETCFO.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQclp6UTJoekFzbF9fY2xRaUVMNlZacW1xdmFEc2Z4SmZFSnVlYkN6MjVhUE5BQ2Q0dE96amJCc0g1cmtVWUtMZU1MRU9UVjBmdjV2czZoWGVfVkV1QjVnLXlrdlBRckJjNy0zWE4yRDBpVnZrX1hqLVI4UXZsYzE3N1pZeDh4WTlzTmZLSXFFb2U0Tk1LdnBVbGEzcHpiZE5LUHN1R3ZTbzF1TGMwbjF2cVZES0l5YzNKcTBHYjRiQUliQ2ZOcDJzV05YTGVvV0YtNzliblFpU00wNmV5a0g5QmY3akkzMEhzQU9DZklKZDdLa3ptTVdyYlRxd2FIaHkzakZDVHB0OVR6cFhpUUYwM2M4Q01JalhrZ0JvaENmZklsOWgyUXNXU3l6c3hSRC1WUXcwcml2YUJFUlnSAfgBQVVfeXFMT2ZoQnNqV1pKRU9oLUVNY2NmYzFXUFBVTmQ4STA3WkJocno3by11SlB0MzQ3MFJLMzdhWDlRWFJoUmt3bkNvZTdocTJDdFZ3Nk5BemxYb0dEb1BIc3liQW8zZVZsYkhEZHRyVDFzT2tLZ01kNi03TmtTWS1Ra2I5U0ZDR1F0SVhOUXgxNS0tYlRTUXdVNTVIM1lfTkJRRTdZZUJSUllvV0xsamVydmJMU2VpbXFhREdBc2xMazNSSjl4YUhvNFkxTEVHb2xNQ09lZlZWb190UHhpR3pJMUxXTGlKLUJjbjRRSU1ZSHlsVlJVVk9nTHh0dVo?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTFdWQWhOQXpWNkxJZkJtTDAyVFBqWkJpSklBZkhuczJOQmdLR28xZjdzU3ZMUk5CTDBPMjVmcTNISEc0QV9EYkNUcDNlNU9rU2plWUlGdDJoeF9hQ1dtYUVLb2hTUGF1RmZ3NUR6dzFhX2p5VGV0OFdCbnU4Um1GbWZpSnp5TGZORHVwdnh0a0QxWGVWZGJHQ0h1LUpoTDdCV2FkR25BNElyYzlVQmo4VjlQYzhDUWRSRFdBZktySE5PS0ZmWko4eEIyNm9zZnI2dTloMmIxeHc3MWFmTUZRNFRRTnZjUl9sMmhwRUxDS1N5aVnSAfgBQVVfeXFMT2ZoQnNqV1pKRU9oLUVNY2NmYzFXUFBVTmQ4STA3WkJocno3by11SlB0MzQ3MFJLMzdhWDlRWFJoUmt3bkNvZTdocTJDdFZ3Nk5BemxYb0dEb1BIc3liQW8zZVZsYkhEZHRyVDFzT2tLZ01kNi03TmtTWS1Ra2I5U0ZDR1F0SVhOUXgxNS0tYlRTUXdVNTVIM1lfTkJRRTdZZUJSUllvV0xsamVydmJMU2VpbXFhREdBc2xMazNSSjl4YUhvNFkxTEVHb2xNQ09lZlZWb190UHhpR3pJMUxXTGlKLUJjbjRRSU1ZSHlsVlJVVk9nTHh0dVo?oc=5",
    "desc": "Axis Securities settles Sebi proceedings over compliance lapses for Rs 2.51 cr  ETCFO.com",
    "source": "SEBI",
    "publisher": "ETCFO.com",
    "scope": "india",
-   "ts": 1797303942000
+   "ts": 1797323175000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYzRkR2k3cDlZWm8yVGRsb1JRdC1KbThIRzdEWWN0ZEtnRFYtUjdEc3k1T1hnV3l6ZzFtMFlFa2w1UVh0TTF6czVaUzBadjlYTWxza2ZlR1dfNWFNel9mWlc0aEVNN2JZOTlydmh0dUhJT0Jtc2J",
+   "title": "Pound to Euro Forecast: BoE and ECB Rate Outlooks to Determine Direction - CurrencyNews.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYzRkR2k3cDlZWm8yVGRsb1JRdC1KbThIRzdEWWN0ZEtnRFYtUjdEc3k1T1hnV3l6ZzFtMFlFa2w1UVh0TTF6czVaUzBadjlYTWxza2ZlR1dfNWFNel9mWlc0aEVNN2JZOTlydmh0dUhJT0Jtc2JocEZ3SnI1YkdnZS1zQ1l3RDk2T1ljRjdTOGpjZzVXRjZVSzlBUnVEdDdtd2w2UzdMb0JtWS14M19FcVlsZnZRdFpCbWxwQzN0YXZwdmFZOXhvUXdFZw?oc=5",
+   "desc": "Pound to Euro Forecast: BoE and ECB Rate Outlooks to Determine Direction  CurrencyNews.co.uk",
+   "source": "ECB / Europe",
+   "publisher": "CurrencyNews.co.uk",
+   "scope": "world",
+   "ts": 1797321604000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOG5vbGFCVWo0V2Q2bVBBZDdIZFhrODNqcGRFdWtmZkRuT2RjMjQwTElJMzRMeE85Rm9YelRnZFRpSk1jSWdRR1ZMelprMXNvR3VSNk5wRlBFREJlaWxRSWJaQnVsQVd4bzlWazIyY2hETlpjQ2l",
+   "title": "Euro gathers strength against British Pound as UK Unemployment Rate unexpectedly rise to 4.7% - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOG5vbGFCVWo0V2Q2bVBBZDdIZFhrODNqcGRFdWtmZkRuT2RjMjQwTElJMzRMeE85Rm9YelRnZFRpSk1jSWdRR1ZMelprMXNvR3VSNk5wRlBFREJlaWxRSWJaQnVsQVd4bzlWazIyY2hETlpjQ2lhZ2VxeUhWcURHN1hyQUZ4TVE3TXd3UXRvY0RCYzRiaDZUdE1YUDg3MDh2YTVEVWQ0ZExJOThJcXJVUWN5b1FJaVZRNmx1enVPaXZKRXdsLVBESnJiSnBVNVU?oc=5",
+   "desc": "Euro gathers strength against British Pound as UK Unemployment Rate unexpectedly rise to 4.7%  FXStreet",
+   "source": "ECB / Europe",
+   "publisher": "FXStreet",
+   "scope": "world",
+   "ts": 1797319218000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM1NEMDJlZzRaRDZsS2xOYmJyX01PYXJBVmYxZC10Q2RzSVNycERUUVg1U2l6UUZEbVZiNWtGRnFENnRaSHJaSy1Nck9DTG5PYlRXeTVRTURMMXFPVlAtU1k5YUZTWk1JWTN6Z2pWNnM5T1o2OFN",
+   "title": "Indian Rupee: Sticky inflation limits scope for RBI pause - Commerzbank - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM1NEMDJlZzRaRDZsS2xOYmJyX01PYXJBVmYxZC10Q2RzSVNycERUUVg1U2l6UUZEbVZiNWtGRnFENnRaSHJaSy1Nck9DTG5PYlRXeTVRTURMMXFPVlAtU1k5YUZTWk1JWTN6Z2pWNnM5T1o2OFNYalhsSmEtcHBkaFlpSHl3cno5SHZMM0xZVllRNm4ybzdaakQxcVl4ckprYkhMRXlDNDJ0VjZ6cE9xaw?oc=5",
+   "desc": "Indian Rupee: Sticky inflation limits scope for RBI pause - Commerzbank  FXStreet",
+   "source": "RBI",
+   "publisher": "FXStreet",
+   "scope": "india",
+   "ts": 1797316405000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa3VUMDRWeThFTXMzT0xoZGxoZ2pkYk1ieXdwbEYwRnhaMW1STVgwRmc4ZE82a2V1YXE0bUxOSXUyQ2ZoQjFxY2pEOVFaVC1iaGtuVDBSSVgzUG1ldlFNQzRVb3h3XzR2ZV8yUjVfdUJSWDQ4VHF",
+   "title": "Senegal President Passes Budget by Decree, Clearing IMF Hurdle - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa3VUMDRWeThFTXMzT0xoZGxoZ2pkYk1ieXdwbEYwRnhaMW1STVgwRmc4ZE82a2V1YXE0bUxOSXUyQ2ZoQjFxY2pEOVFaVC1iaGtuVDBSSVgzUG1ldlFNQzRVb3h3XzR2ZV8yUjVfdUJSWDQ4VHFBQTR0ZnZnQlJ4TkJSU2p3X3RNMDVPQ2xrNG9wdTYwR0R2UkNaelhTc3p1b1hPcjNiRGRJX0hGSld3VnNKRDc?oc=5",
+   "desc": "Senegal President Passes Budget by Decree, Clearing IMF Hurdle  Bloomberg.com",
+   "source": "IMF / World Bank",
+   "publisher": "Bloomberg.com",
+   "scope": "world",
+   "ts": 1797316200000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQekJsdVMyamw4WUkzTklEejNlbnRJbWpJTDNRNkt3MUpJZGNibzEzX01iMHBzNHI0MXRXM0pfLUtOWk9fVVVWWXVTY08zTEdtVmdOVm42YnJ3VVozdExjMzJqTDNXOVRUcDdXR2EyVFlWemZVVl8",
+   "title": "PL Capital Markets Settles SEBI Proceedings for ₹13 Lakh over Alleged Merchant Banking Violations - Moneylife",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQekJsdVMyamw4WUkzTklEejNlbnRJbWpJTDNRNkt3MUpJZGNibzEzX01iMHBzNHI0MXRXM0pfLUtOWk9fVVVWWXVTY08zTEdtVmdOVm42YnJ3VVozdExjMzJqTDNXOVRUcDdXR2EyVFlWemZVVl8tRlNzRDRQTnJGeFAtYTl2dGF5dU9tY3VMSktQVjVITGFIV0FHSWpobEFlVExhNnBKaGJCZC0xZVctbFVzMmx1X2g0cFpjMXM2TXMyTm9hQlFtQVNxLW5Ddm5FRFNTUkFyTQ?oc=5",
+   "desc": "PL Capital Markets Settles SEBI Proceedings for ₹13 Lakh over Alleged Merchant Banking Violations  Moneylife",
+   "source": "SEBI",
+   "publisher": "Moneylife",
+   "scope": "india",
+   "ts": 1797315969000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSEtkU05RZ08xc0NKcktlWmdLOHg5MzFkU3plNnhJS0FYTGxUWF9qYTVfbm9sdm00T1Fmcjl2cFAyYmljOHI5aWUtNGxyWHpyWmJfRHZhMGZNdmtYQXYwdnI4QVR1RVBaTnAxeUNCYlo4WXhUMlN",
+   "title": "18th IMF Bailout or Economic Independence? Sri Lanka President Sets 14-Day Countdown - Newsfirst.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSEtkU05RZ08xc0NKcktlWmdLOHg5MzFkU3plNnhJS0FYTGxUWF9qYTVfbm9sdm00T1Fmcjl2cFAyYmljOHI5aWUtNGxyWHpyWmJfRHZhMGZNdmtYQXYwdnI4QVR1RVBaTnAxeUNCYlo4WXhUMlNEd3FXTnJhNERJMVNVWnktQWZHTWh2cjh2dDNsZTNqazZ4ZHVkQS1Vdll3c3hoekVVcmFPMjlqMl9EUEdyZ0xBekE1dURXZWxwNzA?oc=5",
+   "desc": "18th IMF Bailout or Economic Independence? Sri Lanka President Sets 14-Day Countdown  Newsfirst.",
+   "source": "IMF / World Bank",
+   "publisher": "Newsfirst.",
+   "scope": "world",
+   "ts": 1797314169000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJ",
+   "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh - WSJ",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw?oc=5",
+   "desc": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh  WSJ",
+   "source": "US Fed",
+   "publisher": "WSJ",
+   "scope": "world",
+   "ts": 1797313980000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjZNSVVSTW9mNlRkdEgtSFRyMGF5N2Q0c194OHAwdlhCZ2ZicHBpcWlsdUlZc1JwekVHVmVyTzdITmtZakVvUFoyd3ZhTHAydjNraFpYMWZMb0NaRTlDX1NNOHJvbTBUQWEyZnVSSklINnZGbEk",
+   "title": "In Depth: Federal Reserve signals more rate hikes as inflation remains a concern - KOKI FOX 23",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjZNSVVSTW9mNlRkdEgtSFRyMGF5N2Q0c194OHAwdlhCZ2ZicHBpcWlsdUlZc1JwekVHVmVyTzdITmtZakVvUFoyd3ZhTHAydjNraFpYMWZMb0NaRTlDX1NNOHJvbTBUQWEyZnVSSklINnZGbEkteWRoYTlMc2VYMHRQRDB5cXJHdHgyM2VTZ3BGaXZZdTlGcGFiVUNhM2E0TG5xYWtrTlNaVHdDdndPdg?oc=5",
+   "desc": "In Depth: Federal Reserve signals more rate hikes as inflation remains a concern  KOKI FOX 23",
+   "source": "US Fed",
+   "publisher": "KOKI FOX 23",
+   "scope": "world",
+   "ts": 1797313371000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLUxqNTZIcVFOaXJSYU5ETC1telMza2JtQUZXS1J2b2ZEUU9Fc1RXU1htcnpoNHhCOWxQem14R2UwSTUwckZxQ3draGtuUE1VdXpaQVJTVkU0ZUxwbmFxTTFfUmIxUWRxdDNJVmVrQ0tCeGNTQUt",
+   "title": "Inflation hits 25-month; will RBI hike the rates in its upcoming policy ? - Dalal Street Investment Journal",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLUxqNTZIcVFOaXJSYU5ETC1telMza2JtQUZXS1J2b2ZEUU9Fc1RXU1htcnpoNHhCOWxQem14R2UwSTUwckZxQ3draGtuUE1VdXpaQVJTVkU0ZUxwbmFxTTFfUmIxUWRxdDNJVmVrQ0tCeGNTQUtWZDhydE84SEh4NVZBVDZrbHhDdHVHMVhXc01HTXFkb3NyODRWcHYtT251UmpaMzVPUG5aZw?oc=5",
+   "desc": "Inflation hits 25-month; will RBI hike the rates in its upcoming policy ?  Dalal Street Investment Journal",
+   "source": "RBI",
+   "publisher": "Dalal Street Investment Journal",
+   "scope": "india",
+   "ts": 1797311543000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaVdNRWlrUFF3NlF5cG5EY1VlR1pmVUYxZF95dTk5aDlxUmhKQVRVam93angtQkpGcXNnc0tqRTg1VUo5VkdoVVNmVGx0NEpBNHY0SHNYaUkwR1VKSGkxaTQ4a0ZoTHlfYmhvSkliTjlqdEN5WUh",
+   "title": "Missed An EMI? RBI’s New Rules Could Change When You Are Labelled A Wilful Defaulter - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaVdNRWlrUFF3NlF5cG5EY1VlR1pmVUYxZF95dTk5aDlxUmhKQVRVam93angtQkpGcXNnc0tqRTg1VUo5VkdoVVNmVGx0NEpBNHY0SHNYaUkwR1VKSGkxaTQ4a0ZoTHlfYmhvSkliTjlqdEN5WUhaaXNrM2ZLZ1I3NlZEZVh6dmdlRTJ4aG5kWjQxMng4Nkc3UzRFQmM4M1VucHEyUEJGbmdOak1tNk02UDNwa08wU1AtLURKbDJfMk5mdE5jTVN2VGI1dXJicGJfMFHSAdoBQVVfeXFMUGdMMWU5WXlPZmctSkoxSGR1R0c1TjFrUXhXT2d0QnkyM3lsVEpndlA5d0ZHMWR0NmdDMzB6eE9hRU9JWGhJMXZNLWFScWM4d1JHWGFGODRYM1NDMm41VFZaNWdGc2dPRGpaazJManZnVXVuXzNiWU5wUTNUWUQ3VEx3dTNsaFE3VVprYXVLclBMZVlKc0J1Zm9RVXViMWtpandkLUl6M0RFaDBxaHRUd0FiQWJtYkFkYnhCSEdpX1IwbnE3eV9DVjgxTW5wWUNTeDRLQW5JWHNKQWc?oc=5",
+   "desc": "Missed An EMI? RBI’s New Rules Could Change When You Are Labelled A Wilful Defaulter  NDTV Profit",
+   "source": "RBI",
+   "publisher": "NDTV Profit",
+   "scope": "india",
+   "ts": 1797311118000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUldxZk9RczlwVkVvQ0c1YU4yLWN5NTBXMFBkN3RQc0xCLVVJakloVjBVUGgyZUtwa0xGSmpSczBtcXZtSkVsTmlUdzRybHpySlBNTnc4ME9aX2tKUHJOQTRwLXZhbHg2OEt0OE1QT0pmVm96MjR",
+   "title": "Sebi proposes debit freeze on demat accounts dormant for five years - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUldxZk9RczlwVkVvQ0c1YU4yLWN5NTBXMFBkN3RQc0xCLVVJakloVjBVUGgyZUtwa0xGSmpSczBtcXZtSkVsTmlUdzRybHpySlBNTnc4ME9aX2tKUHJOQTRwLXZhbHg2OEt0OE1QT0pmVm96MjRCUWdna0ViODBEQkFqNVVHc0dBVi1NdkM4UEptZ0xoMnV2M0pxNXZaUmEtWlhSUnZYWTZsbWZnQkpPRmp0UHEwY1NIWnQ1OTdkUUJHZHVfUVlGQW50NmRCZFFz0gHWAUFVX3lxTE1ydEExT3l5ZXNDVUp0cTdqU2hBajhhQm83Z1ZNeGFVZEg1TFdWVHlxVC1UaDhPdEx4Ykw4M3BxV0NXRDVlMUpvRFJsV0UwbW1zU2RCbDM3TG84WWtkZDlWcExLS3RIUHFqa0U0cnpKTHdpWHlFQUR6LW1zUHEtSG5Dc3ZJT1Rvd1dubTFUUWtaSUNNX2dzQ2tQVkE0TWFIdGg3cGtpaTF5SVNoOXd6Znh4YkNPMUhxcGxoaURiamJ3OGFXUkdwcERhcDNBc3FNdzA0eGF1MkE?oc=5",
+   "desc": "Sebi proposes debit freeze on demat accounts dormant for five years  Business Standard",
+   "source": "SEBI",
+   "publisher": "Business Standard",
+   "scope": "india",
+   "ts": 1797308798000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNS1YYjNrZTY0WEU4UnRfbnliX2gtVXpfN19PQURmRkEzZXhXZk8yUGUwUzRyQjdpcmRmNS02M01KenNGWXVsRjRBOURTNjF3OG9uV1hwRGNDbkhaM2p2YnpTNFU3TjlhRy1fWGJiTjN3RHoxRlF",
+   "title": "SEBI looks to address distributor concerns, pushes for more inclusive ecosystem - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNS1YYjNrZTY0WEU4UnRfbnliX2gtVXpfN19PQURmRkEzZXhXZk8yUGUwUzRyQjdpcmRmNS02M01KenNGWXVsRjRBOURTNjF3OG9uV1hwRGNDbkhaM2p2YnpTNFU3TjlhRy1fWGJiTjN3RHoxRlFNcjJfWTZsZWtMTUpzNzZ1MU1Zc2s2WjhFeW5WY2x3dHM1cldLdjh3Zkp2SnBMZi04SU16QTZQYzY3dS1LUms4Y0lad1lERy1GOU81eWZKQzQ2YW12R09DdlpGZ2R3TWN4NW1BVTjSAeABQVVfeXFMTlFVUDlWUGEzVGxkTWdmcDhqSE1wUVZsY3Q2YTlPU2JVWUlmakpSYm1kZ1p3MjU0YlJVOGFJWklxdzZ6NlBrOENGd09hcXZtd2ZobFJlaFBWbG1XSDZtNm5HNHBvb095RkdERjNaN3k1OHctenI0eUxqUDF3dE9qQjlkeHMxWkpYbHJlajhQa1lWWmN3UjlSbE9HNUlueXJFMlR1UEpWX0dUWW9oUklNRE1fUmtORkR5Ym5TZVJVRkkzUDloLXRHZWNoQzBQV3laNmtrd2h4dEJrMlJSNzUtUGk?oc=5",
+   "desc": "SEBI looks to address distributor concerns, pushes for more inclusive ecosystem  Moneycontrol.com",
+   "source": "SEBI",
+   "publisher": "Moneycontrol.com",
+   "scope": "india",
+   "ts": 1797308552000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lS2R6eklIV1hQMVV1dWVaTnF5Z3VYeml5R1Ruc0pNT0V4ZERtUmUtc1pQRENsYXJ4YmVfcGNnM2hfRDdtUFNJeDFONWt3eWlqazV2WkRodVVEaDA?oc=5",
+   "title": "RBI Allows Banks to Block Suspicious Transactions Without Waiting for Police Complaints - The 420.in",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lS2R6eklIV1hQMVV1dWVaTnF5Z3VYeml5R1Ruc0pNT0V4ZERtUmUtc1pQRENsYXJ4YmVfcGNnM2hfRDdtUFNJeDFONWt3eWlqazV2WkRodVVEaDA?oc=5",
+   "desc": "RBI Allows Banks to Block Suspicious Transactions Without Waiting for Police Complaints  The 420.in",
+   "source": "RBI",
+   "publisher": "The 420.in",
+   "scope": "india",
+   "ts": 1797308493000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYnVVT3hGa01wYTMyLWtpNTNZZUJlc1NydC1pcjZmdDJhaTB3S1B3VVRmVzVhVjZHcFloNHpzeEs4M0tmVlZZeGtoT0dta1E2SGZfSy1nWlphbFJhdWZCY1dfZlpTV01LMi1EUWV5X0dGa2NrakR",
+   "title": "RBI faces twin pressure as inflation tops 6%, trade gap hits record - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYnVVT3hGa01wYTMyLWtpNTNZZUJlc1NydC1pcjZmdDJhaTB3S1B3VVRmVzVhVjZHcFloNHpzeEs4M0tmVlZZeGtoT0dta1E2SGZfSy1nWlphbFJhdWZCY1dfZlpTV01LMi1EUWV5X0dGa2NrakRfeTdvRVA0UW9lSjFPelVVaUNoV1ZhUjVyNlo5aGpOYjFrWVhJdnV2RDNhRUsyckVUZXZ5S1JPbXB2aDM2b2Z0RlZjZ1FzV0hjR010bmV0QmdLNWpjSFTSAdIBQVVfeXFMTmppMFZsemtoQXVhb3R4WVNuMF94d3VEQ2czM21LSnRsM296a3I5VllLcy1mQ3ZCZHBSOFo1X0VEMHUyOEhYYy1BU1FhT2ZPZlkwZFAyT09ZZ09oMFk0X0k5ejJmVlRDMkF4Z2hURjRYYjYtSDVmSG9yTkl6YmI2ZUFXMmJDOTZwYnhQd3hudTJEMDNsZFFDcUZMNlk3VXVaQzhSMmx2WDJWSXBzakFTeEZvOTVJVzNEMHFhc1lHbUVFZTZaNWxublI3c3JYWThaSFB3?oc=5",
+   "desc": "RBI faces twin pressure as inflation tops 6%, trade gap hits record  Business Standard",
+   "source": "RBI",
+   "publisher": "Business Standard",
+   "scope": "india",
+   "ts": 1797308265000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAyZXBVQjlFQ0l4RXROcUJsbmZkNnJKYW5RYnRNWXAtNjhTYU9TZWR2aTdhUDR2a0dpeDNmU1BWOGNFdw?oc=5",
+   "title": "IMF Forecasts Gulf Rebound in 2027 - الحرة",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAyZXBVQjlFQ0l4RXROcUJsbmZkNnJKYW5RYnRNWXAtNjhTYU9TZWR2aTdhUDR2a0dpeDNmU1BWOGNFdw?oc=5",
+   "desc": "IMF Forecasts Gulf Rebound in 2027  الحرة",
+   "source": "IMF / World Bank",
+   "publisher": "الحرة",
+   "scope": "world",
+   "ts": 1797306069000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaDlzLUU0dkhVY25iV0d3am90WWxEV2RiWlZTaUJDS0hSZFZDUlk2SGxOUm9Xd1k2WUw3WVRLTEV4TzVoOEpiR194aEVSN2xmWjliS055S2ZNVk5lOWxsZW5CUlVNdWpYMHBjN05oS2FrbVdubXM",
@@ -22,6 +692,16 @@
    "ts": 1797303654000
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM1dNdEdQbGJEWC1Vc2FvZi1YYzhJRE1MU19QZEU3RkdvZERCZndodnpRVWlERy1GeWVYQ2ctaEFWdHZIRHNJZXFFR2duVEhyTElTekpTR0dELVlONmRpV0NjUUdkand5UjJabjh3MTk3NWppREk",
+   "title": "Dollar at one-year high; pressure ahead from central bank rate moves - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM1dNdEdQbGJEWC1Vc2FvZi1YYzhJRE1MU19QZEU3RkdvZERCZndodnpRVWlERy1GeWVYQ2ctaEFWdHZIRHNJZXFFR2duVEhyTElTekpTR0dELVlONmRpV0NjUUdkand5UjJabjh3MTk3NWppREk0d0xsV3JTTVNheWczSEpXVGRYcW4wUFRGaEY0VlFvX2lrZ0hoQTlMY1ljNkdBUUM2UXBmbk9HNklZ?oc=5",
+   "desc": "Dollar at one-year high; pressure ahead from central bank rate moves  Kitco",
+   "source": "ECB / Europe",
+   "publisher": "Kitco",
+   "scope": "world",
+   "ts": 1797302800000
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaXV4RVlRc1NqaDdJWGpSR1BhQmdJbmxjeGphZG9LTU1qVm9tLW9RNTVRQ05rMEFWNlp1YVpZQm5qbkFOY25qTTl3LURyWmNhLXh6T2liT0NrQnBNTjhNNEdGbFVjUFNtT3diVDdWM01wZU1OUnV",
    "title": "Dollar index holds at 21-month high as markets await central bank decisions this week - 联合早报",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaXV4RVlRc1NqaDdJWGpSR1BhQmdJbmxjeGphZG9LTU1qVm9tLW9RNTVRQ05rMEFWNlp1YVpZQm5qbkFOY25qTTl3LURyWmNhLXh6T2liT0NrQnBNTjhNNEdGbFVjUFNtT3diVDdWM01wZU1OUnVGUnRZNHRrYjB2eEtEandSMXpFU1MxSUtiQ2c2d0R5SXNwUVJFdXhDa3F5R2RHOU1TSVRRSUhlcE14ZXlId0c2SVY1?oc=5",
@@ -32,24 +712,14 @@
    "ts": 1797302128000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YTDNhcldoX21JOG9Ta01KVFhOYmd6RVZDZ29nZmVicE8yR3htTk9wTFZUdzRZdXNIRnhUNnllRTFIRUdZR19jSmRleC03eHFPZ3ZNb2ZtWkx0XzhvUGZIMTd6eG9EUFdVVjdYbGdYUEZxTnViSFE",
-   "title": "Gold edges higher in Asia as traders await US producer price data, Fed signals - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YTDNhcldoX21JOG9Ta01KVFhOYmd6RVZDZ29nZmVicE8yR3htTk9wTFZUdzRZdXNIRnhUNnllRTFIRUdZR19jSmRleC03eHFPZ3ZNb2ZtWkx0XzhvUGZIMTd6eG9EUFdVVjdYbGdYUEZxTnViSFE?oc=5",
-   "desc": "Gold edges higher in Asia as traders await US producer price data, Fed signals  BigGo Finance",
+   "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nS3VBZllPcjA0ZDk0VDlUbktOYW4yYW1uTUNJNkdqZWRLYnFEOWwyamJ6MmR2OVRRNlN1d3c3dXJZZEpPOGRqd2ZCcm5SME5WdWJzVnNwRlFxc1k?oc=5",
+   "title": "First major redesign of euro banknotes revealed - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nS3VBZllPcjA0ZDk0VDlUbktOYW4yYW1uTUNJNkdqZWRLYnFEOWwyamJ6MmR2OVRRNlN1d3c3dXJZZEpPOGRqd2ZCcm5SME5WdWJzVnNwRlFxc1k?oc=5",
+   "desc": "First major redesign of euro banknotes revealed  BBC",
    "source": "ECB / Europe",
-   "publisher": "BigGo Finance",
+   "publisher": "BBC",
    "scope": "world",
-   "ts": 1797302100000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZG9vNnpLTVJ4a09uSElDYXBkY05ibmFReFlXMFNtMXNNby03QWptVDQtbW5pMnQwc2sxamJ6WGwzZlFBOGFjZXI3dWwwUkp4ekkwNWJrVjlsMWZlVHNfVEUza1ItSXRsVS1sUHYwdGJKSElNbUl",
-   "title": "Dolar AS bertahan di level tertinggi, jelang keputusan bank sentral - IDNFinancials",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZG9vNnpLTVJ4a09uSElDYXBkY05ibmFReFlXMFNtMXNNby03QWptVDQtbW5pMnQwc2sxamJ6WGwzZlFBOGFjZXI3dWwwUkp4ekkwNWJrVjlsMWZlVHNfVEUza1ItSXRsVS1sUHYwdGJKSElNbUlNcHBMdVcxYWpZX1lPaXcxOUZsTl82ZzFXRmpKbjIzOFFWQl9YaEI1dnhZMTMwcVZQMVhXWk0?oc=5",
-   "desc": "Dolar AS bertahan di level tertinggi, jelang keputusan bank sentral  IDNFinancials",
-   "source": "ECB / Europe",
-   "publisher": "IDNFinancials",
-   "scope": "world",
-   "ts": 1797302100000
+   "ts": 1797301265000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWGZZUEJ0UVpqeUc2Q2hzTUo1WjhickxaUkZTRUFvV2I2ZWNUMzY5T1lhR3N1NC1ZT05XTG9wRE5TQjZkZ3dMZWVRRS0zcVhJQWZxWlhVNmdrVGN1SmtBX3ZxMFpPelg2Y0g2aXZsU0RiRl84VFZ",
@@ -62,64 +732,44 @@
    "ts": 1797300787000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJ",
-   "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw?oc=5",
-   "desc": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh  WSJ",
+   "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrd2VlNDNUQzd0LVBEUmVrbnQwZzF2REttZnp6d3llQWp0OF9LV0UyY3BMcC1hWldISm5TYnhlSXQwNTF3c0psSkRIQ1dXTXRCX0Y4enNjV0V4d3JqcFhpa1hKUl9wblBvd2pKRXdMMFJMMVh",
+   "title": "Dollar rally faces pressure ahead of central bank rate moves - Free Malaysia Today",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrd2VlNDNUQzd0LVBEUmVrbnQwZzF2REttZnp6d3llQWp0OF9LV0UyY3BMcC1hWldISm5TYnhlSXQwNTF3c0psSkRIQ1dXTXRCX0Y4enNjV0V4d3JqcFhpa1hKUl9wblBvd2pKRXdMMFJMMVhuZUFadWFiR2JJSG9CWUpQUkNqbkZ1bEhwdWQyZTdtU0FTbG82UzRmWUpIMzF0MzNZYWhKOW4yVmFhc05iVHNmbG8tc3VDZjBycDY?oc=5",
+   "desc": "Dollar rally faces pressure ahead of central bank rate moves  Free Malaysia Today",
+   "source": "ECB / Europe",
+   "publisher": "Free Malaysia Today",
+   "scope": "world",
+   "ts": 1797299099000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVGNCeU5JbTVKRktVWFMyQXBWajZOZF9YU2pRZDlKNFJEeG9FOHRRTzRHb2NWOGw2bmxKU242UWxUbFlVZ1NocFFyZHNGVFY1QUhzTmoxUFk4QThGeXg4OFc5VnVpTDVMQkNHcEhWOXAwRUxNd3l",
+   "title": "Interest Rate Announcement: Fed Raises Rate in December - TAPinto",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVGNCeU5JbTVKRktVWFMyQXBWajZOZF9YU2pRZDlKNFJEeG9FOHRRTzRHb2NWOGw2bmxKU242UWxUbFlVZ1NocFFyZHNGVFY1QUhzTmoxUFk4QThGeXg4OFc5VnVpTDVMQkNHcEhWOXAwRUxNd3l0QU8zV3RqOFV1d3FYWWQ0WUlxa0V2Q2w4eHBYZUxhcFFyZVZmUmNiSGZ1UVFsUFgzV0d0STRpZFl5LWlNWVdIeDdwVmpBWjUxX1BIalNhQW1ocmlJZ3k3QQ?oc=5",
+   "desc": "Interest Rate Announcement: Fed Raises Rate in December  TAPinto",
    "source": "US Fed",
-   "publisher": "WSJ",
+   "publisher": "TAPinto",
    "scope": "world",
-   "ts": 1797300180000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdkhtRjVhanctZm5Za1NjVWk2VlF5Wk9hcHZSSmRITTFhbzk2S1VMQUkxeW1LS2NpM3B3N1lNbjJOSWNKUU04OWRiYVlKMFRjUk9sTlFyazctaDJhU0FJbkQ0RXhEaXZpYmVyZXNXNm1aODI4T2U",
-   "title": "Dollar at one-year high; pressure ahead from central bank rate moves - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdkhtRjVhanctZm5Za1NjVWk2VlF5Wk9hcHZSSmRITTFhbzk2S1VMQUkxeW1LS2NpM3B3N1lNbjJOSWNKUU04OWRiYVlKMFRjUk9sTlFyazctaDJhU0FJbkQ0RXhEaXZpYmVyZXNXNm1aODI4T2U4RTUzZmZYNVRWd19OLUEteGJ1X1N4ZklUenBJVlJEaXRQUzhCN3ZhNU5rNHVTajM3QkE5bENFMXhMTE5uMGxJSHlQdHZ1ZDRNQjN4Q3BnaGIxWkUxZ1Q2MmJqQUVSRzVIWW9FeDE2TXZz0gHkAUFVX3lxTE84TmM4aS1OVHFvcjAzQ0VSQVZSTjd1bFpsX1hBUHVQSGlNNTlTLUhXd2tLZDVKbzhEUHowNU00THB2LUxDZVQtMTFJS0piQ01rbTYtTWxyZjlaQ0U0TkYwNk51UFJXRGtMam44dXZ4cjhEM05EWm5uc0NVVHVHNHo1OUdpU0VxYjZVcEVhb05TZVdNckZtTVBXNEttVWRRODR5Y3Z5VkxFeldmR01xY1p0Tk9GR2ZONEx0ZmJ0M1pwZVhCQjYwZmdERW14cm1TM0tZMnE2eE10SG5qT1NuaDNTTFNaVA?oc=5",
-   "desc": "Dollar at one-year high; pressure ahead from central bank rate moves  The Economic Times",
-   "source": "ECB / Europe",
-   "publisher": "The Economic Times",
-   "scope": "world",
-   "ts": 1797300131000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPd2IwUUM5cHRmZVVjeThHYm9TTXdpYWJlOFdUMHBlZExzZVoxVklnSWpqQndqX3p1d3pYU2ZfN05aSTk0LTR4N0duOTdndzFTMm1JUnlUc0g3NE5jTzVhbnl5MGNYdFNzVVJEdGlvSFN4OUpoMDd",
-   "title": "Gold muted as rate-hike bets weigh; US inflation report in focus - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPd2IwUUM5cHRmZVVjeThHYm9TTXdpYWJlOFdUMHBlZExzZVoxVklnSWpqQndqX3p1d3pYU2ZfN05aSTk0LTR4N0duOTdndzFTMm1JUnlUc0g3NE5jTzVhbnl5MGNYdFNzVVJEdGlvSFN4OUpoMDdkdmlFMkJISnp1eWFEV292M3FYajd0N3ZhbU4zZE44STNoUV81djZ2VHUzLWxUeWJYbjFHR1R1aGREcW12ZGtCX01qT3Jta25teUx6QjRSU09LZGZ6clVKVmZyNzdGSC1INjRlUdIB3wFBVV95cUxQUGxleHQ3TFd6eDhfcVVaMkZwX1I5bVhPc0lvUzRvR0xCYXpQWTVxRl83T09SV1JteU1xeHk3SFFIdHZXMnQzYzluNkJQZTRZcE9tdFN3U1NqMXFoWUk3ejVkcU5jWUtQamlkUkhXSEJHUENybG5Jc3duWVpuVk5wLVhkRHVCUk0yNmJqSmlGSHJqYkNXSkJZbkVEZHpMQTZodHJuQTdfQ2Z3akJhUUZuTVFacVIxOXBiOHpyekdqbHB4WUI0STRsWndVaXI1djVsUHNZZnF0X2tUM2VWdHRN?oc=5",
-   "desc": "Gold muted as rate-hike bets weigh; US inflation report in focus  The Economic Times",
-   "source": "ECB / Europe",
-   "publisher": "The Economic Times",
-   "scope": "world",
-   "ts": 1797300059000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZU9ta0RWakIzS3ZRRjhQdWc3RHFKSFEtRWZMTHFORnJPSHdGZnVGSm5hVnIycHBCaUNpdVJrcE9wRjlhZWxXVjd6YTZUN1VaS3hGMWwxS295N01UQ1BNM2lzaDVKcWp3MXVIUDlpOVJKYUtNd0t",
-   "title": "Dollar at one-year high; pressure ahead from central bank rate moves - KELO-AM",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZU9ta0RWakIzS3ZRRjhQdWc3RHFKSFEtRWZMTHFORnJPSHdGZnVGSm5hVnIycHBCaUNpdVJrcE9wRjlhZWxXVjd6YTZUN1VaS3hGMWwxS295N01UQ1BNM2lzaDVKcWp3MXVIUDlpOVJKYUtNd0tfRG01ZS0zUkhqV0x3ODBIRTVveWxKUG9UaDNTa2kxMjhFUk93TE4?oc=5",
-   "desc": "Dollar at one-year high; pressure ahead from central bank rate moves  KELO-AM",
-   "source": "US Fed",
-   "publisher": "KELO-AM",
-   "scope": "world",
-   "ts": 1797298872000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJLXFXWFJBX1JpUzFwRFNLazJjNFJOYWs0bkY5UXJENTdWTnN1NnAybTFrNGlWajFEYlo4OUdfS2t5aU1hT212Yjh3ZngzeWVkMWpz?oc=5",
-   "title": "Dollar at one-year high; pressure ahead from central bank rate moves - شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJLXFXWFJBX1JpUzFwRFNLazJjNFJOYWs0bkY5UXJENTdWTnN1NnAybTFrNGlWajFEYlo4OUdfS2t5aU1hT212Yjh3ZngzeWVkMWpz?oc=5",
-   "desc": "Dollar at one-year high; pressure ahead from central bank rate moves  شبكة تواصل الإخبارية",
-   "source": "ECB / Europe",
-   "publisher": "شبكة تواصل الإخبارية",
-   "scope": "world",
-   "ts": 1797298537000
+   "ts": 1797297265000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa1pPSVNJZGwyUWxZYjVhTzRkSmkzV2k2dlJuSmRlLWExOFpjZmlHZi1ZTERLSy1uV1llOVJvdEQ5N2I2VGFpQ3ZxZUVxNXh1UHFENzhXZDZSc3F4YTFmajlHY1dpUzRyV1ZHVHgyMERpSjJzN3p",
    "title": "Global Central Banks Set for Rate Hikes as Tightening Domino Continues - 조선일보",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa1pPSVNJZGwyUWxZYjVhTzRkSmkzV2k2dlJuSmRlLWExOFpjZmlHZi1ZTERLSy1uV1llOVJvdEQ5N2I2VGFpQ3ZxZUVxNXh1UHFENzhXZDZSc3F4YTFmajlHY1dpUzRyV1ZHVHgyMERpSjJzN3p6TGRabS12VnJYeDQ3U0hGeU1JWll2WHRB?oc=5",
    "desc": "Global Central Banks Set for Rate Hikes as Tightening Domino Continues  조선일보",
-   "source": "US Fed",
+   "source": "ECB / Europe",
    "publisher": "조선일보",
    "scope": "world",
    "ts": 1797296484000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdUNNelRrR0NfMERnS2ltc3JPTlJUb1JzeUZTdF94YkNxWlZGZDJYaTN3NWwtbmIzdkMxbGFmaV9BeFppemdQZWJUQ0xvdDlTbDZqVXRMUVdlcUhiZzNhSEJFWjRSbXJuNVZDamVtNFpJd2JEa1l",
+   "title": "Sebi prioritises market liquidity over longer trading hours: Official - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdUNNelRrR0NfMERnS2ltc3JPTlJUb1JzeUZTdF94YkNxWlZGZDJYaTN3NWwtbmIzdkMxbGFmaV9BeFppemdQZWJUQ0xvdDlTbDZqVXRMUVdlcUhiZzNhSEJFWjRSbXJuNVZDamVtNFpJd2JEa1llRE1BMnZkQVppcUNBdjlSRnJfNmQyUzBjRzE5aVlqSGdTQ2lzMVl3eVVKRGY0Q3RqOFRXVWcwazcwczVHdEpzRFh4ZDJHNDExS1ZzUjZmZnFYSG9TOUJuaE9LREU1UElvSmJsZ9IB3wFBVV95cUxPdzdMUUUzNkU0Ykd2MlpxSC1UbWd4QkZoNnA3UUh1bUhjak8zTVNveWJ6eVN3ZEJaQjlWUG1HZzlBektfRGFsYlZuSzZ0dEM3ZXY1dXVmYjU0dkJ3eExUZ2tBT21xNmRuMFdaYlhjMFVVQkpZR1NpcVhuYVM0c1h0bGNqRFR2b2d2WFAzSzVidkwzekxvRHp2elpSOFE1eUJUQnlhTEZEQ2t2SzhFNmwxUXV3aExlakZRRHZlc2tSZU5LSGluQzZkTWRnRWJUamd5VnptRWljcWY3RXo1bjlR?oc=5",
+   "desc": "Sebi prioritises market liquidity over longer trading hours: Official  The Economic Times",
+   "source": "SEBI",
+   "publisher": "The Economic Times",
+   "scope": "india",
+   "ts": 1797296180000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMkkxTFBqLWJ4SHFwSlI4bEN2X1JfNzE4TzdUandUaUxqMVYtZDc5VEZXaXFzUWtZRG5LZjNLU3JGVHVRMUNZNnRtejNWaDVINzBFanloUjNkOGxEenVqeXl1RGpfanRIMXFEaU5FWGFoMm0wU0l",
@@ -152,36 +802,6 @@
    "ts": 1797290356000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVnczc0FoM2UxNmh5b1hkeDBEb2VaaXo4QW56Q05rdk9kTGdCTXNiamV5dTViVmFsLXM3bW1ZMW1iaXl4QnpwLXA4NkNUZXNneGRqT1Y2LVoyakNwT0wzbEpwQTBDOFFqM2JJaENfdGpSVm9zUC1",
-   "title": "Gold's 2027 outlook hinges on a Fed that may be near 'peak hawkishness' – Axel Merk - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVnczc0FoM2UxNmh5b1hkeDBEb2VaaXo4QW56Q05rdk9kTGdCTXNiamV5dTViVmFsLXM3bW1ZMW1iaXl4QnpwLXA4NkNUZXNneGRqT1Y2LVoyakNwT0wzbEpwQTBDOFFqM2JJaENfdGpSVm9zUC1JVV8weUFMZGV4TUpqYmZCeE56cEdfQUhRRVBickZQdkJBVXhQUGJsTXZqN3NJcVIzUXBzUkc0LXFLcFVZcGc?oc=5",
-   "desc": "Gold's 2027 outlook hinges on a Fed that may be near 'peak hawkishness' – Axel Merk  Kitco",
-   "source": "US Fed",
-   "publisher": "Kitco",
-   "scope": "world",
-   "ts": 1797288662000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWVdiWDBnSEkxVXQyS2xnOHdXeXBTeUdxLXJGN2ZZakhPWEphOEdvYVpfR3JMVDgzdnJFY1hDUXlLVDBYMjVMRHRUODdFa3MyOXpIODFVeC12UkoxWUhORTgxdmM3TWxXdGhjRERsOVJiMU5TMVh",
-   "title": "US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80% - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWVdiWDBnSEkxVXQyS2xnOHdXeXBTeUdxLXJGN2ZZakhPWEphOEdvYVpfR3JMVDgzdnJFY1hDUXlLVDBYMjVMRHRUODdFa3MyOXpIODFVeC12UkoxWUhORTgxdmM3TWxXdGhjRERsOVJiMU5TMVh1ZUN5TWZ5YTZ2RjVaTllIOW9FQTUwR3NtcTdoR3g3SnFPZXRyendOR0hwT2lod1NYdVlLODg?oc=5",
-   "desc": "US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80%  Coinpaper",
-   "source": "US Fed",
-   "publisher": "Coinpaper",
-   "scope": "world",
-   "ts": 1797285971000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNalo0YTZkdlZYcFBDQXBpMDExWnM1akMwR2tJVkxGN2tjSEdIYjJkNk1teFc5Ymo4aUtOam5jRU85WE5zNThpT2ZrVXNwdHRoTzRwbzdPcmpvSW10SEZvc1JkZHZrd0I5ZjZIRzhPbm9SRXNXQzJ",
-   "title": "Home Equity Borrowing Just Boomed, and the Fed's December Hike Means Higher HELOC Rates Next - Realtor.com",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNalo0YTZkdlZYcFBDQXBpMDExWnM1akMwR2tJVkxGN2tjSEdIYjJkNk1teFc5Ymo4aUtOam5jRU85WE5zNThpT2ZrVXNwdHRoTzRwbzdPcmpvSW10SEZvc1JkZHZrd0I5ZjZIRzhPbm9SRXNXQzJrRmVOWjNteGNPZ0RmU1gwMDZrcEE?oc=5",
-   "desc": "Home Equity Borrowing Just Boomed, and the Fed's December Hike Means Higher HELOC Rates Next  Realtor.com",
-   "source": "US Fed",
-   "publisher": "Realtor.com",
-   "scope": "world",
-   "ts": 1797285884000
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQR2lZbDlBLUpwaS05OHI4akRRZVdFSEVIaTlyUXVpdm1sQnpRYVVkVU82SkJEcUw3MEtNQ0xFNFNneXZZazNESHVOY0o2Z1hYY0hkRjR4bi1mV2N0RnVCbGxERm1qdWlKc2IzcF9yQXhvSk5SczA",
    "title": "SEBI open to allowing mutual fund distributors to sell multiple financial products: Manoj Kumar - ETLegalWorld",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQR2lZbDlBLUpwaS05OHI4akRRZVdFSEVIaTlyUXVpdm1sQnpRYVVkVU82SkJEcUw3MEtNQ0xFNFNneXZZazNESHVOY0o2Z1hYY0hkRjR4bi1mV2N0RnVCbGxERm1qdWlKc2IzcF9yQXhvSk5SczAtVmxHWmtWTGs4OEY2TWVsVUlHcHlJQUNaRGZLWTN1cUYyLWtvbVMxUTVCb3RQcDdxeFZ4Y0d3VHVWcUUtU0U5VzVuLWlhU2JoeXctUkMzY0ZVcGhwQnJqOHAxWjF4TDgtMUJQdG5vQWVJdWdMYmg5TTJWYXRyTXpjbDBfamFxeXfSAfsBQVVfeXFMT0IzbndkUllUR3RrYnBsc2xXS3VNSTNfSGpJaXdZLU1KQ25Yd2NpbnU3V3ZseDA4QURKU0ZEM1FZRURiOXMyVkItdFY3RVNqTVA5T3hqMUVydkwtOEk3UjJOWUR3WS0xWDlZbkZ4NDlZV2tESW5aaVBtdlM1MERrXy1rYkVHdVNBTUhmQWNLZzJWMENmRG9SZFBMdFRUTm91ODZveTRPcFhIY3BOQ3gyV0JUdHBOTFQ2WUV2Z1ZfUTktRTktUjdaNVllQnVGbW5kX1Q3dFY5cjFEcUtmdjlJOWtveGI2Yk1fSU1qS2I3RjZMWWpIUVI4Q09uV2c?oc=5",
@@ -192,34 +812,34 @@
    "ts": 1797285214000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTjdNVm9vbkY4dVVYeTZZRmZKY3FHbTRBLXFCRERrUE1lRFotTU5kdzRWSUNjSzJmZlZHT21nMU1jOWRISWpTRFRxXzJoamFwNVFvQUtwMHRVSHg3TUlSOHlvdGpYbmFYcGFVVE5Rc2dISFlqQ3d",
-   "title": "Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTjdNVm9vbkY4dVVYeTZZRmZKY3FHbTRBLXFCRERrUE1lRFotTU5kdzRWSUNjSzJmZlZHT21nMU1jOWRISWpTRFRxXzJoamFwNVFvQUtwMHRVSHg3TUlSOHlvdGpYbmFYcGFVVE5Rc2dISFlqQ3dnRlBOeUhfNVFNSTdVMWFfQ2w0WDVHdHdmY1FKUFYxNEpQM0ZfTjRJTWFHYWs3dTlWYmlFUkw5SnhGSE9MV3g?oc=5",
-   "desc": "Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains  Bloomberg",
-   "source": "US Fed",
-   "publisher": "Bloomberg",
+   "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1SLUpmSDV3QTFBZ05jYi05N1JJb3NtSUNRWVFGM3lKZFk2MHRKYW9TTUVSUjBLQUEwMVBBMFVEaFp2dw?oc=5",
+   "title": "AI Could Help Gulf Economies Weather Future Wars, IMF Official Says - الحرة",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1SLUpmSDV3QTFBZ05jYi05N1JJb3NtSUNRWVFGM3lKZFk2MHRKYW9TTUVSUjBLQUEwMVBBMFVEaFp2dw?oc=5",
+   "desc": "AI Could Help Gulf Economies Weather Future Wars, IMF Official Says  الحرة",
+   "source": "IMF / World Bank",
+   "publisher": "الحرة",
    "scope": "world",
-   "ts": 1797285041000
+   "ts": 1797284718000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGJGc3pmaXI0eVRBUUNBMEFUVUpiWHpLV2Z6R0FqbU1HUXpmNWpkVmFvemk2UkJtTEJJZXdOeTRTTGh2U0x6emdWRVZjX2lLNlFWSDFFTE9YelBNM3daMmNhWmxiWGRyTV9NdDhjc2FUQ1RPd0Y",
    "title": "US stocks finish lower as early rally fizzles amid angst over AI, Fed - Yahoo Finance Singapore",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGJGc3pmaXI0eVRBUUNBMEFUVUpiWHpLV2Z6R0FqbU1HUXpmNWpkVmFvemk2UkJtTEJJZXdOeTRTTGh2U0x6emdWRVZjX2lLNlFWSDFFTE9YelBNM3daMmNhWmxiWGRyTV9NdDhjc2FUQ1RPd0Y0YXphaURhWFZRREplZjY?oc=5",
    "desc": "US stocks finish lower as early rally fizzles amid angst over AI, Fed  Yahoo Finance Singapore",
-   "source": "US Fed",
+   "source": "ECB / Europe",
    "publisher": "Yahoo Finance Singapore",
    "scope": "world",
    "ts": 1797283977000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSUVENmhXTzhjUXFWaHdjX0JCaHhNRGZmaWt6UHF3U2VmN1R6ZnBUeDJpTEpsTFJPV0hZY0hMalJlM0xkSWt5U3kxX1NpQ0gyQVdnOEZ3VFdhRDl0RnFvWGtoY2RTMWpkNldFZjFFY2kzMjdlbmF",
-   "title": "Interest Rates Move First Through Central Bank Words - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSUVENmhXTzhjUXFWaHdjX0JCaHhNRGZmaWt6UHF3U2VmN1R6ZnBUeDJpTEpsTFJPV0hZY0hMalJlM0xkSWt5U3kxX1NpQ0gyQVdnOEZ3VFdhRDl0RnFvWGtoY2RTMWpkNldFZjFFY2kzMjdlbmF2UENCTHhiV2FzWnhPY2FGN2lKZzFQR2pB?oc=5",
-   "desc": "Interest Rates Move First Through Central Bank Words  조선일보",
-   "source": "US Fed",
-   "publisher": "조선일보",
+   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2R2VHZMSEFLOUJ6cVplcnNTQVM4MllWX3NnejlybGp4TXIyeGIwR0dQTlBINDN0V3k4RVBoai1aM3g0ZXhYcVhvTjdVMGJVc1dkUC1aY2RNWFdxTGphcXJYX1dWRmxGTHpVam9yLVh5VkExU25",
+   "title": "Why the Bank of Japan Is Raising Rates as Energy Inflation Takes Hold - www.stonex.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2R2VHZMSEFLOUJ6cVplcnNTQVM4MllWX3NnejlybGp4TXIyeGIwR0dQTlBINDN0V3k4RVBoai1aM3g0ZXhYcVhvTjdVMGJVc1dkUC1aY2RNWFdxTGphcXJYX1dWRmxGTHpVam9yLVh5VkExU251OWhlbkhWcTJuOFNSOW1KNF9aNmFXU0RYcjBRay1ubUk5dFE2b1AzN3NWTGtXQXphMjE?oc=5",
+   "desc": "Why the Bank of Japan Is Raising Rates as Energy Inflation Takes Hold  www.stonex.com",
+   "source": "ECB / Europe",
+   "publisher": "www.stonex.com",
    "scope": "world",
-   "ts": 1797282138000
+   "ts": 1797283938000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzR",
@@ -230,16 +850,6 @@
    "publisher": "WSJ",
    "scope": "world",
    "ts": 1797282120000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZmhsNEk4R1FUREt2dEJLZXdDVXJSSGo1d1dlQzhNbFJQYWcwcVl6QWZNSEFycXU2cTJ6a1Y2TkkyNGRKT2JxWWl6S3dvN3pqMEdLWXFMZ21UUkdCcndlNDFjSzV1Z1NpSkFPU0JGSkRlbG5GSFF",
-   "title": "Why the Fed Raised Interest Rates in December and What Comes Next - Norada Real Estate Investments",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZmhsNEk4R1FUREt2dEJLZXdDVXJSSGo1d1dlQzhNbFJQYWcwcVl6QWZNSEFycXU2cTJ6a1Y2TkkyNGRKT2JxWWl6S3dvN3pqMEdLWXFMZ21UUkdCcndlNDFjSzV1Z1NpSkFPU0JGSkRlbG5GSFFuemIwenR2bTQ0YW5ISFV4WVFXVjNmZA?oc=5",
-   "desc": "Why the Fed Raised Interest Rates in December and What Comes Next  Norada Real Estate Investments",
-   "source": "US Fed",
-   "publisher": "Norada Real Estate Investments",
-   "scope": "world",
-   "ts": 1797281296000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1ZuUGYwSEtEc3d3RUtreXp1YmpsSEZWYzUxT0p2azQ2Sm5PVWdZR3pPUmlOR3ZZMVJORGF4N3BfZXBQTWVrRmo3Zk1xeEVYQTF1WTlzTTA5WXFSYzdpLU9xUnJLTXVSUWlaUF9ObHZwVlZndm9",
@@ -262,16 +872,6 @@
    "ts": 1797279619000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ3RGLVJ4cXI3S3YtaDN2bV81NU5NejdkMXNGUVFON0VNNWZIWndTVWFWMk9odUxUcWljY3RZTDBXR3FEWW1wMG1oWFRIN2M1Z2RtTTZlVlVXWFROOW1yd1dUdmhOOVZ6bngwVVMwMFR4MnlzMjA",
-   "title": "President and CEO of Minneapolis Federal Reserve Bank on interest rate increase, AI - KYMA",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ3RGLVJ4cXI3S3YtaDN2bV81NU5NejdkMXNGUVFON0VNNWZIWndTVWFWMk9odUxUcWljY3RZTDBXR3FEWW1wMG1oWFRIN2M1Z2RtTTZlVlVXWFROOW1yd1dUdmhOOVZ6bngwVVMwMFR4MnlzMjA5dS10dUFNZHgyR0NaVTVCZmQtS1dncVRDYnZWcW1aTjNsZ2ttRTl3N0thN2QyUFlINDlJQnUxU3k2STczQTZBTGhWVkk3ZlpNeGdkRWV5YXhnbWFIMzFldF9GY0d3V2N3akFSWnpqZDNndg?oc=5",
-   "desc": "President and CEO of Minneapolis Federal Reserve Bank on interest rate increase, AI  KYMA",
-   "source": "US Fed",
-   "publisher": "KYMA",
-   "scope": "world",
-   "ts": 1797278356000
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoLVdvRUFjMEp3aXF3RGIzbTZUcW5JTUExZDRmak93RENWSDhBNzF1QWg1ZkZxeDJoOTVoX0syUUxab01oREpjdDJ4UUJuWFhh?oc=5",
    "title": "Macron calls for WTO modernization and IMF reform - Trend News Agency",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoLVdvRUFjMEp3aXF3RGIzbTZUcW5JTUExZDRmak93RENWSDhBNzF1QWg1ZkZxeDJoOTVoX0syUUxab01oREpjdDJ4UUJuWFhh?oc=5",
@@ -282,46 +882,6 @@
    "ts": 1797276803000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHh4b3Y3aFY3aE9ncndwekVNOVItLXI2RG5pVUl1RG9tSHFsY1kxTU9aV2prdjlraWZFR2dCRERuT0gwa0h2cWpCb0NKVUgwbjF6VjNNOVJwbnQ4OXhZQTZ3MEdQU1VQblU0MnFHU0J4SDg1ZFM",
-   "title": "Federal Reserve Interest Rates Now at 4%–4.25% After the December Hike - Norada Real Estate Investments",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHh4b3Y3aFY3aE9ncndwekVNOVItLXI2RG5pVUl1RG9tSHFsY1kxTU9aV2prdjlraWZFR2dCRERuT0gwa0h2cWpCb0NKVUgwbjF6VjNNOVJwbnQ4OXhZQTZ3MEdQU1VQblU0MnFHU0J4SDg1ZFMxaHhTU0xyWVVtOUlnNG53SG85VXNLajJHOWFYdmxfUlVRRzk4MTJ2eTNTdnVDM1ZLYjl6djVwcmlqOXNwOGdiU0k?oc=5",
-   "desc": "Federal Reserve Interest Rates Now at 4%–4.25% After the December Hike  Norada Real Estate Investments",
-   "source": "US Fed",
-   "publisher": "Norada Real Estate Investments",
-   "scope": "world",
-   "ts": 1797276195000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1k",
-   "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
-   "desc": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets  Reuters",
-   "source": "US Fed",
-   "publisher": "Reuters",
-   "scope": "world",
-   "ts": 1797275973000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0dJMjZia0VLSzk2V0J3NjZsQUtkVmZvd2I3eWExVW5ib2xGQ0FUdjVSaTZrdlZfZnhpYmo1ZmN0NjlTVEszYlpXcTdtQ3F5YVp5T3NZLXBKSGYwQ1AydjJXdXdBa2tFQ0xGY2V4SUlFbkkyYlF",
-   "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0dJMjZia0VLSzk2V0J3NjZsQUtkVmZvd2I3eWExVW5ib2xGQ0FUdjVSaTZrdlZfZnhpYmo1ZmN0NjlTVEszYlpXcTdtQ3F5YVp5T3NZLXBKSGYwQ1AydjJXdXdBa2tFQ0xGY2V4SUlFbkkyYlFQMUQ5NlBvSkNaUGhpMjJvTXh5ZjJrSkpGT01LZHhwS0szRUZVUUNzVUkx?oc=5",
-   "desc": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge  Yahoo Finance",
-   "source": "US Fed",
-   "publisher": "Yahoo Finance",
-   "scope": "world",
-   "ts": 1797274805000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVkxWcFR6V0wtamkyS2d6cTNtd0FkOXdESFY2MldyWXp3ZmprTTNWUm5sbnZUd3ZSbnFYVnFyLVVfeGRVUW5hZWFucENldlZtMzNISEFSYlMwOVNLVmNESnRMa2NJTjFLc0N5OVBwTUljdUoyQkl",
-   "title": "White House holds hearing on Fed Governor Lisa Cook as Trump seeks to fire her - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVkxWcFR6V0wtamkyS2d6cTNtd0FkOXdESFY2MldyWXp3ZmprTTNWUm5sbnZUd3ZSbnFYVnFyLVVfeGRVUW5hZWFucENldlZtMzNISEFSYlMwOVNLVmNESnRMa2NJTjFLc0N5OVBwTUljdUoyQklTX2FlazhnWFoyakxQSnR3QXgzSkR6bFVwVkc3OThuQ0xNbWNsX07SAaIBQVVfeXFMT0t3d0N4SHRjS095UHJjNkVZX25qTE9SZktsQjFVT05jem1kX1lvektNUzZObXNFN2djMEtWem5kUHJDMlVrNExldkJ6Sm5MZEQzUEFwRzJUTjZjVU9TSEtpZFBDVG5BRTc5a18tdFNaOUZramVFR1BXZktKRHdqZlU2MW01RjVJRlpXQndqUUQtUVBGUEJ6S21BbG1iYWZxZ2VB?oc=5",
-   "desc": "White House holds hearing on Fed Governor Lisa Cook as Trump seeks to fire her  ABC News - Breaking News, Latest News and Videos",
-   "source": "US Fed",
-   "publisher": "ABC News - Breaking News, Latest News and Videos",
-   "scope": "world",
-   "ts": 1797274167000
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYUpqTm9Od0RuWnFhN0pPbHdWa3JHMVpWVTdjakExYmNXWlFDT09oYTVZQjZraXQ5ZHRMN3Z2cFY3alRESXVKcE5PS1BoNW1WdEpLQjdtVm9IaDI1VHlRWEx5LVpvMFhpMTYyb0h2Tk83bXVGT2F",
    "title": "RBI's new NBFC rules: What problem is the RBI trying to solve? - CNBC TV18",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYUpqTm9Od0RuWnFhN0pPbHdWa3JHMVpWVTdjakExYmNXWlFDT09oYTVZQjZraXQ5ZHRMN3Z2cFY3alRESXVKcE5PS1BoNW1WdEpLQjdtVm9IaDI1VHlRWEx5LVpvMFhpMTYyb0h2Tk83bXVGT2FFc0pwTUozSVdIeHJXT2pycUZwZHIzY3pSLWRXeDFqRW1xN1g4a3lCbXNRc1Z6VTBJT1RhNkVhSEp6eld30gG3AUFVX3lxTE1GUnUzOXEzOGU4QjdVa2RRNHFVUjBMMm13WkNTMTRMOUR3OEFCRjJsX09rczJhNm42OFBQZ3BibzYxQ0VTM0xPWXV0dzFNSzJUTnJPekktTFp4d190SlNVWlhMeWw3cW41YnBhQ3BPT0p2Z0ltS1VWZ2w0eWFaaE5fZXpRS1NnLTcyTGNycDAxWlZFdTVVLTVOU3I5cHNFSnBPcXc0d2xkSkQ4VlpaNlp4dkQ5a0VoRQ?oc=5",
@@ -330,6 +890,16 @@
    "publisher": "CNBC TV18",
    "scope": "india",
    "ts": 1797273518000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZl9rSFptbExTUjVqQ2xMOTUyS1VZcUtlcmRFMkN0YnNYZm5NNVVkdmZYeGdhdDRWMXFvSkJ5WmZEdHdjMElIQlQ2bHVFZWZXTTRrQnZOQTA2UW1iazFDalVudlE4bmNSVVRJR2x6TzRTcWZzLWR",
+   "title": "Retail inflation breaches RBI's upper limit for second month, rate hike bets rise - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZl9rSFptbExTUjVqQ2xMOTUyS1VZcUtlcmRFMkN0YnNYZm5NNVVkdmZYeGdhdDRWMXFvSkJ5WmZEdHdjMElIQlQ2bHVFZWZXTTRrQnZOQTA2UW1iazFDalVudlE4bmNSVVRJR2x6TzRTcWZzLWR4UXBwSVdtT3cxMHlWSUFsOHQ5ckRqM1JQYjdGVVY3WW9RM2RVLVYzN01vUnhUN2ZpZ3NwVXRwU1IxODRGX3R6cjQ2Sllja2tjdk5tVWR4Sm51R1FXYWplTXpNOHJXUHVGYkNVVUszWmVWYnU2d25sSWF3TjlLdGJB0gHzAUFVX3lxTE9fYW0ybmdhYWJyQ3pIcnFnRXJPVUpwTHF1Z1Y4eVlJNmFXVE9hc0c0a3VCZG1va0tFWDY3ZlhrS3hNVXRfUFRiUFhZTXRMOXhDUzFnYTNJWkd6TVI5STg2X2NpWnNQa2xwcF9tU1ViSzlhQzVYOTRyUXk4ZHVSN05aUjU2WElzVDVHUXZGS3JwN3pxY0ZXdUlfUjBhdGJPWFBmUWJfSFNoODZPV3NMTFJmTFkwaU9UblVqbk9vRjFZTzl2QlRUeGxqRGRiazVmX2tlcnVPTS1zRmQwLThVTnpBS1REVmNVWFF2WVBMZ0poUHQtVQ?oc=5",
+   "desc": "Retail inflation breaches RBI's upper limit for second month, rate hike bets rise  The Economic Times",
+   "source": "RBI",
+   "publisher": "The Economic Times",
+   "scope": "india",
+   "ts": 1797273470000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenlwR0NzZHZReTJQNVV0d3pjRUc2RDcyS0dacGNjeDh1S1c0a1d2dFpTSmV3RE1Paml0YnpZMzNlSnpraF9yUS1WQzNkYnRnQkoyMFlJWGxKUkMtaU1rNVNPNEo1dndwVGlQUjBsWU9pQ3lyQ0p",
@@ -363,23 +933,13 @@
   },
   {
    "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUI1aEhFem12ekZZbGJqbDhPd3NqV0ZaemNRQWNMWTJjNEhYbWZBcUlMQmNxTV9ONDJwQ29nNmVWTEwyMmlnVTEwSnFkZ3NnTDZoV1hiUDNYWF9rdk9hdGlsMDRxY2F3ckFVNVJCdFp0YS1veXF",
-   "title": "IMF Says Zimbabwe’s Performance Under Program Has Been Strong - Bloomberg",
+   "title": "IMF Says Zimbabwe’s Performance Under Program Has Been Strong - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUI1aEhFem12ekZZbGJqbDhPd3NqV0ZaemNRQWNMWTJjNEhYbWZBcUlMQmNxTV9ONDJwQ29nNmVWTEwyMmlnVTEwSnFkZ3NnTDZoV1hiUDNYWF9rdk9hdGlsMDRxY2F3ckFVNVJCdFp0YS1veXF3YUc3cDZHRnJjTFF1bGdwRXRuUmxjOWpkWTNmcGl2d24wVmFRR0hMMXowZWV1aVhqRlh6eHVsX1hlNWtn?oc=5",
-   "desc": "IMF Says Zimbabwe’s Performance Under Program Has Been Strong  Bloomberg",
+   "desc": "IMF Says Zimbabwe’s Performance Under Program Has Been Strong  Bloomberg.com",
    "source": "IMF / World Bank",
-   "publisher": "Bloomberg",
+   "publisher": "Bloomberg.com",
    "scope": "world",
    "ts": 1797270358000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOTZHOVZJTk1FRDI2dEtxMk56dzhlV2dKWXZkRmlESTF0Mng4VnJvU2FZdktudlVET29kdnBFa3ZWT0RHc3JtcnFKUEg5bnNTYkU4SXYtMlBKU2tLR1BHOW9UNUlWV2VKQnp4VUlKY0JEZnJfdDJ",
-   "title": "Miners drag FTSE 100 lower as sterling slides - The Independent",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOTZHOVZJTk1FRDI2dEtxMk56dzhlV2dKWXZkRmlESTF0Mng4VnJvU2FZdktudlVET29kdnBFa3ZWT0RHc3JtcnFKUEg5bnNTYkU4SXYtMlBKU2tLR1BHOW9UNUlWV2VKQnp4VUlKY0JEZnJfdDJXWExUMWlTTEwzdGtmb0RLelRmQWkyeURwQU9hTFM1MjIxRkxndHFtb2xXWFdxR09DSk4xX1pzM3ZuTzQyd2FjN3dTZzNnMFBoTQ?oc=5",
-   "desc": "Miners drag FTSE 100 lower as sterling slides  The Independent",
-   "source": "ECB / Europe",
-   "publisher": "The Independent",
-   "scope": "world",
-   "ts": 1797269940000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMHJXNUVJcy1iVFBzalZHSjNVSEFSVDVldFlqMTUwMkthZXlVSldpenFEOThOVnYyZHdWVUtqY3dIZTVfSTlpMWZRTU0wZlRJb1k4N3NZTWViZHExcHA4YWhCSFJXWGM0cXJ2RVZiMVE2UlJPUXB",
@@ -402,16 +962,6 @@
    "ts": 1797268117000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSi15S05FTVl3WWJocmc2WFFaLWs4Z3JzTUxqb2Z3c1VYR2pTT3FieVpYSEVNU3B1NHlfclRzQ05weTd1VWx5b181aDlodDlRWmRyUnhpVFgwOGFrXzFMZ1VrdnlzckhJQlJfOG5VbWhaWGxYTWV",
-   "title": "Dollar holds near 21-month high as euro slips ahead of central bank decisions - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSi15S05FTVl3WWJocmc2WFFaLWs4Z3JzTUxqb2Z3c1VYR2pTT3FieVpYSEVNU3B1NHlfclRzQ05weTd1VWx5b181aDlodDlRWmRyUnhpVFgwOGFrXzFMZ1VrdnlzckhJQlJfOG5VbWhaWGxYTWV0NDdNQzl2bE1YeTl5Wm9mOGVFMDRPY3E3NC1uWnNxaU1teTVDVkYxbk1oMzFvcjcybw?oc=5",
-   "desc": "Dollar holds near 21-month high as euro slips ahead of central bank decisions  PrimeXBT",
-   "source": "ECB / Europe",
-   "publisher": "PrimeXBT",
-   "scope": "world",
-   "ts": 1797267726000
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRWkxUmJ4c19mSDMyUUFUak5fSVRHQ3JBWUtydy1rY1RiQ1NYaW4zLWFsaGlRUFlVM2dhanRlVlRvVVdIOWZnVW91NU9uN0VyMl9VQjVkbXh3MzE2M3ZOM0xpLUpNdGFYZk00LXJKTzBfcy1OaXB",
    "title": "Retail Inflation Hits 6.17% In November, RBI Faces Rate Dilemma - The Quint",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRWkxUmJ4c19mSDMyUUFUak5fSVRHQ3JBWUtydy1rY1RiQ1NYaW4zLWFsaGlRUFlVM2dhanRlVlRvVVdIOWZnVW91NU9uN0VyMl9VQjVkbXh3MzE2M3ZOM0xpLUpNdGFYZk00LXJKTzBfcy1OaXBvTVNXUV9RTmpwa0lWTkRVYlk3V2JTejRZcWxzcXdYSHVR0gGkAUFVX3lxTE9FQjFfdkd4MEpGWnFFSGFPU3pfRTFJVlBjNHFPQ3hvWm5UUTlSaEtmeVpQTndzUlZYMmVXNkpPZXBXUEJvczNrUHpRYUJwczNsd2xYaGVKY0EyRGZCZXJaU3g4TGdSY3ZucS1HRktJYU14bXBYRnN0QlVJYlVuX1pETTV0MzZoMDIzYWZDcVhPNEh4MkE4eG1ucHU1NkJqSEVsX2pM?oc=5",
@@ -432,22 +982,22 @@
    "ts": 1797267334000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tSG44TFdDWkVua2VIeURXMjEyYzY2OENjZVJYdFc4OHYzVXRGSk5LQ0ZVb3liOGVocC14Q1VvbWxBdnNtMkRWUVNFcTlyeU1UQTJJV0RGOEE3cG5iY1E3ekNTbEVpY0o5UEl4SHF1QkhVVnRBWmc",
-   "title": "Dollar Holds Near 21-Month Peak as ECB, BOJ, BOE Rate Calls Loom - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tSG44TFdDWkVua2VIeURXMjEyYzY2OENjZVJYdFc4OHYzVXRGSk5LQ0ZVb3liOGVocC14Q1VvbWxBdnNtMkRWUVNFcTlyeU1UQTJJV0RGOEE3cG5iY1E3ekNTbEVpY0o5UEl4SHF1QkhVVnRBWmc?oc=5",
-   "desc": "Dollar Holds Near 21-Month Peak as ECB, BOJ, BOE Rate Calls Loom  BigGo Finance",
-   "source": "ECB / Europe",
-   "publisher": "BigGo Finance",
-   "scope": "world",
-   "ts": 1797267300000
+   "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPakh6Ymx3anA5OVJiUUp1ck9Gb0EwSnlNd0IxSjEwTlQtYVRYVVhFUDFtMXF0a1B0LXpaQ2xuRGs2b1FPRkR1TkNBQklreHBFNUw2UUNlRmRTTFFBb0Y2MDZfSVFfdFB2WkcwcG9nblo4RDlzRzM",
+   "title": "India inflation, record trade deficit keep RBI under pressure - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPakh6Ymx3anA5OVJiUUp1ck9Gb0EwSnlNd0IxSjEwTlQtYVRYVVhFUDFtMXF0a1B0LXpaQ2xuRGs2b1FPRkR1TkNBQklreHBFNUw2UUNlRmRTTFFBb0Y2MDZfSVFfdFB2WkcwcG9nblo4RDlzRzM1YUZrVnVwbU9fSENYNzNHN0U5U2l4N1NQT2FiUG1ydjRTdFJWTGJIMkdlLUpTV1U2SXowanZINDlWdEdIQ2tmVWgtdnBiRVBybXR1ZDBsWTQtMF9xUDbSAdIBQVVfeXFMUGFRdjZ4UDdKd2RKNXFCX1NqS1M4VTI5MXowSC1SM1BFaDIxbUVCYlNHNDdmd1pXdzR6X1lER2Y4ci1NUXJDbDNkTFowZXNGTVJCanc0c3hBdGtMdElESUV3Q1BfUzJGUkwyN1FUTW5ZUzZGYWUtbHNPUG8zTkcwRjIxbm9jODhvZnRXcldZTTh4akhVQnBXUWk3aTVSNjE5bURfY19zb19VdldLZDJ5TmdyVzNtVXZGVGVvVExMd1VFZzJxRUZUZ0JKQ0FyZUhySlVR?oc=5",
+   "desc": "India inflation, record trade deficit keep RBI under pressure  Livemint",
+   "source": "RBI",
+   "publisher": "Livemint",
+   "scope": "india",
+   "ts": 1797266898000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWNNV1RIYjRHQVlQY0NCc0VPRldMWmpmdnRzMzVkUk02U19KNURkUW9pdHBmX0Zlc3h3aG94MXAyTjR0SF9XYlEwYkVUeXBhNkVlTHBfR1Z0azNKeUdmS3RMWE9oenBxUVd5WjNaUzZMc0txa29",
-   "title": "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast? - FOREX.com",
+   "title": "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast? - Forex.com",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWNNV1RIYjRHQVlQY0NCc0VPRldMWmpmdnRzMzVkUk02U19KNURkUW9pdHBmX0Zlc3h3aG94MXAyTjR0SF9XYlEwYkVUeXBhNkVlTHBfR1Z0azNKeUdmS3RMWE9oenBxUVd5WjNaUzZMc0txa29RYUZIT0pPc3QyWnRvbWE2cWtBRkRYMXNZTlRveXMyOGNWODFwX0hSblpfa2h6eThCY1E3aEVVN0lsQXBNeW1uR0E?oc=5",
-   "desc": "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast?  FOREX.com",
+   "desc": "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast?  Forex.com",
    "source": "ECB / Europe",
-   "publisher": "FOREX.com",
+   "publisher": "Forex.com",
    "scope": "world",
    "ts": 1797266098000
   },
@@ -462,34 +1012,14 @@
    "ts": 1797265945000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdXdtYXFMdElJdldGRlhzU2t0WUl4cTVteUJtZFZSZ2RqVGxzWmVoRDFpRlV0UW1nbDVIQzg0OGhqN0xrRExENnZkUTRRZ1hmd2NZdXZrRDJtdDAwWGZWaklfWDdpa21ET2lyUlVma01yTVhnQ1M",
+   "id": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOHBMcWFXbTZwVl9od09aTzhHMDVzaVEzeEFtU1BaUHdNVE5rbUd3eTE3TC0wVjY3OGQzdTl3cEpPQ1dUOHlWdXhYWVFLS0Myc3JQSDQ5dW9Kb29zXzhFOUYtdzhyYl9rQXlMbGdaUDJUeEZJdHp",
    "title": "SEBI proposes debit freeze on demat accounts inactive for five years, closure after seven years - Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdXdtYXFMdElJdldGRlhzU2t0WUl4cTVteUJtZFZSZ2RqVGxzWmVoRDFpRlV0UW1nbDVIQzg0OGhqN0xrRExENnZkUTRRZ1hmd2NZdXZrRDJtdDAwWGZWaklfWDdpa21ET2lyUlVma01yTVhnQ1MyenozcVNPMTZoVnVGWGVzUC1aM29lbEZtQkdnaU5NR3B0eC01WXhES1QzNW0wcWVPZk5TRXlwZDVjMm9LcUw1Vmp5NF8xVGU2OUtZVG5UZ2w4cFJiZHRYZ0dHbWMxUC1IbnV4WERWS3dBN2I0V2xvejY2RXgwejZoY1VJN1BXY1HSAfYBQVVfeXFMTXV3bWFxTHRJSXZXRkZYc1NrdFlJeHE1bXlCbWRWUmdkalRsc1plaEQxaUZVdFFtZ2w1SEM4NDhoajdMa0RMRDZ2ZFE0UWdYZndjWXV2a0QybXQwMFhmVmpJX1g3aWttRE9pclJVZmtNck1YZ0NTMnp6M3FTTzE2aFZ1Rlhlc1AtWjNvZWxGbUJHZ2lOTUdwdHgtNVl4REtUMzVtMHFlT2ZOU0V5cGQ1YzJvS3FMNVZqeTRfMVRlNjlLWVRuVGdsOHBSYmR0WGdHR21jMVAtSG51eFhEVkt3QTdiNFdsb3o2NkV4MHo2aGNVSTdQV2NR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOHBMcWFXbTZwVl9od09aTzhHMDVzaVEzeEFtU1BaUHdNVE5rbUd3eTE3TC0wVjY3OGQzdTl3cEpPQ1dUOHlWdXhYWVFLS0Myc3JQSDQ5dW9Kb29zXzhFOUYtdzhyYl9rQXlMbGdaUDJUeEZJdHp4MFh0QUJxVmhwUWRUX1duanpBbHoxaXExczVVWkg1Q011X1N4TnVjU1ZtRmFueldyN0Q3d05FbldLR2ZBZjlxNWZXV2IwNGNuX3hJbGpob3FZM1lvRjFYTnJjeTN2dWpWWkVJVEVqVWtQM1ktV2k1UUJteWoyZGtqUDnSAfYBQVVfeXFMTXV3bWFxTHRJSXZXRkZYc1NrdFlJeHE1bXlCbWRWUmdkalRsc1plaEQxaUZVdFFtZ2w1SEM4NDhoajdMa0RMRDZ2ZFE0UWdYZndjWXV2a0QybXQwMFhmVmpJX1g3aWttRE9pclJVZmtNck1YZ0NTMnp6M3FTTzE2aFZ1Rlhlc1AtWjNvZWxGbUJHZ2lOTUdwdHgtNVl4REtUMzVtMHFlT2ZOU0V5cGQ1YzJvS3FMNVZqeTRfMVRlNjlLWVRuVGdsOHBSYmR0WGdHR21jMVAtSG51eFhEVkt3QTdiNFdsb3o2NkV4MHo2aGNVSTdQV2NR?oc=5",
    "desc": "SEBI proposes debit freeze on demat accounts inactive for five years, closure after seven years  Moneycontrol.com",
    "source": "SEBI",
    "publisher": "Moneycontrol.com",
    "scope": "india",
    "ts": 1797265076000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdFBYUGZwTDBzNXBQVXRyVU1VYk9tRUl4bzljYnFlX1RiTmpvdFZLRHZ4MEo3anZ3X3dkZGhyeTlERXJCR2paemU1MHl4RkdVbzUzRUo5dEV3Wks1bHBGQ3ZObjVQLXV0TW8wRExwODFQakNjS21",
-   "title": "Stocks Higher as Busy Week Begins - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdFBYUGZwTDBzNXBQVXRyVU1VYk9tRUl4bzljYnFlX1RiTmpvdFZLRHZ4MEo3anZ3X3dkZGhyeTlERXJCR2paemU1MHl4RkdVbzUzRUo5dEV3Wks1bHBGQ3ZObjVQLXV0TW8wRExwODFQakNjS21qWWpPcXl5eHVBUEx6Zm1UdXhrNnRwVWZEWndTcWs4NTY4?oc=5",
-   "desc": "Stocks Higher as Busy Week Begins  TradingView",
-   "source": "ECB / Europe",
-   "publisher": "TradingView",
-   "scope": "world",
-   "ts": 1797265059000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTzQzLTJJMzlzeE01bm80ZlJFdGxqWlZ6N0tJOTNjaWFNaTVtU3NFUDJ0M2VCSndVb0FjX01VTGlLc1o3UlUyd1ZXZTRXeDBXRTZMV0ZnNnNtV2ZUak9kbFNrNDRuUUVNNG5jeTUwVGpzRnlreXF",
-   "title": "White House says there is no active criminal investigation of Federal Reserve governor Lisa Cook - PBS",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTzQzLTJJMzlzeE01bm80ZlJFdGxqWlZ6N0tJOTNjaWFNaTVtU3NFUDJ0M2VCSndVb0FjX01VTGlLc1o3UlUyd1ZXZTRXeDBXRTZMV0ZnNnNtV2ZUak9kbFNrNDRuUUVNNG5jeTUwVGpzRnlreXFSV3VOcjdwNXU3RkVObEs4b1g2WkNhOHU5VWdHU0ZSMnhwREZkcUhmQ2FjUHNGdDB5clFhUW16bXJQTk1iOGR3SE9aV29XcW1CeVhaNU9LTHdDU0p4bG5OaTA?oc=5",
-   "desc": "White House says there is no active criminal investigation of Federal Reserve governor Lisa Cook  PBS",
-   "source": "US Fed",
-   "publisher": "PBS",
-   "scope": "world",
-   "ts": 1797264909000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZGZlMXJNbzNfOTlTNjFSdFA3Qndqd1praUo0MFp3cVl3eUQtVHFIWWN3Q2MwUXZmV3ltSlc3NW8zdmVLd3JHQkZxUEdYalVDZjhMVlE1Wm1RRDAwaUVmdUlVNHgyQUdMdGZObGt3OUZqYTJhamR",
@@ -502,24 +1032,24 @@
    "ts": 1797263736000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQjVnTDZjel9jN0ZjUHBFVG5WWFZJQXpqVHVUR2tqLWRxRVB2bVhaMW9uVk9iU19YYUtmZ2pPWVdPSDEzLTl0NzJFQ29mUVhVME91dzZ1RV9KUkFhbENCVDY3eXdGYkxPclYzUlRFQmlXR0xtVl8",
-   "title": "Indian Inflation, Record Trade Deficit Keep RBI Under Pressure - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQjVnTDZjel9jN0ZjUHBFVG5WWFZJQXpqVHVUR2tqLWRxRVB2bVhaMW9uVk9iU19YYUtmZ2pPWVdPSDEzLTl0NzJFQ29mUVhVME91dzZ1RV9KUkFhbENCVDY3eXdGYkxPclYzUlRFQmlXR0xtVl85WU5hUFZORFlOTVhNeTNsdnV5WC1uUFQ4SjNVVFhNcEpUUzJMaUlmVUpqNE9QcHZqU3NnVm9yRFUwSjZn?oc=5",
-   "desc": "Indian Inflation, Record Trade Deficit Keep RBI Under Pressure  Bloomberg",
-   "source": "RBI",
-   "publisher": "Bloomberg",
+   "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT3pZaVgwZkF3WFpZYl9rOFg3djZZSjcxZ3Y4eThONUZaOUltend6ZEJ3ZTNOLUx4Vmc2bW5DSVVGLTZLVjRWQ1U0aXZJWmZ2QzRSZVZCWWs0YzQyT2hmdlpVMmhHcTlveExEZTVrLWpNYzJVNUt",
+   "title": "Sebi proposes freezing demat accounts inactive for 5 years. Check details - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT3pZaVgwZkF3WFpZYl9rOFg3djZZSjcxZ3Y4eThONUZaOUltend6ZEJ3ZTNOLUx4Vmc2bW5DSVVGLTZLVjRWQ1U0aXZJWmZ2QzRSZVZCWWs0YzQyT2hmdlpVMmhHcTlveExEZTVrLWpNYzJVNUtiQVY4LVVZRGlvZVR3WmZLR0w5ZnB5RkRGQWg1WTc5STVfUEY4azJYcjJQMjNLYTFRbl9TOV9IVURqemdfQTBzY3dyZkRaYWtXUVE2Q3VQckJqdlpjeFRFUk1KN2c0RzdJU1BlT0tYQVVR0gHkAUFVX3lxTE9wYk9xS0pxYVJ5ZmJIczhTY2gxVXRwcFJoWklUMm5rMTRoYnNKQ1c0LUVteXJnVjBRak9rNkRZN0w5QWNfdWt2MWdxcnFVWTNZLXVxQTl6VllsT3duZHlpZGhNY3NIZkhlOTVjV2VOWlFpbWdkQVNrek1JcmdzMkZxMWZYUTdkbGVGU1BvekhNY1cwWWhEY3hlLUg3TXplcllBczNUWHVQY2VGb1RXUEpkZGVrN3kyWWxSbm5YYXl3aHJpT3RhR2l0TEVGWVI4b2kzQlpydXNEOUVNTU1iSTdERWFKYQ?oc=5",
+   "desc": "Sebi proposes freezing demat accounts inactive for 5 years. Check details  The Economic Times",
+   "source": "SEBI",
+   "publisher": "The Economic Times",
    "scope": "india",
-   "ts": 1797261906000
+   "ts": 1797263469000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVHUwSWl6UVZZNUt4MEw3el9JbFY4VGZoWkxFTEFHaC1lZncyd01meENKZjkyTGZVTERYVEtPMFdqMV9jZGVVYWg3VFlkOWhmRXYyLW0zOHMxV1g4dzc4b1M4Vi1DVTZxQmtNZTc0SU5hOXZtNHB",
-   "title": "Bitcoin falls below $47,000 as traders price in more Fed rate hikes - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVHUwSWl6UVZZNUt4MEw3el9JbFY4VGZoWkxFTEFHaC1lZncyd01meENKZjkyTGZVTERYVEtPMFdqMV9jZGVVYWg3VFlkOWhmRXYyLW0zOHMxV1g4dzc4b1M4Vi1DVTZxQmtNZTc0SU5hOXZtNHB2YUxKQlNnWm9Ob29kd3ZEc2F6SmgyaVBJMGwtNTJ4aGhNNTBsdl9MaUlDN3dsWktYZWc2MmF4QlI1SWFibEIwUWZBaU0zVnQ0QU5KeEtnUFNmcHNJLTZVdHNfcEFr?oc=5",
-   "desc": "Bitcoin falls below $47,000 as traders price in more Fed rate hikes  Yahoo Finance",
-   "source": "US Fed",
-   "publisher": "Yahoo Finance",
-   "scope": "world",
-   "ts": 1797260700000
+   "id": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOemZYZjRPTGRiaU85c29IZWVqMGZLU2NNZHdYZ2NjTmZ2QXpMZ2lxYzBjUkpxODh0ekl3NjRvN283ZXJiRVNRSW9XUTA5YTRFUW9TVjFpeGtqeWo4aGY3VTUxSUFIZDIxcHNxeG5KeWJZWERBX2c",
+   "title": "SEBI reportedly plans regulated pre-IPO trading: Will investors finally get an alternative to the grey market? - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOemZYZjRPTGRiaU85c29IZWVqMGZLU2NNZHdYZ2NjTmZ2QXpMZ2lxYzBjUkpxODh0ekl3NjRvN283ZXJiRVNRSW9XUTA5YTRFUW9TVjFpeGtqeWo4aGY3VTUxSUFIZDIxcHNxeG5KeWJZWERBX2cza3I4emkweDZXVWVDbVBSOHBBZFFtQ0Y4amxZaFQ2ZXI0Vk5OOTlScFhldldzVGVicTdld001UXl5cnJjWGJGdXEwMVFlVENmRVNLSkhSdncxcWt4aUwzTzNuNE9qeGpCZVlVRTVCaldPenQ3NXJpNDAxMl9CY1dLSWRNMmNvVW9QdW4xUnRGRnBtcnd1a0U3RFZfd9IBjwJBVV95cUxQejV0MWFOZHg4eEpTYXgxU2doZ3ZRSUF6SXBfS3dGZEJQZlJFcU53YlRvUkNiZ1Z5MndzNGpUbTFJcm1JVTlZSi14ek8tWmVTcnRJSTJ0Z1VyTEkwVkkyUHQ3ZmM4Z2RoZHZ4TDdaUXRld3A3QVZJSUlZdzE5S2l2cWMzdHlSM01LU1RQaG1WbVRvaURPRzFkUExCSk8wZE1RSVVNUUptVS10V3RLQUVlOEdiVHh1Q25RU1dndDB3YzZodnpQZXlaYVFqM01oUjFHUWh5WFdqTjhBVWZxWmhwMU1FZUlvQkRlSmpfd1I0TDRsU2NsbUpuYmltbktzcm9vd25pblNPY2VveUNRUFBz?oc=5",
+   "desc": "SEBI reportedly plans regulated pre-IPO trading: Will investors finally get an alternative to the grey market?  Livemint",
+   "source": "SEBI",
+   "publisher": "Livemint",
+   "scope": "india",
+   "ts": 1797263316000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdXN5QlZycDRyeVhzTjV2aGE3bU1tRXVXNVBsRElLdjRFMnVfMnY2eDNpWUR6cEx4ZFgybUdmbGdnajBZUEY5UXBnYk1URms4WTdPOXJ4cXAxREVWNmZJUzUwbjRMQml1MG14RkpFc0ZCQjdQbUF",
@@ -532,36 +1062,6 @@
    "ts": 1797260495000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakNwakFPcVItWnB5TnVucGpZajFZeHFNanB0cUotMWdXbGY5clZYd0hndC1Ccnl3TVhuc01BYkpFbmFRVE8xeTZhM2JkYVJyTmpDUElvc0JkTFplQzVwb3o2b0xRM3ZkSS1nQTNHR1lWTW1BR3F",
-   "title": "Stocks See Support Heading Into Busy Week - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakNwakFPcVItWnB5TnVucGpZajFZeHFNanB0cUotMWdXbGY5clZYd0hndC1Ccnl3TVhuc01BYkpFbmFRVE8xeTZhM2JkYVJyTmpDUElvc0JkTFplQzVwb3o2b0xRM3ZkSS1nQTNHR1lWTW1BR3FXcmJsblI0WVVwdzhXdXVEdlpHNV8zSFJXUEdZNmU1TXRKaVpZTk81aHlidmc?oc=5",
-   "desc": "Stocks See Support Heading Into Busy Week  TradingView",
-   "source": "ECB / Europe",
-   "publisher": "TradingView",
-   "scope": "world",
-   "ts": 1797260241000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVFpWYlZMTXlhVGpHSnkxYkNaWWVwUDIzMTFkd09WYkRHT3UtbzkzODVqNWhORzc5U01LR29qTFRiZzhscTNENTB5MUJTaDV4aG9RRmt5WlFqSTRnMFkxdWNhb1p4amUtQXNvUUZyZHNDaktpLWR",
-   "title": "The Fed Just Raised Rates. Here's What It Means for Annaly's 16.7% Dividend. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVFpWYlZMTXlhVGpHSnkxYkNaWWVwUDIzMTFkd09WYkRHT3UtbzkzODVqNWhORzc5U01LR29qTFRiZzhscTNENTB5MUJTaDV4aG9RRmt5WlFqSTRnMFkxdWNhb1p4amUtQXNvUUZyZHNDaktpLWRMZ0E5QXQ2MTg4b2ZtdlFnQlBiWGlYdHdzY0UzNUNwTnBLQlVn?oc=5",
-   "desc": "The Fed Just Raised Rates. Here's What It Means for Annaly's 16.7% Dividend.  Nasdaq",
-   "source": "US Fed",
-   "publisher": "Nasdaq",
-   "scope": "world",
-   "ts": 1797259920000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQjU1MU10bVNRYVhFd2N5Qkx6dzlBcVgxM3I0YlZzSXJPZ1RhRERGbFdtZi1tNEN1dmpxeGp4di1QUms5MlFnU2F4YlFEa2FHQTdlN3VvMkNjcGExX2RaMEFvdktBNXQ2blVZZjBKVkNRanFhbjh",
-   "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune - Omaha World-Herald",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQjU1MU10bVNRYVhFd2N5Qkx6dzlBcVgxM3I0YlZzSXJPZ1RhRERGbFdtZi1tNEN1dmpxeGp4di1QUms5MlFnU2F4YlFEa2FHQTdlN3VvMkNjcGExX2RaMEFvdktBNXQ2blVZZjBKVkNRanFhbjhzOW0zN3U1RWNRekVxRVZKTFB2S1E?oc=5",
-   "desc": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster | Chicago Tribune  Omaha World-Herald",
-   "source": "US Fed",
-   "publisher": "Omaha World-Herald",
-   "scope": "world",
-   "ts": 1797259500000
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdmxKZTlFX0w5cHpFejMtRnZjSGlDazF6X1E3Rkl2bF9WQ0hpYmk3Z0c3X1NYaUJMU0h4Z3F3U0lFQmthNm5rNXh3b0dTblU3S1FnekpsU0NSeUhPM1VwYUVMQzd0ZDQtSGNmWmhiTG9BdXNoUV9",
    "title": "Fed's Musalem tells CNBC that interest rates need to rise - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdmxKZTlFX0w5cHpFejMtRnZjSGlDazF6X1E3Rkl2bF9WQ0hpYmk3Z0c3X1NYaUJMU0h4Z3F3U0lFQmthNm5rNXh3b0dTblU3S1FnekpsU0NSeUhPM1VwYUVMQzd0ZDQtSGNmWmhiTG9BdXNoUV9YenJZZ28zU3BzQ1ZSRHA3TzB5WndaV0lDdzZ4NUd3UUZXa1FmWVE0M1dHaXc?oc=5",
@@ -572,24 +1072,14 @@
    "ts": 1797259303000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkZfU3pVTUhWUk90SHhnaWo0cWlCWWxyRFlKVi0tWEtLYTgwVmpzLVVoTmtMNW8wal9wUlFweHRpXzNyUWpNNWVYVXVsS3JTOWVPUy03cjlMX0ZrYWhua2NIdi0zVXhpUzdmUUxHU3BSYzFaUXp",
-   "title": "Fed’s Musalem Says a ‘Few More’ Rate Hikes Needed to Tame Prices - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkZfU3pVTUhWUk90SHhnaWo0cWlCWWxyRFlKVi0tWEtLYTgwVmpzLVVoTmtMNW8wal9wUlFweHRpXzNyUWpNNWVYVXVsS3JTOWVPUy03cjlMX0ZrYWhua2NIdi0zVXhpUzdmUUxHU3BSYzFaUXpzdGVPYk1VU2tjckJSN3E5bWNWaGVwSkdwb2hIT0NvUFFEdmQwSFk1bFg1U3E0RTB0Rk0wdWMxWDA5VDNvWQ?oc=5",
-   "desc": "Fed’s Musalem Says a ‘Few More’ Rate Hikes Needed to Tame Prices  Bloomberg",
-   "source": "US Fed",
-   "publisher": "Bloomberg",
-   "scope": "world",
-   "ts": 1797258304000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rdjJKcndSSFZHcmhndXFpR0VSVlB6VkZRWVRkeklwaTduaGVDakpQZkswRElYNGNJTTFoaGhoNHRwakVQMno4UnY5RDh3Mjk4M2hiNjhURk1wcC1GNkdSUi1EdG5jS211Nko1UEZR?oc=5",
-   "title": "Small Rate Hike, Mountain of Uncertainty - Palisadian-Post",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rdjJKcndSSFZHcmhndXFpR0VSVlB6VkZRWVRkeklwaTduaGVDakpQZkswRElYNGNJTTFoaGhoNHRwakVQMno4UnY5RDh3Mjk4M2hiNjhURk1wcC1GNkdSUi1EdG5jS211Nko1UEZR?oc=5",
-   "desc": "Small Rate Hike, Mountain of Uncertainty  Palisadian-Post",
-   "source": "US Fed",
-   "publisher": "Palisadian-Post",
-   "scope": "world",
-   "ts": 1797258000000
+   "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQnRjOHNid2ZOWUQxLW1ldURUWjBreE5jUmtFM0pCWE5TSXpwOEZKUV9OMVNvQUNhTXRxdjBGWUIzQUk0aUtwTVpTT0dmbkRqaGFEeERWSmdiRTZsMG9IMGJYeGJqVk55cUo0b1NhaE5DVHZsUzB",
+   "title": "Sebi developing AI tools for early detection and curbing pump-and-dump scams - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQnRjOHNid2ZOWUQxLW1ldURUWjBreE5jUmtFM0pCWE5TSXpwOEZKUV9OMVNvQUNhTXRxdjBGWUIzQUk0aUtwTVpTT0dmbkRqaGFEeERWSmdiRTZsMG9IMGJYeGJqVk55cUo0b1NhaE5DVHZsUzBMbW5ONUszSVJYMGdxSENOYjd6enNta3l5WEh3dmZ5X3hOaXlJb2twQTFualFxdmMxenowZmJHaTBaV3M3YVl1T2FRRWJSMmFJaFN4UUR0NXM0dERwYWhybHE0Z1Q0cS1sdmF5dWhiZXlwUFMwN1HSAeoBQVVfeXFMTjhXSWtWYjhnS2JiUDdnSnNFR0xmNm4xZUxQRmdPNVUxb1NvRFZ4eTdpdm9vejlsaE95LW42R2VHeGlFTTBGREFBVE9Yc3hZVDRRSVJBLWlXcUJISDlMWHV1b3Z0VWdzUnM1TDdodmdmZ3REdWg2N2RvdmtibnBoUFlFalFzZXpZaERXQ3VtNXhzN3dKMjdaNDFTeWVkOC03VWFzYlJLTmNMM2h6NjVIcUs4WjFFUGJzMVBmQWlGVzh1X3RZdzFjSjlMV2ZQaVpJSHB3SUtPcFpVNkZCd05DNW55QjEtVE53UHZB?oc=5",
+   "desc": "Sebi developing AI tools for early detection and curbing pump-and-dump scams  The Economic Times",
+   "source": "SEBI",
+   "publisher": "The Economic Times",
+   "scope": "india",
+   "ts": 1797258546000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORExKdlN4dC14R1I4VjA1blNHQTE5VHBINVNKN0pZaENRZk5OT3lfNWdBZDh2Q3c1SDhFMGV5OUtIaS00NDc0TVNTcmFzNlV4dGRhcVhFMGlnRnJwNWVNZHdkYWJTdDZOSEFQUDM1Y2wtUWhoTXB",
@@ -602,24 +1092,14 @@
    "ts": 1797256844000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZHRJUm1PaGdtRmFsQWdXb3ZjLS1rOURyQzZ6RC0tNlVoU0o5RkxJT2JGZTd5eFRmMC1CNjQ3bkFwdDJaby1EQ1NIWG04OU42bG5ZWlEwVE5yU1V4S3ZzRjBGMWMwdmdDMWNqWjRFbWM2ckIyQTd",
-   "title": "Federal Reserve Raises Interest Rates as Farm Debt Mounts - 95.1 The Bull",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZHRJUm1PaGdtRmFsQWdXb3ZjLS1rOURyQzZ6RC0tNlVoU0o5RkxJT2JGZTd5eFRmMC1CNjQ3bkFwdDJaby1EQ1NIWG04OU42bG5ZWlEwVE5yU1V4S3ZzRjBGMWMwdmdDMWNqWjRFbWM2ckIyQTdsdTV4ZzU5eDJ3RkFTSU9TVWFWWUtGRHFua3lOVVZWVFBj?oc=5",
-   "desc": "Federal Reserve Raises Interest Rates as Farm Debt Mounts  95.1 The Bull",
-   "source": "US Fed",
-   "publisher": "95.1 The Bull",
-   "scope": "world",
-   "ts": 1797256813000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5TTFicTRwdTNGbzBGZ1JuelJrRVNmN1hxVl9VWHlDTlhpR2lJM0EwdUZSZW44ZTRaeXZDN0ZSekliQlZoYUdlNk9teGR3REJib2tDNnB5WFN2bDNDYzU4TDgxbmdIRkNvY3FB?oc=5",
-   "title": "Dollar rises before ECB, BoE and BoJ decisions - CEO Magazyn",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5TTFicTRwdTNGbzBGZ1JuelJrRVNmN1hxVl9VWHlDTlhpR2lJM0EwdUZSZW44ZTRaeXZDN0ZSekliQlZoYUdlNk9teGR3REJib2tDNnB5WFN2bDNDYzU4TDgxbmdIRkNvY3FB?oc=5",
-   "desc": "Dollar rises before ECB, BoE and BoJ decisions  CEO Magazyn",
+   "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY05iS3piRlIyblVpckxobEozSFhlNUZmaGxDQy1wLVdxbmhSOEg5REZSdlZqY0dnWk91QVFlMEhCS19ta3ZvYWJsbnExcEFxaXhFQ3ByVUcwUm1jNjZYNDJleERJWGJfdklZVXJGSUU4bUZENlR",
+   "title": "Global stocks rise, euro stays near 21-month low ahead of central bank meetings - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY05iS3piRlIyblVpckxobEozSFhlNUZmaGxDQy1wLVdxbmhSOEg5REZSdlZqY0dnWk91QVFlMEhCS19ta3ZvYWJsbnExcEFxaXhFQ3ByVUcwUm1jNjZYNDJleERJWGJfdklZVXJGSUU4bUZENlR3eHZsalV3QmpIMEdQTGNhWVpTWGZ5UnBrbWFaaDFpQVp2bmhqQVBwYWpXYVp0TlEzdVRyaHg4VHpqUVFhYTQxWFlM?oc=5",
+   "desc": "Global stocks rise, euro stays near 21-month low ahead of central bank meetings  Kitco",
    "source": "ECB / Europe",
-   "publisher": "CEO Magazyn",
+   "publisher": "Kitco",
    "scope": "world",
-   "ts": 1797255515000
+   "ts": 1797255485000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaHRDTVhmVnJFWl9KUnV0aTdTU28xUUlvUndHdFpWS0xhSHpGTlc0cExNY1hueTFMSTh0bzRGRlg4Qzg5Yi16dWk4TFFjR0pnYndGMUgxNWozMmtZQXRSNHBuYVFGR2Rpc3BKM2VROU5KOUdpRTd",
@@ -642,14 +1122,34 @@
    "ts": 1797254219000
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaXN0amNqV1YxME5ESHhqMklsczA1QTFtay1yY3dLMnc0RE1SbExVcUZydlpMZEQzUDNaSUsyd3hQTTVNWEduY0Nwa2tNV1UzVVVKdHZ1TXBMdlFtUXdWT29NNGEzNTExTGxJLXRyN1RMZFdONkN",
-   "title": "The Fed Just Hiked Rates Again. How Many More Hikes Are in Store? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaXN0amNqV1YxME5ESHhqMklsczA1QTFtay1yY3dLMnc0RE1SbExVcUZydlpMZEQzUDNaSUsyd3hQTTVNWEduY0Nwa2tNV1UzVVVKdHZ1TXBMdlFtUXdWT29NNGEzNTExTGxJLXRyN1RMZFdONkNQMVkwdm1UdHotdEd1ay1tOUNpT1VlMUU5WjBkUzh2ajNDcm9tY1RScElvRFdsU3kwVHZrUQ?oc=5",
-   "desc": "The Fed Just Hiked Rates Again. How Many More Hikes Are in Store?  The Motley Fool",
-   "source": "US Fed",
-   "publisher": "The Motley Fool",
-   "scope": "world",
-   "ts": 1797253202000
+   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWnl4VHZNcGVKZW1PYkpsQlNYTDhEQmhhZktITFFUNF9Wckd6a2tYRWxMQWpFc0dhQ0RGY3lFSGdvUHFtYjVZSGhfSThwXy1oM3hPREZWQk5XUUdIWFdiMG9oa1FFRlNJV3hLOWllQjR6SXBHaXB",
+   "title": "Sensex surges 685 points, Nifty reclaims 22,750 ahead of RBI policy outcome - DD News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWnl4VHZNcGVKZW1PYkpsQlNYTDhEQmhhZktITFFUNF9Wckd6a2tYRWxMQWpFc0dhQ0RGY3lFSGdvUHFtYjVZSGhfSThwXy1oM3hPREZWQk5XUUdIWFdiMG9oa1FFRlNJV3hLOWllQjR6SXBHaXB2XzVaUlh1RTR0Z0pNWElLV1pYZVJ1UWFaY25SbWpvUHJkSnFlMWFVNWpq?oc=5",
+   "desc": "Sensex surges 685 points, Nifty reclaims 22,750 ahead of RBI policy outcome  DD News",
+   "source": "RBI",
+   "publisher": "DD News",
+   "scope": "india",
+   "ts": 1797253917000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSU1hdURUSWtCUEVrWFpXZzVRaTU1ajkwRFZ4QlNDTG5ZV01MckhLazJ4blNPQXhaenpMVnZtT1cxbzVZeVpEZVlINFIzRlphY1U0dEtLWFd2bjNLR3JSdWZvSC1LNmlwVnRONVBHckFFQmxLUkx",
+   "title": "SIDBI holds RRB conclave to expand co-lending for MSMEs in rural and semi-urban areas - DD News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSU1hdURUSWtCUEVrWFpXZzVRaTU1ajkwRFZ4QlNDTG5ZV01MckhLazJ4blNPQXhaenpMVnZtT1cxbzVZeVpEZVlINFIzRlphY1U0dEtLWFd2bjNLR3JSdWZvSC1LNmlwVnRONVBHckFFQmxLUkxpcktCb2RuMm9helc2SkFmVXA2TEZYamNqcVBHRXNiajVDS3p3SllJWHZFUHZaY0hBSW9tMkt3cGZtYg?oc=5",
+   "desc": "SIDBI holds RRB conclave to expand co-lending for MSMEs in rural and semi-urban areas  DD News",
+   "source": "SIDBI / MSME",
+   "publisher": "DD News",
+   "scope": "india",
+   "ts": 1797253769000
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcXYxSkNrZGFhNHQ3cURLcmhxY3BCYVc4cDVDbFpMVnZ1Zlo4UmZLTlVyS3N5WnlPcWp1N1RqaGFKQ09pcG9MUURURmhqNTRBZWZIOFB0Qm9VSW9aLUg3enZncl9OdXdXQkdNZU1VdUdidlU5RG1",
+   "title": "Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcXYxSkNrZGFhNHQ3cURLcmhxY3BCYVc4cDVDbFpMVnZ1Zlo4UmZLTlVyS3N5WnlPcWp1N1RqaGFKQ09pcG9MUURURmhqNTRBZWZIOFB0Qm9VSW9aLUg3enZncl9OdXdXQkdNZU1VdUdidlU5RG15R0xjTDNlcXBhMmxmZEt6QzB2Q3VQdG9heGxrZVpvS3dlTGNscUVOUFQ0ek5KeGtuLXRTLXA0NEMtSHluam95RzRqQnBGRi1pYnhFQlZFTUQ3YnlMWElSekowRjlSUUpwQmR2dDUya3Y4dUVRdFVYQktmdWdlalR6VTRLclhvM2fSAfsBQVVfeXFMT3g5bjJYakpBSWVKaU1oam5lNU5GUndMeWZjUHprU0Q4WkhxS1FiYzY2eTlnenh5YTBfSTV0OWNleVdtWm9uTXQxdUhJUHhQMkV6YWxMQUVyM1VkQTBsT3gtV1lGU2ZNTW4zX2RCTUhUMFVjVjFvdUZtQi1xaFpSV0ZmSEVLWUgxQVZ3MkdhN1lQUXJjZEI0LUtzdWJBaE1VenB5bXFERnZYZkNuQVZiQ2dtT1hsdGNOZ2l4M0pFR01qYjF6Ql81U1Q5UkxXaFA5ekRBOHBma1VpWU0xMXU0QjR2Vl9iUE9BN01XbXdpenNUSGVpeWd4SlM3Y1k?oc=5",
+   "desc": "Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources  The Economic Times",
+   "source": "SEBI",
+   "publisher": "The Economic Times",
+   "scope": "india",
+   "ts": 1797252907000
   },
   {
    "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeW1JZW5uQ0lNWGRBSGVDbXprOTd0WTRYLUVLZ3ZQNzYzWmI2ZG04bDVxblFpcUhzaHJhbUhRRElBYng1M1FQSkdmcGxaS3Q5Z015WXVVUGxxdEdXRUU1TTkxaWxhS3JoN1N5aEJRVjJ5OXV3SDV",
@@ -672,6 +1172,16 @@
    "ts": 1797251180000
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdnoyZ3ppSU44VWRhWDdXUnNtYXBLY2pCNFp0U3djNS1ua21TSkdzc3JqXzRuTXdtRzN6bWdLWEptd19laWppRzkwdHlvVEdQbW1paVNJSF9lRExxV1owc3haNkdWTmUwVTdZVkJ1MHlMOXlsTlF",
+   "title": "SEBI not keen on extending Indian stock market trading hours like Nasdaq; cash liquidity remains priority: Report - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdnoyZ3ppSU44VWRhWDdXUnNtYXBLY2pCNFp0U3djNS1ua21TSkdzc3JqXzRuTXdtRzN6bWdLWEptd19laWppRzkwdHlvVEdQbW1paVNJSF9lRExxV1owc3haNkdWTmUwVTdZVkJ1MHlMOXlsTlFtZzU0NWRFOWd5dXpOdVBCSloxQzJ3UjJzWlB3UjZjUDhkempOQVZCNGNFRjJhVEVTbTNiSUZVTkhuRVJ2R2dDdW96ek5mWWdtVjhrSHYxQnpnVkkxYXFxTmhrQW5kcFIxeTVCaWxRTWd4M012RnZXTS1rd282RFAyR3lwYkx6TDV5Z3R3WHFQb2ZVdGVTVXFSR2kzOG9LcEHSAZMCQVVfeXFMUEY0NE9VcEZ6VEdkTnllaVhzdzdVNm9sUG54UnE2ZEV6aW9ldDRoV21oTjFsT1pSUGxac2Z5eEVYOEtiU0Rhc3c1aWVJZ0hwZmpvblhadkozQWdlVExCb093a2xfR3U1eDVDZV9icFJOR3JWX3BmYVRwajlyNWdRWFhlUUFlU0NXZVg1MjJ1UEJRdWhzNnBnNUlsUlRTZklLdlFKbEFXV1VOT3NYeEFidVFNd1NvWWh5elhLMmxQWWR5ZnZIS3FfdE1CN3d1MmxUQjhscGxIREFoY2xCQmtSUUc5bEZRa3lBdlFNcFFEMWl1Sk0tZzJ1LUYyUlFhMG1adk0wR2I2ZlB4ZnQ5UWtWVkY5dEE?oc=5",
+   "desc": "SEBI not keen on extending Indian stock market trading hours like Nasdaq; cash liquidity remains priority: Report  Livemint",
+   "source": "SEBI",
+   "publisher": "Livemint",
+   "scope": "india",
+   "ts": 1797251050000
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMVczNmJCTWt6UzMySzBjMmhNeXZ5a09SM0NLWE5YbTd4dUthMGw5S2djSFVvaGNZM0RPejdWZDVsUFgtZ0RzUXdYY3lPbjdtVmpwbjh1eHBkODJ3a3FtZ2xsQmdmZFgxMTFVLWU3emZROGY0ejl",
    "title": "Sterling dips as Bank of England comes into focus - Reuters",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMVczNmJCTWt6UzMySzBjMmhNeXZ5a09SM0NLWE5YbTd4dUthMGw5S2djSFVvaGNZM0RPejdWZDVsUFgtZ0RzUXdYY3lPbjdtVmpwbjh1eHBkODJ3a3FtZ2xsQmdmZFgxMTFVLWU3emZROGY0ejlaeE5jZ3lUWEhRZXBoX0U3VlRrRW9YSUo3cV81UQ?oc=5",
@@ -690,516 +1200,6 @@
    "publisher": "bfsi.economictimes.indiatimes.com",
    "scope": "india",
    "ts": 1797250808000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUTRRU1p5a1VJbGk4RHM5R3NnejQ1eGpfdG9XYTFmU2M5M1Q5NzdONHlxRmFIODM4VENwUzNHNVVJM1g4aDh6d3BxOWoxR0FhNXBNNlozODc5OG51dTFiU1JzWmNnWjd3R1ZZYzlKcFdqdFYxdDd",
-   "title": "Why Central Bank Divergence Keeps the Yen Weak Despite BoJ Rate Hikes - StoneX",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUTRRU1p5a1VJbGk4RHM5R3NnejQ1eGpfdG9XYTFmU2M5M1Q5NzdONHlxRmFIODM4VENwUzNHNVVJM1g4aDh6d3BxOWoxR0FhNXBNNlozODc5OG51dTFiU1JzWmNnWjd3R1ZZYzlKcFdqdFYxdDdZSWk5dlVpeVRHWTNSZzA4dUZtUGJvNE4zdEV6aUNYdnh4U0gzUVhiemEyYUU1VnNDcFI?oc=5",
-   "desc": "Why Central Bank Divergence Keeps the Yen Weak Despite BoJ Rate Hikes  StoneX",
-   "source": "ECB / Europe",
-   "publisher": "StoneX",
-   "scope": "world",
-   "ts": 1797249539000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc1RfNG1ZbktDM2VlZkIySVdudTJaeHA0WGVBUXpQbG1acVNZODJoY0Z5b19mTGtZMnRxOUtUdWJic1Nidm9wUkNlRWlpbWZwUnVZekhOb1N0WlFuXzZvYnRNMHZtc1NlSDVQdmZKRkFIV2xBQ3M",
-   "title": "Sterling under pressure as Bank of England decision looms: Sterling Update - FrenchEntrée",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc1RfNG1ZbktDM2VlZkIySVdudTJaeHA0WGVBUXpQbG1acVNZODJoY0Z5b19mTGtZMnRxOUtUdWJic1Nidm9wUkNlRWlpbWZwUnVZekhOb1N0WlFuXzZvYnRNMHZtc1NlSDVQdmZKRkFIV2xBQ3MxOUFOekJXbGdwWXlkMTVLVUljeFg5QWVRSTd5Y0g2cEFHQ2YzSUNKcHRfMFRvRmk5dDNCZmpZM1k5S1lzYzlrVjRKTzI0aVIzR3VZS1h1NjJGSQ?oc=5",
-   "desc": "Sterling under pressure as Bank of England decision looms: Sterling Update  FrenchEntrée",
-   "source": "ECB / Europe",
-   "publisher": "FrenchEntrée",
-   "scope": "world",
-   "ts": 1797248415000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbW9IM0N2YXQ1eWphSXota2RrN1dLVVA4YmJqXzBnLWpiam91c2pMZ1hhdVZlSWtEWk9ZeDdVdTVCZDBTb01KLUYzR0ZpNnJzcE9BbmNWMjJjT0xzWjBpZm1YbkZ2cDRDbmp0SE5xZzJtLVhrUld",
-   "title": "European shares edge off two-week lows as central bank ’super week’ looms - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbW9IM0N2YXQ1eWphSXota2RrN1dLVVA4YmJqXzBnLWpiam91c2pMZ1hhdVZlSWtEWk9ZeDdVdTVCZDBTb01KLUYzR0ZpNnJzcE9BbmNWMjJjT0xzWjBpZm1YbkZ2cDRDbmp0SE5xZzJtLVhrUld2ZWRaNTlpSW0yQ3BqZ2o4aE81ODRqRkM4MjJTOHpuc1BjbjdTTVlVd3JXd2d6WkIwTEFwSTV3NVhQNE5mcktiZWJ6c3RjYWRaUUdJdi1TSXc?oc=5",
-   "desc": "European shares edge off two-week lows as central bank ’super week’ looms  Investing.com",
-   "source": "ECB / Europe",
-   "publisher": "Investing.com",
-   "scope": "world",
-   "ts": 1797248268000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUy0zSUhRcXJFNkRjSU1iNWhYRGZYQmZYbnJVWHZLU01VX1FMdDFoWHJVek5Xc1ozWmRKdVJhVmZocFN2UFhQYTU1TlVONXhDZlc0OUlYdXZDamJ2V2FLOVotMnV5bGJGOWFfZmRUSDEweXVZZVV",
-   "title": "Retail inflation stays above RBI's 6% ceiling for 2nd month at 6.17% in Nov - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUy0zSUhRcXJFNkRjSU1iNWhYRGZYQmZYbnJVWHZLU01VX1FMdDFoWHJVek5Xc1ozWmRKdVJhVmZocFN2UFhQYTU1TlVONXhDZlc0OUlYdXZDamJ2V2FLOVotMnV5bGJGOWFfZmRUSDEweXVZZVVrRkF0cS1QZFVaRVowRENZSWRSak02dkd1QjlPdldwN2RMaFFscTN6RFJPVDhLWFZvWFVoSlpPQkdDVFppTEZMN2J5QndNejltNm5PMF9iYWpLZ2o0UW92TkFuN0tsRHZ0TdIB3AFBVV95cUxQRUFKMHp4NUVTb2stdVBUVFFZdDBKTzRNQ0xGU1p2RC1LZzNuYklacnI5ZGxScmZoRTN5cVUyMmhiWjBVeGlNQzd6aDdmbGRFWkhaUGdLUTVXUmd6RGVWMl8yMUZrTEhPR0MwcHN5QTBfdEt0UEpmVzRrbWZJRVZsNFozdWJIcHpSNTZzdklpRHlfOTJoNThQdVdGZUxvdkJSLXAza0JtM2MxaW5tQ2xnRDA4MFRtblh4Z2s1STViOGY0SHVmenFHRzFjU2ZuSjNpYnN5bk41QlVFYTVF?oc=5",
-   "desc": "Retail inflation stays above RBI's 6% ceiling for 2nd month at 6.17% in Nov  Business Standard",
-   "source": "RBI",
-   "publisher": "Business Standard",
-   "scope": "india",
-   "ts": 1797247471000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNFV5ckNtUGdjSk1PRzZYdnVmcWpsdXJaMjRiNnN1UHRYLXAwYm5zcXhpdjgxblNlbnY5VzRyT3M5eUR0TUFjMTNrbkpCbUp5Ym5TbFRMb2FGbUlLZm5KQWR0RjdVdEpBbnREanNwUUtfRS1Xd3h",
-   "title": "NBFCs hike FD rates after RBI repo rate increase: Bajaj Finance, Shriram Finance offer up to 8.95%- Check latest offers - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNFV5ckNtUGdjSk1PRzZYdnVmcWpsdXJaMjRiNnN1UHRYLXAwYm5zcXhpdjgxblNlbnY5VzRyT3M5eUR0TUFjMTNrbkpCbUp5Ym5TbFRMb2FGbUlLZm5KQWR0RjdVdEpBbnREanNwUUtfRS1Xd3hWc2Rac3dtbHh3YWo5cDUzRXNOV09xZEJ2ZHgxS1RVUXpNS3pHOFJlY0dSd0FWbkMtSkpkVE1VR2c4RS1uNFNyWlF5bVU0MlN0dV9LVVFmcUNnWEZSZ2tUMjg2b2RmY194bm9IVmJSdjFuQTA0bDhCZEdLWmpQRFdRWEVnenNsVFJ0c0xn0gH_AUFVX3lxTFBIbWNLdVN0b0xTVTBjWENJaXYtZUtQWjFUMjA4cndqdU03aDkxZWo0bGpxN0hKY05KWFFhY3BFWXQ1aWxlZDM3MV9tSVlkeXl1NHk0MFZ2R3FlTTRYcGhTSlJqX3BqNEs1aHB6a2NBMFlNSDFRQ1pZOVNMRlB4OEx0c0gyOEJUdWZna1RGS2xoNFpxZ1h0N2xUd2xvbVQtb25qeUgzOHkzdFBUYVpzSEdfazFUbGM0QnZLTXh3bEkyU1h1Y0kzbkFiRjhaWXNRUDFybER6aFpfOTVrRmZvSGRNX3VZYUFxcnhjek16UDQzUm1JSjB6WnR1QWI0NXlNRQ?oc=5",
-   "desc": "NBFCs hike FD rates after RBI repo rate increase: Bajaj Finance, Shriram Finance offer up to 8.95%- Check latest offers  Livemint",
-   "source": "RBI",
-   "publisher": "Livemint",
-   "scope": "india",
-   "ts": 1797247247000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZGg1UjhHWE9xNnZzVWRXckQ0cWxvOUdlQV9JZ1poZlFNYU5jenNOUlF4U0ZkNW9qZGxOckJkb01sbGtXWU4xdkx1SEpyUWJ3WTlEb1ZjOUFTSTQyYWJUaTdaYkJoYUg1ejFpUjU5cWlfZHQzaFZ",
-   "title": "RBI proposes stricter ownership and control rules for shadow lenders: What does it mean for India's big busi.. - ETCFO.com",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZGg1UjhHWE9xNnZzVWRXckQ0cWxvOUdlQV9JZ1poZlFNYU5jenNOUlF4U0ZkNW9qZGxOckJkb01sbGtXWU4xdkx1SEpyUWJ3WTlEb1ZjOUFTSTQyYWJUaTdaYkJoYUg1ejFpUjU5cWlfZHQzaFZTUWpmNkFweFZvT250eFBEVHdUd1Y3WjNLNlVwOEx1Q1lIZTJ5REc0MkRfdTJMZDEtazJsT2dzekdSekM5RXZURmdUYmR3QkZSd2RPQ3NYT0ZsM0ZvUDkyRkdtSVpnTXgtNDdNVXV6V2lvNW9VeEVGazBFaVc3eTh6bXdZMlI2ZDB5LVpuWl92OVFqVFFyck42T1hoR0tC0gGSAkFVX3lxTE9DaHg0WlZTMzcyV05zVzFNeEhCZmN0SlJPRldMWlZQd2pNUXBHeWVSem9IWVlIWUU4dDFOemRxNUFQQVRUNUhUN2FxTExrNjJxOXg4Z24wVlRLZERVR2h4d2huQ09LVF9HV1NqLTBtTFVuV21NclVVd3l6am9EV19oenNVdFVBYnRyLVhtZWlxMTEtLXJPZVpaWFFWZ0tYamxhTjRaR1B2eGVHLTAtLWhMSG1kbWlhNkdmMGMyN0RHaVkxX2xZZU90cjhmRmhNd19IZXdjN3hLd2QtS29XM29JZGZzdHYyWU56dVQtM2trcG1YUFc3U0lKVTZCcTZwc29BQVlSVWhFNUlFVng1M1FXa3c?oc=5",
-   "desc": "RBI proposes stricter ownership and control rules for shadow lenders: What does it mean for India's big busi..  ETCFO.com",
-   "source": "RBI",
-   "publisher": "ETCFO.com",
-   "scope": "india",
-   "ts": 1797245285000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVV90RURraV9KY21hRWJPQlgtQkNKMFFmdnRkOC1YYUIxWDlQSkFoblQzWUx3Y0trWjVuTE9ZOGFVSmdfUEZIOXhFR0ZscFpBSFBTQWlJcl9RX2xQd3h3dmZ0Nm1vV3VDdmEtbmJUMnZ4UDY4LU5",
-   "title": "Personal Loan Rules 2026: Key RBI Changes Borrowers Should Know - Outlook Money",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVV90RURraV9KY21hRWJPQlgtQkNKMFFmdnRkOC1YYUIxWDlQSkFoblQzWUx3Y0trWjVuTE9ZOGFVSmdfUEZIOXhFR0ZscFpBSFBTQWlJcl9RX2xQd3h3dmZ0Nm1vV3VDdmEtbmJUMnZ4UDY4LU5raGxVVDhmNVFZbDJJaEM0a3RzTnNSdmd0TlI0R2ktWGNVc0dMdGptSE5P0gGuAUFVX3lxTFBfc1ItZGN1SlE0Y2M1V2RVbFpFb2czaVhuZ2ZsMFhNTG52UXdNX0U2UUYzcVJ1M2hWWlVwNmRKRW5LRkNoUldrMXNScWx6OTNFX3JsOFlpY25UTUpkMmw2Vm1sNTRXX0l0SkZQbXEtVDFXZ3hvblFzenhObFZCWnhRd3hMMkZWT252YTVIUTJ4RXFid1lIQS1BN2M3enBmQXpMU2pGVzZFWXc4SkNvQQ?oc=5",
-   "desc": "Personal Loan Rules 2026: Key RBI Changes Borrowers Should Know  Outlook Money",
-   "source": "RBI",
-   "publisher": "Outlook Money",
-   "scope": "india",
-   "ts": 1797244277000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcWJvN2RIWXNCTnRQelVGS3lpLWNHU0NlWkwyZnJlQmdzSlY5OUNjbUpnbzRleHpQdF90Mk1FdzdJLW1mV2syQWlVN2tzeVh4WXZGLVp3TzN2aVJhdGFreGFpTXc2YjNGZ0I3N09MZVRVemhMbnV",
-   "title": "Sebi explores pre-IPO trading framework to safeguard public listings - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcWJvN2RIWXNCTnRQelVGS3lpLWNHU0NlWkwyZnJlQmdzSlY5OUNjbUpnbzRleHpQdF90Mk1FdzdJLW1mV2syQWlVN2tzeVh4WXZGLVp3TzN2aVJhdGFreGFpTXc2YjNGZ0I3N09MZVRVemhMbnVNdXdjejB1SWZqQ3B6YXh6OXQyUnVEYmUyX1VmUWdIU0ZCbTFlbVJrdy0xTlktTVdOa2lWbmtXSFhoRnF2RGdVRjZZUE1zd2lnVHh4dGMxWk9jaTF2SGdoVXZV0gHWAUFVX3lxTFBpb184ajRSTjU2eDJadEhMWDFkNTlsTmRxZjFRcjhtTzV2SjhBclZCemdTeFBPZ0tmWGVZZXMxTlJmSWFjWG9kTDFTMHpLX1RCN0pic2h3dUx4TjRpcmZfSXoyaFdTdnlhaV9FX0Frd0hZWVdYVmRnYkxHdUVVakNfN1RKQ1dyd0NNcDZwYlB5emM5a19vNGZ4VzAyOGJXbTJ3bXJNcFB6bzJJSklDdGJPbzhGYXNJRzdGR1pWdktWTU1yNUJfZkZpVDJRZTJweGlMSkZvX1E?oc=5",
-   "desc": "Sebi explores pre-IPO trading framework to safeguard public listings  Business Standard",
-   "source": "SEBI",
-   "publisher": "Business Standard",
-   "scope": "india",
-   "ts": 1797244024000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFRibWNOTzJpTVd4WnRHN2YtNk5IY3JLbGFtc2ZIaV9CNmNqaEFESkk5WW1zT2FiaUNoSUVkQXppSVJiYURzTXdfZWJEWGVEaC1fWXJPQVV5VmJ3Wjd2TzkzbG9EUXZlUHZJY0R5dS15ZEtObTB",
-   "title": "ECB, BOE and BOJ interest-rate decisions, Ethereum's Glamsterdam test: Crypto Week Ahead - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFRibWNOTzJpTVd4WnRHN2YtNk5IY3JLbGFtc2ZIaV9CNmNqaEFESkk5WW1zT2FiaUNoSUVkQXppSVJiYURzTXdfZWJEWGVEaC1fWXJPQVV5VmJ3Wjd2TzkzbG9EUXZlUHZJY0R5dS15ZEtObTBSOGlQVHd2OTdEZk44N0tKcE1FYVUyOGZXakY4bGZsalNpWHFwWmVraTNsZHVyVUR6bzVUWDlZTGM3T0oxTzFOTmNV?oc=5",
-   "desc": "ECB, BOE and BOJ interest-rate decisions, Ethereum's Glamsterdam test: Crypto Week Ahead  CoinDesk",
-   "source": "ECB / Europe",
-   "publisher": "CoinDesk",
-   "scope": "world",
-   "ts": 1797243362000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjlhMlU0SlhHWTY0LXFOZlAybjhoQ3UwOHZtZjNWWXphbVg2SWFzTmZfYUFtVE9GaHItVUozTTloUFhjeWtsZHJSQzJzY1ljZ3BaUVktbVMtTjV4TFA4UXZDVVVDREZaM0NvWi15d1RqVE5fUmh",
-   "title": "Gold Prices Decline as Stronger US Dollar and Expectations of Further Fed Rate Hikes Weigh on Demand - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjlhMlU0SlhHWTY0LXFOZlAybjhoQ3UwOHZtZjNWWXphbVg2SWFzTmZfYUFtVE9GaHItVUozTTloUFhjeWtsZHJSQzJzY1ljZ3BaUVktbVMtTjV4TFA4UXZDVVVDREZaM0NvWi15d1RqVE5fUmhRY0VraENQOEttWmdnMzcyT21UZS13MGRMalg3YzR2MWEzcjNCdUNLNURvSWEw?oc=5",
-   "desc": "Gold Prices Decline as Stronger US Dollar and Expectations of Further Fed Rate Hikes Weigh on Demand  Yahoo Finance",
-   "source": "US Fed",
-   "publisher": "Yahoo Finance",
-   "scope": "world",
-   "ts": 1797242493000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObWt5SHNtbW8wWVdsdEFtTjNEOUw3bm9aT04wdXVLVk41QmplOXAzZ0hsTi1NYXlzWnM4ZDNfcU9wTEo5NXJQSkN5QTd0UGNpd0E0NEFWMjRPLTdLdlhfcktfLUJMMnRxOUwyX3VxOVVpSkdCdzR",
-   "title": "The G20 is counting only half of the world's economic imbalance - Mail & Guardian",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObWt5SHNtbW8wWVdsdEFtTjNEOUw3bm9aT04wdXVLVk41QmplOXAzZ0hsTi1NYXlzWnM4ZDNfcU9wTEo5NXJQSkN5QTd0UGNpd0E0NEFWMjRPLTdLdlhfcktfLUJMMnRxOUwyX3VxOVVpSkdCdzRzQkpJTmxaVFk0VVpCRmROaWViNENKVVROVFJMSkUwV01mZnQ3Rk13cjA?oc=5",
-   "desc": "The G20 is counting only half of the world's economic imbalance  Mail & Guardian",
-   "source": "IMF / World Bank",
-   "publisher": "Mail & Guardian",
-   "scope": "world",
-   "ts": 1797241826000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQW9pVm9CdTQya010TTRCbEI5MUpRcjRyV0t2TzR1YUJOckp0X0Jqel9qM0VoZFdzUVRVaVZraTV2QTVKc0FIVFVJX3JBbmF6SnFiT3NEUmJ1S0V3Q3c3eDhxUkwwVi1IRk5uSndua0dpWlEyTVd",
-   "title": "Will the Bank of England Raise Interest Rates to 4.25% This Week? - Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQW9pVm9CdTQya010TTRCbEI5MUpRcjRyV0t2TzR1YUJOckp0X0Jqel9qM0VoZFdzUVRVaVZraTV2QTVKc0FIVFVJX3JBbmF6SnFiT3NEUmJ1S0V3Q3c3eDhxUkwwVi1IRk5uSndua0dpWlEyTVdZV2RNVVh5bkNpcENFUEp0ZEp2ZVFlWUl3M2MwbXpaeXJCZ0hsb0lldw?oc=5",
-   "desc": "Will the Bank of England Raise Interest Rates to 4.25% This Week?  Morningstar",
-   "source": "ECB / Europe",
-   "publisher": "Morningstar",
-   "scope": "world",
-   "ts": 1797241222000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQkNFR1VtX0M0QkI4VjV2VjY0NVVaa0tqck5QLVJjcXJmYmdRSFBJVlhtQjRXYkJVaXNNTmFQV1NpSE45LVp6VTdkZzY4YkpOUzhXTUNWTzJzTUZHRHZ4WHFIUzRBMXNvckw3T1dNMXJ5M3V6a2x",
-   "title": "European Shares Recover Modestly From Two-Week Lows Ahead of Key Central Bank Decisions: DAX, CAC, FTSE100 - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQkNFR1VtX0M0QkI4VjV2VjY0NVVaa0tqck5QLVJjcXJmYmdRSFBJVlhtQjRXYkJVaXNNTmFQV1NpSE45LVp6VTdkZzY4YkpOUzhXTUNWTzJzTUZHRHZ4WHFIUzRBMXNvckw3T1dNMXJ5M3V6a2xITFdyckx0UExISklUTE8zc3U3ZzlQZW5R?oc=5",
-   "desc": "European Shares Recover Modestly From Two-Week Lows Ahead of Key Central Bank Decisions: DAX, CAC, FTSE100  Yahoo Finance UK",
-   "source": "ECB / Europe",
-   "publisher": "Yahoo Finance UK",
-   "scope": "world",
-   "ts": 1797241209000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWC11WUxrTnczc2VQMW5QekM3VTRkUGVOd211RmU5NWgwZndWRkdEU1B5cU9KZE5RUHdTR002RGR4ajZFVGlVTkMxZmVIT1pDb3BVenBNLVFQY2hUOFdGOG1VWTk4MDdjNktacnhDU2t1aEFnNnd",
-   "title": "Sebi not to challenge SAT order in Jane Street case - ETCFO.com",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWC11WUxrTnczc2VQMW5QekM3VTRkUGVOd211RmU5NWgwZndWRkdEU1B5cU9KZE5RUHdTR002RGR4ajZFVGlVTkMxZmVIT1pDb3BVenBNLVFQY2hUOFdGOG1VWTk4MDdjNktacnhDU2t1aEFnNndxcGVjUWVnS3NsZWVSc0pWNTJnWkxIbkgxaHBmU0diZTRCVDdRSHdfZ25kRVpBM0dwQ0tFM3MwQWRXSHJVWUVkXzU0QmNqS0tOd1RHUDBJcnhNQlFCa1VieVJtVGlNaNIB1AFBVV95cUxPWC11WUxrTnczc2VQMW5QekM3VTRkUGVOd211RmU5NWgwZndWRkdEU1B5cU9KZE5RUHdTR002RGR4ajZFVGlVTkMxZmVIT1pDb3BVenBNLVFQY2hUOFdGOG1VWTk4MDdjNktacnhDU2t1aEFnNndxcGVjUWVnS3NsZWVSc0pWNTJnWkxIbkgxaHBmU0diZTRCVDdRSHdfZ25kRVpBM0dwQ0tFM3MwQWRXSHJVWUVkXzU0QmNqS0tOd1RHUDBJcnhNQlFCa1VieVJtVGlNaA?oc=5",
-   "desc": "Sebi not to challenge SAT order in Jane Street case  ETCFO.com",
-   "source": "SEBI",
-   "publisher": "ETCFO.com",
-   "scope": "india",
-   "ts": 1797240826000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbjJodFkwcVpBZ0g4R1laVzY3dzlWd1FTQlpHblVaZ0RBb2UydjJ0NTBtdFlyX2w5b0s4eHV1TGJtelBOS2tLdWFMcnpKS0poWUFjeVFEM2hYNTVVTjZpRDRPdExwT3pQZUE0ZXVUUHgxd2RWc2d",
-   "title": "Sebi Not Prioritizing Extended Equity Market Hours - Rediff MoneyWiz",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbjJodFkwcVpBZ0g4R1laVzY3dzlWd1FTQlpHblVaZ0RBb2UydjJ0NTBtdFlyX2w5b0s4eHV1TGJtelBOS2tLdWFMcnpKS0poWUFjeVFEM2hYNTVVTjZpRDRPdExwT3pQZUE0ZXVUUHgxd2RWc2dvUS01LUlOTHhpYm96b0x5YW1yLUNpTHpXMDBZS0NqMTJydWgwLUFyS0FpVTk4NdIBqgFBVV95cUxNMXNidEJsMUotZlRaSl9PUzFyQjMwSjhORllfOUtwN3FwOHE1SXJGeVoyam5td0hMQzNYMDRRQ2hUazVYUjZxNlY1eE9ocTA5V0xyaGhxUzVwX1JNeFl5OXFDZkxVX2Q1ZTJkZ19FN3RWOFFFeW9zRkY5bUpTWjlLbHoyMm5RWlpJQUFFaEJEbHdpcHhEWmU3cmJrVG4yY2RjMFpVeHo4NldPUQ?oc=5",
-   "desc": "Sebi Not Prioritizing Extended Equity Market Hours  Rediff MoneyWiz",
-   "source": "SEBI",
-   "publisher": "Rediff MoneyWiz",
-   "scope": "india",
-   "ts": 1797240814000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmVUdtbUxJNG5Pc1VYTmtsam1zdUVpSWZFOFhvY01zNU9NcHFlekJUamNEUUNxR1AwZFpYR0FSbWpjWlh5S21rUV9PSlkwcFk0dDAtSXFwZjVZZVpuUnE5bllkWHc1bms?oc=5",
-   "title": "94% of Users Demand Quick Fraud Protection as RBI Reviews Digital Banking Rules - The 420.in",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmVUdtbUxJNG5Pc1VYTmtsam1zdUVpSWZFOFhvY01zNU9NcHFlekJUamNEUUNxR1AwZFpYR0FSbWpjWlh5S21rUV9PSlkwcFk0dDAtSXFwZjVZZVpuUnE5bllkWHc1bms?oc=5",
-   "desc": "94% of Users Demand Quick Fraud Protection as RBI Reviews Digital Banking Rules  The 420.in",
-   "source": "RBI",
-   "publisher": "The 420.in",
-   "scope": "india",
-   "ts": 1797239538000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRGNUa00yNUhMVmMzdzBMZEt3U1gtNFlvUE92YzdnUjlLcHJHakVkVV9tb3pHUGtBT01FNDM5cG1PTGdqUzJQRWZ5c3FnN2RheFpHeXkydENnNkUxODcweDAyTlJqRXFYcXFfNTBIeDB0b0kwZEZ",
-   "title": "SEBI to investigate resignation ‌of ‌auditors ⁠at ⁠SpiceJet; not to challenge ⁠court order in Jane Street case - BusinessLine",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRGNUa00yNUhMVmMzdzBMZEt3U1gtNFlvUE92YzdnUjlLcHJHakVkVV9tb3pHUGtBT01FNDM5cG1PTGdqUzJQRWZ5c3FnN2RheFpHeXkydENnNkUxODcweDAyTlJqRXFYcXFfNTBIeDB0b0kwZEZZUVlZSG5xRkJzdHV2ZzlaY0RpSGZfLWhpN2ZXWjZQUDBCcmRCd1ByUldxTlAxYkRCZDMzMnhaa1NGeDhYYVFfWXhMU3FaWWNlQzhBX3VGcnJRYkZ3el9DQ251TTNXaV9ZYkYwVVo0Vkc4cmNKbGdrZVA5SDZyWk0waGY2RVRJenMzc3FQU3J5UdIBhAJBVV95cUxQbmhyRmxVTkFUY0FjSzJsZ1Zpd3NJQ1hlNHJ6UWF4dUg1UXp1S0JzV1FBcDVodUtMaVZMM2hyVjlyZmk5Y1htUHdqY25YNDVCR0F0VU1fdUtIQnZOZGVUckF5Z0FsYmZfSXRxZ3AxMEtnZ1BlaUY1cjFaWVMwSDFhYmthOWNNV2lMMjZheEt0UVkyWDJRUE9UeFJRaFZPcHdqMWVHTHZoSlZKRHBOc3FoYnU1b2diWmt3aTNiZnJXQjVkdWxLUTZSc0dDRExGNkR4SUFOVnc4YlZWQ2l1VHZWb3lBaHJxQmwwaGREcGxhTTJNbkNWc2NPVkVUOUpHRHh5UjNKMQ?oc=5",
-   "desc": "SEBI to investigate resignation ‌of ‌auditors ⁠at ⁠SpiceJet; not to challenge ⁠court order in Jane Street case  BusinessLine",
-   "source": "SEBI",
-   "publisher": "BusinessLine",
-   "scope": "india",
-   "ts": 1797239172000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PaGFsamdJUjU2OFV6UE0zZVZETmtHNEh1V09qamtRQXdWTHVRam1zSkRDMTRqWFJhM1dMc1VpWW53N3BGOEZjVW44N3dCYWE3dnNla3k5Z0lVSTV5XzVjLTFsWmNULWFtdHBKejc3TWk?oc=5",
-   "title": "RBI Data Shows Banking Fraud Losses Rise to ₹48,021 Crore Despite Fewer Cases - The 420.in",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PaGFsamdJUjU2OFV6UE0zZVZETmtHNEh1V09qamtRQXdWTHVRam1zSkRDMTRqWFJhM1dMc1VpWW53N3BGOEZjVW44N3dCYWE3dnNla3k5Z0lVSTV5XzVjLTFsWmNULWFtdHBKejc3TWk?oc=5",
-   "desc": "RBI Data Shows Banking Fraud Losses Rise to ₹48,021 Crore Despite Fewer Cases  The 420.in",
-   "source": "RBI",
-   "publisher": "The 420.in",
-   "scope": "india",
-   "ts": 1797239030000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZXdpU0o3R0tUQ2ZvTFpRRkllR25rR0R1TGsxcTQ0aTJ5OGZ0Z0V2ckM5bHBkWm84b2ZwQTlwTVlJbmFGa0pNc21Zdnd3eUZQNEdfYkRRMEF3bThNQ0hEZlhzMzU2WF9pV0V3VGo1RFY0QllSREt",
-   "title": "Dollar advances as traders await slew of key central bank decisions - The Star",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZXdpU0o3R0tUQ2ZvTFpRRkllR25rR0R1TGsxcTQ0aTJ5OGZ0Z0V2ckM5bHBkWm84b2ZwQTlwTVlJbmFGa0pNc21Zdnd3eUZQNEdfYkRRMEF3bThNQ0hEZlhzMzU2WF9pV0V3VGo1RFY0QllSREtaYTVYblhrNU50R1M5UkRKOWxNcndwSHE2eGhSWUsyWFpsRHlQU3hCYkVyUWVFeWRqUkVjU0NMQWd0LXNyYThDRG5ISGZIa0F3Q1c2LWZvU3Jj?oc=5",
-   "desc": "Dollar advances as traders await slew of key central bank decisions  The Star",
-   "source": "ECB / Europe",
-   "publisher": "The Star",
-   "scope": "world",
-   "ts": 1797238980000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVG9FWHNQc0hMdnR1Q3BSaERhVXVrNlA4WllwOUo0TXpNLUt6cElIY1Q1dHQ5bHFxUUxGMW14X18tMW41aW0yLTNsSXRhbTZaeGI1d1U5M2MxS21NUnVfd2JEMTktZktiemRpNWYySDduLXpzc3l",
-   "title": "Sebi not to challenge SAT order on document disclosure in Jane Street case - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVG9FWHNQc0hMdnR1Q3BSaERhVXVrNlA4WllwOUo0TXpNLUt6cElIY1Q1dHQ5bHFxUUxGMW14X18tMW41aW0yLTNsSXRhbTZaeGI1d1U5M2MxS21NUnVfd2JEMTktZktiemRpNWYySDduLXpzc3lsUzg1OTBZcDhibkx5MWJSNmVWbGZoMGRFS3UybXlJV0tCc1hQN2QzdnNUM0NWd2RhazFuUUxoY0dGbFJVNHFlRmVCX2JtR1VPc05xdDBNZE1iRjR6eEEzSndGTWZydVU5cUvSAd4BQVVfeXFMUHRjTE1QRUhjWUkzZzRUak9HclE0enZhTjNLMkp0emZKRFpOZXRMVUVPazNWcy02SjRHUk9JNURqcDNfWHptUm0yQU92QkxpNmJ1Vkhqa1RWTHUweUx5d0xONHFfVHNNVV9YX2JwbkdqXzNveGl2QVo1VzBxUnpFVDhOUjdtZkpHZk9udjBqeDJreW04V2JwREIzRGhOemI0QzQtaE05U1RlTkg3Z3R6UHRTa0gxX1pvUlJvOElCZGs5dWNmYVpOUjNtM3N4YVFISzZWckNaOU1OV1p3Y3BB?oc=5",
-   "desc": "Sebi not to challenge SAT order on document disclosure in Jane Street case  Business Standard",
-   "source": "SEBI",
-   "publisher": "Business Standard",
-   "scope": "india",
-   "ts": 1797237191000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNHdEREpNZnlWZXFCaFQwVDlwaExiZ21uWjNkai01OW1HVjQ5bURPY2RFQzktbGlJWTZNclRaN05JejJpMTRCVDV6ZUJBWTBiRzZ3OHNxal8wMkc3VXZPYVkzd1hBbGF3MEp2d0NBZlBDMkI3QkR",
-   "title": "Economic Calendar: Central Bank Week—ECB, BoE, and BoJ🏦 - XTB.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNHdEREpNZnlWZXFCaFQwVDlwaExiZ21uWjNkai01OW1HVjQ5bURPY2RFQzktbGlJWTZNclRaN05JejJpMTRCVDV6ZUJBWTBiRzZ3OHNxal8wMkc3VXZPYVkzd1hBbGF3MEp2d0NBZlBDMkI3QkRzWTBfXzREdXdEX3hvc0FTX01PX2RYZGdhNzlyWDIw?oc=5",
-   "desc": "Economic Calendar: Central Bank Week—ECB, BoE, and BoJ🏦  XTB.com",
-   "source": "ECB / Europe",
-   "publisher": "XTB.com",
-   "scope": "world",
-   "ts": 1797237171000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTGFlc2pyYlNtX2pwcUxFaGVPTWtXcV8wVVhlZktHS3ViWVFrcWZ4bFFfVXJZTkl6YkJyVDdPZl9WdjE1RklTN0ZRcnF6aVk5QWFITTl0dEdNdVlRVWxMM2VGaDl5bEtIY1ZSOGJ2aXVIRDB3akd",
-   "title": "Sebi Won't Challenge SAT Order in Jane Street Case - Rediff MoneyWiz",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTGFlc2pyYlNtX2pwcUxFaGVPTWtXcV8wVVhlZktHS3ViWVFrcWZ4bFFfVXJZTkl6YkJyVDdPZl9WdjE1RklTN0ZRcnF6aVk5QWFITTl0dEdNdVlRVWxMM2VGaDl5bEtIY1ZSOGJ2aXVIRDB3akdpbWs0anNHRlhnSHM1TFJMWHJHU2gtV0RuZkJlWVBSd0dpSWFxVXJLUWRadEI4aNIBqgFBVV95cUxNMktVR1JtVUk5bWVGeW9udlNPQlFvRVpLdzQtRGJxZFJZWGFibmNQRGY3RkFxQ0FNTVJWYi1YSjMtU0pPYlptel83TFppcWlmWmdhTlNneUc1YzBZX0dTaTdpT0c5S1lQRUYxVFN3Vi1jLXlHNXFHdHpIa2JDSHRXSGI3TnhBNkNxcnJRcl9yaFlMTWpZVTk2VjhGTEJYY1dZZE9ZMlRVY1NhQQ?oc=5",
-   "desc": "Sebi Won't Challenge SAT Order in Jane Street Case  Rediff MoneyWiz",
-   "source": "SEBI",
-   "publisher": "Rediff MoneyWiz",
-   "scope": "india",
-   "ts": 1797236845000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS0dPUTB2WUl2SnpvQkpPeXN6YUc1Z0lEMVp1WUxWVGdSWUtROHhUZDFsMzQ5aTVJVFQ1R0VzTmFKSXpVc0FvZHllQVpQd0NzMEJ3bkJhVUtyZEd1bWlLTHFrcFJHMUxmZ2g3OEJvNnVWWGxlNEZ",
-   "title": "Sebi likely to drop additional disclosure rules for foreign investors - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS0dPUTB2WUl2SnpvQkpPeXN6YUc1Z0lEMVp1WUxWVGdSWUtROHhUZDFsMzQ5aTVJVFQ1R0VzTmFKSXpVc0FvZHllQVpQd0NzMEJ3bkJhVUtyZEd1bWlLTHFrcFJHMUxmZ2g3OEJvNnVWWGxlNEZpMnZhY2ZxbUNxUi1mdkw0bHEzd0l6cmM1Yl9pczF5RmRmaHFzb2Nnc0IySXZXOXlfcWM4TWhKTHBycWN6cHNaS2xhdnVQMkc0ekoyOGdRX3BVemtsU29qbDhwSWd0eUpRZ9IB1wFBVV95cUxQS0dPUTB2WUl2SnpvQkpPeXN6YUc1Z0lEMVp1WUxWVGdSWUtROHhUZDFsMzQ5aTVJVFQ1R0VzTmFKSXpVc0FvZHllQVpQd0NzMEJ3bkJhVUtyZEd1bWlLTHFrcFJHMUxmZ2g3OEJvNnVWWGxlNEZpMnZhY2ZxbUNxUi1mdkw0bHEzd0l6cmM1Yl9pczF5RmRmaHFzb2Nnc0IySXZXOXlfcWM4TWhKTHBycWN6cHNaS2xhdnVQMkc0ekoyOGdRX3BVemtsU29qbDhwSWd0eUpRZw?oc=5",
-   "desc": "Sebi likely to drop additional disclosure rules for foreign investors  Business Standard",
-   "source": "SEBI",
-   "publisher": "Business Standard",
-   "scope": "india",
-   "ts": 1797234446000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM2hhczZLdEZHS3lWSGdEOGxxMVN3NFZIMV9fdENWNE84NTB5dkh3blRCdDlGUi1US1RfMFFaVTNSaW01WGNNaElMWGhYTzZiS056VWNla3lsMUVXVGIwTDM2dmRid1ExdkZ4elBvZVV3ZUhGN1B",
-   "title": "Dollar Holds Firm as Markets Await Central Bank Decisions... - www.jordannews.jo",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM2hhczZLdEZHS3lWSGdEOGxxMVN3NFZIMV9fdENWNE84NTB5dkh3blRCdDlGUi1US1RfMFFaVTNSaW01WGNNaElMWGhYTzZiS056VWNla3lsMUVXVGIwTDM2dmRid1ExdkZ4elBvZVV3ZUhGN1BNOHlwdnR0TUt3ZHlhbFh1WUV4VW53QmNsaUdUR3JjTkxoNG02MlBPa2staHpuSHNYVnpKUWNzM2c?oc=5",
-   "desc": "Dollar Holds Firm as Markets Await Central Bank Decisions...  www.jordannews.jo",
-   "source": "ECB / Europe",
-   "publisher": "www.jordannews.jo",
-   "scope": "world",
-   "ts": 1797233439000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEdiZUlfZ0tEOTNlWHh0UEpqeW9fMWNjY2ozMDRvcGl2dV9selFLdEI4cUtubV9nc1hyZkJLREllV19VQ2UxazIyODk5RTlSWGNVbVpJNXVscXBuc0RDZzZjbWlLQjFrdS1ZOUpJMHEwMGFtVTF",
-   "title": "Bank of England set to raise rates again to tackle Iran war inflation risks - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEdiZUlfZ0tEOTNlWHh0UEpqeW9fMWNjY2ozMDRvcGl2dV9selFLdEI4cUtubV9nc1hyZkJLREllV19VQ2UxazIyODk5RTlSWGNVbVpJNXVscXBuc0RDZzZjbWlLQjFrdS1ZOUpJMHEwMGFtVTFaUmVHMUpLVjh6VmRUNWhBLS1zS1E1WFduSzFyTjBBM2JDUHhMUmY1dTNHQndlWFpkMzFiLTdrZXZ4VkctV1B4eTIwM0ltVUVKdTViMDJ4N3llNHFBcXp2N0NMdm5zeEtTWHJMeWZIdXRsUQ?oc=5",
-   "desc": "Bank of England set to raise rates again to tackle Iran war inflation risks  Reuters",
-   "source": "ECB / Europe",
-   "publisher": "Reuters",
-   "scope": "world",
-   "ts": 1797233001000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdzNNdWI5ZlVZYTFHLVFkeXF2TUJETkxtWjkwdUdaTEZRX3ozbGZYUHk5aHQ0UlVWdFNEUDNIdnFxQ0VnNGJMaE52eGFRbEU0T2xiSE41d3lkRTJSQlZuZTJuV0h0bjBaN2dtekZuZ21xNVRtSF9",
-   "title": "ECB And BOE Expected to Match Fed’s Hike, But Not Its Guidance - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdzNNdWI5ZlVZYTFHLVFkeXF2TUJETkxtWjkwdUdaTEZRX3ozbGZYUHk5aHQ0UlVWdFNEUDNIdnFxQ0VnNGJMaE52eGFRbEU0T2xiSE41d3lkRTJSQlZuZTJuV0h0bjBaN2dtekZuZ21xNVRtSF9CYXU3amF6V2xlTUo3ZzJZX1liVXFtYlpjSFVtMGNGZGplMEVnOWxEajQyYm1VWTF6V213d0RsTnc?oc=5",
-   "desc": "ECB And BOE Expected to Match Fed’s Hike, But Not Its Guidance  WSJ",
-   "source": "ECB / Europe",
-   "publisher": "WSJ",
-   "scope": "world",
-   "ts": 1797232800000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ3hiSW5Lc2RaSHpnOTR4NHYwSXBOS1NSTVlid3BENWNGWUFKNUdTUnJWU3R3SUZRMEJyODdfUkozbE5lWU8xRXJLV2Nnb3hJbFA4OEkwZ0JhRzZNSGlyS1hkcGMxY0ltUnVyUEhNMHBGMDRSVnJ",
-   "title": "Focus turns to European and Asian central banks, with more hikes expected - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ3hiSW5Lc2RaSHpnOTR4NHYwSXBOS1NSTVlid3BENWNGWUFKNUdTUnJWU3R3SUZRMEJyODdfUkozbE5lWU8xRXJLV2Nnb3hJbFA4OEkwZ0JhRzZNSGlyS1hkcGMxY0ltUnVyUEhNMHBGMDRSVnJxdXk2cXJGaTdFM3NRYmg0UG9CNmlNV2llMjljd1g4Nnc2ekhpZW44THpmYkRqeUdjbEtGaGNpVUlxZG11SjNfRmtVaWJv?oc=5",
-   "desc": "Focus turns to European and Asian central banks, with more hikes expected  FXStreet",
-   "source": "ECB / Europe",
-   "publisher": "FXStreet",
-   "scope": "world",
-   "ts": 1797231706000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FOEVYRXFvWldIVlhtVTBHZW5BYkNVeHVxMV9MYmVhRW1qdVlTNDZLbDVLN193Mnd6Ml9RMEV5QS1nRk9XUFRnVk9qREVZX1BKZTVR?oc=5",
-   "title": "Armenia’s Central Bank Rate, ECB Decisions, and Oracle and Micron Reports: What Investors Should Watch on December 14-18 - ArmBanks.am",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FOEVYRXFvWldIVlhtVTBHZW5BYkNVeHVxMV9MYmVhRW1qdVlTNDZLbDVLN193Mnd6Ml9RMEV5QS1nRk9XUFRnVk9qREVZX1BKZTVR?oc=5",
-   "desc": "Armenia’s Central Bank Rate, ECB Decisions, and Oracle and Micron Reports: What Investors Should Watch on December 14-18  ArmBanks.am",
-   "source": "ECB / Europe",
-   "publisher": "ArmBanks.am",
-   "scope": "world",
-   "ts": 1797231591000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNekRSQ2dkd21xY0d3SXp4YzRQbVBpS1hQY0FVMk9SYmdyUlJIT05JYVhWRE5lOThQUFowNjNJTk5OMFVibmJ5akgzbXJ5X3R4eklkMHBMOUFTUjVlejZndjgzX0FnZU5jS1pQZkhEYUZvM29NbHU",
-   "title": "ECB Rate Decision: What to Expect on Dec. 17 - Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNekRSQ2dkd21xY0d3SXp4YzRQbVBpS1hQY0FVMk9SYmdyUlJIT05JYVhWRE5lOThQUFowNjNJTk5OMFVibmJ5akgzbXJ5X3R4eklkMHBMOUFTUjVlejZndjgzX0FnZU5jS1pQZkhEYUZvM29NbHUwbV9uVHJ2QjdhNXlwbUtBdEJv?oc=5",
-   "desc": "ECB Rate Decision: What to Expect on Dec. 17  Morningstar",
-   "source": "ECB / Europe",
-   "publisher": "Morningstar",
-   "scope": "world",
-   "ts": 1797228586000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX0VpT1dWSXFKUDZEN0pxbjFCekhibFV2emtmZjl4Y0EtcldraUl3QjFaRHE2eDMtTEEwTU41V2d4a2ZsLURxNE1HcHBFa1VhRy1IeE1aX3A1Y2VtQmJ6eWhHRWhLQy1CTXk3UEc3MWljNy1hSi1",
-   "title": "Repeatedly Chasing Your Bank Over Complaints? RBI Proposes Stricter Rules to Make Banks More Accountable - Moneylife",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX0VpT1dWSXFKUDZEN0pxbjFCekhibFV2emtmZjl4Y0EtcldraUl3QjFaRHE2eDMtTEEwTU41V2d4a2ZsLURxNE1HcHBFa1VhRy1IeE1aX3A1Y2VtQmJ6eWhHRWhLQy1CTXk3UEc3MWljNy1hSi1valZQUlFtbGZLRDZ5NDFBY05ocktTVTh5YnZuMG1HaVo2M0p0ZHhNNUY5eUExa1lieEdmMmVHN2s3Z3pONFc4ai1hNnkwMWN2aGdhZ3hFblZnWGFSdUdPaGRQOHdPcUpNLWYyV0txZlRSaw?oc=5",
-   "desc": "Repeatedly Chasing Your Bank Over Complaints? RBI Proposes Stricter Rules to Make Banks More Accountable  Moneylife",
-   "source": "RBI",
-   "publisher": "Moneylife",
-   "scope": "india",
-   "ts": 1797228111000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WTERCZlVWSnFsMHlPVnYtaTVUZnhlaXd3TlFaaGtYcDR5Wmg1Y0lBRXZUSTJiLUVGYlUtQU9XOW1UalRYMDVHamRuSlpvdTNJYlllNVFpcW5tME1DY2dKam5PdF82VGdzanhBSDMwRmNJQ2M4aEx",
-   "title": "Morning Bid: Fistful of central banks shoot it out with Nvidia - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WTERCZlVWSnFsMHlPVnYtaTVUZnhlaXd3TlFaaGtYcDR5Wmg1Y0lBRXZUSTJiLUVGYlUtQU9XOW1UalRYMDVHamRuSlpvdTNJYlllNVFpcW5tME1DY2dKam5PdF82VGdzanhBSDMwRmNJQ2M4aExRVTNpZHdrSVU?oc=5",
-   "desc": "Morning Bid: Fistful of central banks shoot it out with Nvidia  Reuters",
-   "source": "ECB / Europe",
-   "publisher": "Reuters",
-   "scope": "world",
-   "ts": 1797227004000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWURDUHJ4M2dVLVM4OWFtcFZVaXRCcy04WFRZYTJ0dERldDFPaVVuVTlnZTRQZURDQ19abXRHbEs5RkJ1VHlUYjlvTndONmdZZlpYNl9PZk9lTnRKOHU1TTJiYnN0VGxnLVN4SFVjbktCMWlaUHJ",
-   "title": "IMF Warns:COVID-19 Pandemic and Vaccine Inequality to Widen Global Economic Divide, Threatening.??? - Tatsat Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWURDUHJ4M2dVLVM4OWFtcFZVaXRCcy04WFRZYTJ0dERldDFPaVVuVTlnZTRQZURDQ19abXRHbEs5RkJ1VHlUYjlvTndONmdZZlpYNl9PZk9lTnRKOHU1TTJiYnN0VGxnLVN4SFVjbktCMWlaUHJ4UXY2N25BdG0zdWx2RzZoQVBUWkw0ZW9LM3hoNFFkNHNTZWZKOWdxbEhvd2dYMU8zUjZ6ekdkYXJFUl9GZVVjUnNyN1JKaTA5Zno5OWRXTXhuQQ?oc=5",
-   "desc": "IMF Warns:COVID-19 Pandemic and Vaccine Inequality to Widen Global Economic Divide, Threatening.???  Tatsat Chronicle",
-   "source": "IMF / World Bank",
-   "publisher": "Tatsat Chronicle",
-   "scope": "world",
-   "ts": 1797226882000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORWdnTmZiV19EVFY4ajZPN3VNWFFURWllOVM0VEp6dU9WdEdsZlVDM19uTVh5QnhTeXpWb1FOMUxDMTI1alFJdExpLW0xTlZLQmEwNk1HdXA2TEIwNjVVRGJ4UGsycE9nUU43TzJiS05udU9lYU9",
-   "title": "RBI vs US Fed: How independent is India's interest rate policy? - Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORWdnTmZiV19EVFY4ajZPN3VNWFFURWllOVM0VEp6dU9WdEdsZlVDM19uTVh5QnhTeXpWb1FOMUxDMTI1alFJdExpLW0xTlZLQmEwNk1HdXA2TEIwNjVVRGJ4UGsycE9nUU43TzJiS05udU9lYU9FUFlCaHhnODZQTEkyN3hBV2daaGFiU3A5N3lIQXRhNGFrcWlPTVVPYmhDdU5qbklHdmh5aUJkbV9YMDRNZlhZOGZwenhCclVfcVk4NkZtWXVYQlltZW1vOTlO0gHWAUFVX3lxTFAtUm1vYlZCX1lXc0NqdDBrWG0wclVabWZfRXBiS25jMzRpbDV1TUs0dGo4SXprSVVhTmFSanB3aUFSUEhZWHZfNjNiTFh5OTZwdEJHRGg5TlJVVXpfaTdVOXpoOElFTnczck42b2N5aTZOSDVNUUxxaVZzd2NuNE5Bc004YkRCa2VuMnVkYl9xYlF5WkVqNTJhUHR1cXJYRlVkU1hFQjFiMTBnM3ZRNVE3MVNBRFNabVI3Zlh0MTJNcjJNMDJKZ0ViX0EzQ2RZSlR4emJ6cWc?oc=5",
-   "desc": "RBI vs US Fed: How independent is India's interest rate policy?  Moneycontrol.com",
-   "source": "RBI",
-   "publisher": "Moneycontrol.com",
-   "scope": "india",
-   "ts": 1797225107000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQanl4UUhxaDg3eFAyMnh5TGgtMmNscjR2eXZMZWhDcEZicFpCZl9rc0pSRk5uRG5CbmdUUFM3ZXcybVR3Z3o4d2o3ZDFFT2NwcHhtNnBXWnVEVE1HNXJjZ3ZPMGNUQ003Nm9udHk5eEZ6QjB4aTk",
-   "title": "RBI vs US Fed: How independent is India's interest rate policy? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQanl4UUhxaDg3eFAyMnh5TGgtMmNscjR2eXZMZWhDcEZicFpCZl9rc0pSRk5uRG5CbmdUUFM3ZXcybVR3Z3o4d2o3ZDFFT2NwcHhtNnBXWnVEVE1HNXJjZ3ZPMGNUQ003Nm9udHk5eEZ6QjB4aTk0VlZiTktwYWZ4d0xCdGJwMnFlMC1vMDhYOUV3eTdla0gwYnhXd3RGVHllejBzMmd1bmZ2ZDRnN0cwdWVvZE1TNW44ek1OSjRNSDVfUQ?oc=5",
-   "desc": "RBI vs US Fed: How independent is India's interest rate policy?  TradingView",
-   "source": "RBI",
-   "publisher": "TradingView",
-   "scope": "india",
-   "ts": 1797225060000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQVVUeklyY0E4eWgxMUdhZFM4WGN2NlF0OW9LVjdyUDFMM0RVNW1DUXlRSjNablRDTW00eHQ1WkxKNWRYYWRid0dCeFlRYWU0TWtZOXVDQndjWFdxeFdINDFCNkZJekltNzNFdTVFSFFYUnpqX1Q",
-   "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQVVUeklyY0E4eWgxMUdhZFM4WGN2NlF0OW9LVjdyUDFMM0RVNW1DUXlRSjNablRDTW00eHQ1WkxKNWRYYWRid0dCeFlRYWU0TWtZOXVDQndjWFdxeFdINDFCNkZJekltNzNFdTVFSFFYUnpqX1Q5MnlRcjNDN3ZUaWZR0gGHAUFVX3lxTE1sdGhiVW45U2dJWHFJRnpLNDc3bnpGZEt1b3ZseHFjY0d0NVdBczdmQ0RyM0RNcmV6bl9VU0FxRV9wV042c3FfTWNFTy01X2FNUUN2UEIxclRtcFRTTmlPaHRhaExNclBjcjJkNVIzSlNGTU56NTlXWGNLNnVIYjh3RnJQcW4yOA?oc=5",
-   "desc": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets  CNBC",
-   "source": "US Fed",
-   "publisher": "CNBC",
-   "scope": "world",
-   "ts": 1797224848000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaWVUXy1EVXJLcUdnbDBCQTJSX2E2WklEcV9DdHlYVnVjVmJNZHV4MkJ6cHk2UFdQMnh5anBiS01GTmlLbC1xekpHT0R4SVZQTWV4RThOTGdkSWlSck1WblAxclY0VV9yajRsbGdUcnlXSjI4R2h",
-   "title": "Dollar firms as traders await slew of key central bank decisions - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaWVUXy1EVXJLcUdnbDBCQTJSX2E2WklEcV9DdHlYVnVjVmJNZHV4MkJ6cHk2UFdQMnh5anBiS01GTmlLbC1xekpHT0R4SVZQTWV4RThOTGdkSWlSck1WblAxclY0VV9yajRsbGdUcnlXSjI4R2hOT093X3Baa3R1VFBMM2ZoR2PSAYcBQVVfeXFMUGllVF8tRFVyS3FHZ2wwQkEyUl9hNlpJRHFfQ3R5WFZ1Y1ZiTWR1eDJCenB5NlBXUDJ4eWpwYktNRk5pS2wtcXpKR09EeElWUE1leEU4TkxnZElpUnJNVm5QMXJWNFVfcmo0bGxnVHJ5V0oyOEdoTk9Pd19wWmt0dVRQTDNmaEdj?oc=5",
-   "desc": "Dollar firms as traders await slew of key central bank decisions  CNBC",
-   "source": "ECB / Europe",
-   "publisher": "CNBC",
-   "scope": "world",
-   "ts": 1797224842000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb0Rfa0F2OFJlcWpZbTVwTi03UC1Fem91ZDB2LUlFNDRYUVR2Uzk5b0RNazdFRmJLNzhqbWU1b1NHaXVYOU5ydXA5UmF3YlFoVFpuQmVrNlpQalNFMy0xa1NuVEw5TXZEeDVDaXVVTUtMSXhKY0p",
-   "title": "Traders see RBI nearing end of rate hikes despite inflation concerns - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb0Rfa0F2OFJlcWpZbTVwTi03UC1Fem91ZDB2LUlFNDRYUVR2Uzk5b0RNazdFRmJLNzhqbWU1b1NHaXVYOU5ydXA5UmF3YlFoVFpuQmVrNlpQalNFMy0xa1NuVEw5TXZEeDVDaXVVTUtMSXhKY0pKQWlRY1lrenB3NUdwdWV6bXBtb3hBZUtSQW51RTJ3QzdjTlRtVDVBSjUxOFgyYjlaUVJjVU9OLVhmR2pEZS1JUjZfZE5WTXYwb3QyZjNfWEhsNlZTSGItT3Vx0gHWAUFVX3lxTE5HWXlWWmtVdWo0UGs0eXhfX2ZxZW1NcEVMSHVZYXBkdXBXY1NFZEhGVlp0ZEpZX2QyX2w4RXdkS1VyWFp5X1d3MVpkTEhpUnFDSU8zNFU0ZzQweW1FUkM2cUNkYm13XzF1RENnWjFiRnRmbFltbWxjQWJXTFFJWFk2RDdJdkxfbDE2cHBCbUZTQWVoRFJjTGdPcXFxUklTT2FoU2NxRFR1YzNURzdsNkNhWjNnc2ktNi1qalo1UkFCdUgyM25Ea0dyQWh4bVlBQnJZRFc2U0E?oc=5",
-   "desc": "Traders see RBI nearing end of rate hikes despite inflation concerns  Business Standard",
-   "source": "RBI",
-   "publisher": "Business Standard",
-   "scope": "india",
-   "ts": 1797217361000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZDVvQTJGaHlzMWlUdEVmdE5wY3BDMXNjcjZudjE4NnJwZmh0Ukp0aS1mMlBoUGNQWV9wV2ZtcDlVemlsUUNEeWdLYXFlRFUzU1pDeUZLdnkxN1RLVmxUVFNuM2NZZWZtd2liMDNFazRyZEk1cHF",
-   "title": "Why the RBI may raise rates further - The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZDVvQTJGaHlzMWlUdEVmdE5wY3BDMXNjcjZudjE4NnJwZmh0Ukp0aS1mMlBoUGNQWV9wV2ZtcDlVemlsUUNEeWdLYXFlRFUzU1pDeUZLdnkxN1RLVmxUVFNuM2NZZWZtd2liMDNFazRyZEk1cHFiMG9ndy1ZM1p1WC1RTVpJNjZwb0FWQlhzOG1JcGc2YnNfNFdlalNIQdIBpAFBVV95cUxPSGZocHRBZGl0MG9pZy0tMUVkR28zTGVqcmVrczBRWU5Md2YtY2lQdWV3QUNlQm4yWUw5bFJ6ME50bll4eS04aVBnTVV2Y3JIS0FWWEFwUi1adTRMbE5tMlo0U2wtT2MtN01oVE5MT1FYV1h4TDlocko2UFRMMU90cVNOSHoxQ0N2RnN1SFpHSGp4eFBfZWFkcnZKVmZZTzF0Sy1iNQ?oc=5",
-   "desc": "Why the RBI may raise rates further  The Hindu",
-   "source": "RBI",
-   "publisher": "The Hindu",
-   "scope": "india",
-   "ts": 1797217200000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0JMb0F0a3FMYlBLczZaems2WkdQMlBQR0p4bUNvWGdwZzk2YVFHeWZUaWRNU0RVSC1QRmVyS1k2Z1VONDFGR1RZOHprQko3amNSekdFS2t2ajdKY1UyX0JUYk9lNk8tTmsyaGdJZmQ2a0VSZTJ",
-   "title": "How will Fed rate hikes impact markets? - UBS",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0JMb0F0a3FMYlBLczZaems2WkdQMlBQR0p4bUNvWGdwZzk2YVFHeWZUaWRNU0RVSC1QRmVyS1k2Z1VONDFGR1RZOHprQko3amNSekdFS2t2ajdKY1UyX0JUYk9lNk8tTmsyaGdJZmQ2a0VSZTJTdS10UXFObHF6X2kwVHJWUHMwWXB5Skhn?oc=5",
-   "desc": "How will Fed rate hikes impact markets?  UBS",
-   "source": "US Fed",
-   "publisher": "UBS",
-   "scope": "world",
-   "ts": 1797217200000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa3RqMXczdk56LTFWdXVVdkVvNXlKUTBnd2w0UFdNSDduZ19tcXV5blpwd0xINk5Rd3gzejBSMVRhU0Fva0tlMXhvcEE5djhza1BMYlk4emJBTVdLcVVON1ZITkFNQmxmRWJqSWhQLVdpdGxHVGN",
-   "title": "Dollar firms as traders await slew of key central bank decisions - Free Malaysia Today",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa3RqMXczdk56LTFWdXVVdkVvNXlKUTBnd2w0UFdNSDduZ19tcXV5blpwd0xINk5Rd3gzejBSMVRhU0Fva0tlMXhvcEE5djhza1BMYlk4emJBTVdLcVVON1ZITkFNQmxmRWJqSWhQLVdpdGxHVGNSRDQwWXNNMGRYTzRHNjZpUUJNMXdjc0hvbXRWQi1YUmxzSWxhc1AydUhhQ0hoSnVXXzBpZWJ1ZVlPUUFzRG5ISElHT3NMdXlFaHBQdWxfeXc?oc=5",
-   "desc": "Dollar firms as traders await slew of key central bank decisions  Free Malaysia Today",
-   "source": "ECB / Europe",
-   "publisher": "Free Malaysia Today",
-   "scope": "world",
-   "ts": 1797212553000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51ZzYwZnB5VVVrQmFGVVNaaWVYaG9JRktRdFN5Z2VOSjRQME8xRE5lVHpDVFBrLTBEZ3p1c25PY2tTRTZiOE43d0RxT0lLOGFYSnJLSExwOC01ZzBYQ1FWV2hZRVc1eEVRbjlnc1NlUGFoemZLN3c",
-   "title": "Japanese, South Korean Stocks Open Higher; Bank of England, ECB and Bank of Japan Set for Back-to-Back Rate Decisions This Week, Possibly Hiking in Tandem - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51ZzYwZnB5VVVrQmFGVVNaaWVYaG9JRktRdFN5Z2VOSjRQME8xRE5lVHpDVFBrLTBEZ3p1c25PY2tTRTZiOE43d0RxT0lLOGFYSnJLSExwOC01ZzBYQ1FWV2hZRVc1eEVRbjlnc1NlUGFoemZLN3c?oc=5",
-   "desc": "Japanese, South Korean Stocks Open Higher; Bank of England, ECB and Bank of Japan Set for Back-to-Back Rate Decisions This Week, Possibly Hiking in Tandem  BigGo Finance",
-   "source": "ECB / Europe",
-   "publisher": "BigGo Finance",
-   "scope": "world",
-   "ts": 1797212100000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcDdLZlc0NUlZOGU4TDNIWGx2SVd1YUdMTk14LUZXQmJ6dXB6MmFoZ3VyTHdQRkhGdzFUWWhMVlhvTEU1YlduWGpYN3ptMFhrTHhHXzRocTJhMFBkUnI4MF9uYS05M093VlpHMzRFXzVaSGFmbmZ",
-   "title": "India Rate Swaps Signal Traders See End to RBI’s Hiking Cycle - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcDdLZlc0NUlZOGU4TDNIWGx2SVd1YUdMTk14LUZXQmJ6dXB6MmFoZ3VyTHdQRkhGdzFUWWhMVlhvTEU1YlduWGpYN3ptMFhrTHhHXzRocTJhMFBkUnI4MF9uYS05M093VlpHMzRFXzVaSGFmbmZiNzZOa3VIOUQ5NmxkWDdvLW1MTWJ0Rmo2c0l2MzFlU1ZCeUtUeURpd2huVjNoOFI1MWJNTzNsRUlvbHhn?oc=5",
-   "desc": "India Rate Swaps Signal Traders See End to RBI’s Hiking Cycle  Bloomberg",
-   "source": "RBI",
-   "publisher": "Bloomberg",
-   "scope": "india",
-   "ts": 1797211800000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN3VLVWh3ZF9XeWY4NEd0dmJqUEFXYnBWWUZwUy1PYUJmU2FsYk9jVUlCX0gxa2Q0YVlETTlIdnFGcFZ1WHNCbE9TV3RYYk13R016S05JZUY1bGYyTVN5ZDBKUE14TlMyMmJoTnk3T2NmcEh1NUN",
-   "title": "RBI's proposed NBFC rules put Tata Trusts' trustee appointments under scrutiny amid Tata row - bfsi.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN3VLVWh3ZF9XeWY4NEd0dmJqUEFXYnBWWUZwUy1PYUJmU2FsYk9jVUlCX0gxa2Q0YVlETTlIdnFGcFZ1WHNCbE9TV3RYYk13R016S05JZUY1bGYyTVN5ZDBKUE14TlMyMmJoTnk3T2NmcEh1NUNNMzg5aEl4TmZGWnVTZ0QyUDg0ZS0teFVvel9wWnFYV0JKaTNGRnlhTTFQZEtzZ1pFVk8zd0tkS0lPWXJ3Mldla3J2SHRsSC1mS2NXcHVwRV9JYVNZaFhMZjlta0ZNNk5lVVRyc0owME5xRGlLWjJxQdIB6wFBVV95cUxOTFdhNWRyYWstTnpBdjBFYVUyc3BmdUxmR1MtcWVWWVVIaUVnczFFSVhfY1NpQ0NzUDc0ME5mOUZ5VmlCV0E1anB3Q1FNLUF3LV9ZWFBfRDFOalNYSHJkS3ZqNW9UcEVYdlNOVTBFM2RuTVRlSEg5Q05xQXJTblRZSFBBRGJrOWhISkdVdk9IOC1Hd2NPcVRaLXZkdWJRbVZQclE2QWpRVzlaRzkwYXRuRWlTX0llUlZvbVR1ZDlkS3F0amxwbUttYy01WjZmS1E0YTY3LWNMQVctRlppSUlNQ2YxUnYxY1pXVlFn?oc=5",
-   "desc": "RBI's proposed NBFC rules put Tata Trusts' trustee appointments under scrutiny amid Tata row  bfsi.economictimes.indiatimes.com",
-   "source": "RBI",
-   "publisher": "bfsi.economictimes.indiatimes.com",
-   "scope": "india",
-   "ts": 1797210517000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHpIWl94MGpqUnVzQ3lfUHFFemhvMVhHSWNIdWxWU1hSaWRCUjhuZktKanVHbEwyTDFmX0JkN0ZpQWVENWJ6T1ZJWHdEUU1vRXVYMm5QUVJlbmJPc2pDMkFiQnJadEZtalVsc0xGaElHUF8tMDg",
-   "title": "The Week Ahead: Central Banks, US Retail Sales, Oracle Earnings - CMC Markets",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeHpIWl94MGpqUnVzQ3lfUHFFemhvMVhHSWNIdWxWU1hSaWRCUjhuZktKanVHbEwyTDFmX0JkN0ZpQWVENWJ6T1ZJWHdEUU1vRXVYMm5QUVJlbmJPc2pDMkFiQnJadEZtalVsc0xGaElHUF8tMDg5OG0yaFQ1U25PWmhEWHNfb0ZiUElZZnk0dEY2Tk5kWDR0R3FuQ0ZhbDlkWjN2TnJnUmk?oc=5",
-   "desc": "The Week Ahead: Central Banks, US Retail Sales, Oracle Earnings  CMC Markets",
-   "source": "ECB / Europe",
-   "publisher": "CMC Markets",
-   "scope": "world",
-   "ts": 1797204097000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTQ5d2JTa3A3REdPOGQzVG5DSmNHYUI0dzUyQWM4N0lJXzlrNmhuSXk2T0NQRDdKeWtaUVdTUjVLN1RpVDJlbDhmN3o2NXpBUjkzTFVGeWxmQVJESTdDRVE0V0JLbm0yV2dtTVItWTBGWUdQS0N",
-   "title": "Week Ahead: UK Inflation Lands Before Three Central Bank Decisions - AskTraders.com",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTQ5d2JTa3A3REdPOGQzVG5DSmNHYUI0dzUyQWM4N0lJXzlrNmhuSXk2T0NQRDdKeWtaUVdTUjVLN1RpVDJlbDhmN3o2NXpBUjkzTFVGeWxmQVJESTdDRVE0V0JLbm0yV2dtTVItWTBGWUdQS0NMVmRsbzkzMnBrOURCMlNxNnFNLWItM016Y3l0WF9BVDBudHljR2g5MXFvcnlkTw?oc=5",
-   "desc": "Week Ahead: UK Inflation Lands Before Three Central Bank Decisions  AskTraders.com",
-   "source": "ECB / Europe",
-   "publisher": "AskTraders.com",
-   "scope": "world",
-   "ts": 1797202691000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWJJVE9FX0FDbERUY00yMUwyZk9BeDdjR2RPRWcxSkVNUGY2VDQ5S0NWajFNTVdKMElfdkQ5ZURZMVNkaXA1TkV6SklnVExLVFVFV29TWHdpMy1keGpGYmxKLUFjOTNzY0hBMW9BS2lmUkxpaUo",
-   "title": "ECB Interest Rate Decisions: Impact on the Euro and Markets - IG",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWJJVE9FX0FDbERUY00yMUwyZk9BeDdjR2RPRWcxSkVNUGY2VDQ5S0NWajFNTVdKMElfdkQ5ZURZMVNkaXA1TkV6SklnVExLVFVFV29TWHdpMy1keGpGYmxKLUFjOTNzY0hBMW9BS2lmUkxpaUo0ZGZxbWxoRmxvVW85eFVFSkx2NUVXUWU5QlpTRGNiN1RSZEFRMldvd3c?oc=5",
-   "desc": "ECB Interest Rate Decisions: Impact on the Euro and Markets  IG",
-   "source": "ECB / Europe",
-   "publisher": "IG",
-   "scope": "world",
-   "ts": 1797201851000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQ",
-   "title": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026 - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5",
-   "desc": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026  Bloomberg",
-   "source": "ECB / Europe",
-   "publisher": "Bloomberg",
-   "scope": "world",
-   "ts": 1797188583000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMjYwb1BSNk4wSmxPMmJEN1VELWFRcGtfelgyZENxeTB3bnZqLUU4dUlYRERNeHpST3lDaDFXS3dvZC01clZlUW1jU2YzZ3FYRURLNlJXMDF3cmxBQ3FTQW1oM3RKU0dSYXlUMURCQ29KQ3JOajM",
-   "title": "The Federal Reserve’s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMjYwb1BSNk4wSmxPMmJEN1VELWFRcGtfelgyZENxeTB3bnZqLUU4dUlYRERNeHpST3lDaDFXS3dvZC01clZlUW1jU2YzZ3FYRURLNlJXMDF3cmxBQ3FTQW1oM3RKU0dSYXlUMURCQ29KQ3JOajM2R2pha25pME9FWThPVlFEcXc5TmVoQ0J0LTNiYl93aGtxTDg3bE55LUV5anBUajlXd0lOYWRLT3ppY0M1UTZFbVpzQWxKLWJ1NGJOU2l5VHdocnh0SEE?oc=5",
-   "desc": "The Federal Reserve’s Christopher Waller on where interest rates are headed in 2027  Atlantic Council",
-   "source": "US Fed",
-   "publisher": "Atlantic Council",
-   "scope": "world",
-   "ts": 1797186171000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTzRJU1JiQjB0Rm1leXBaLVFQU2VrNHg2c2VoOWV0eTA3RGtqY1FYOUFFOGhudmNpSUJzQlVkdGExSFB1X0VsYWxadTdtbWhhR2pnVzNfdXdMZm9rVUIteDlRMmhDZVhnZm0wMkZQNVVKLWMtbXY",
-   "title": "FEDERAL RESERVE RAISES INTEREST RATES - InsuranceNewsNet",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTzRJU1JiQjB0Rm1leXBaLVFQU2VrNHg2c2VoOWV0eTA3RGtqY1FYOUFFOGhudmNpSUJzQlVkdGExSFB1X0VsYWxadTdtbWhhR2pnVzNfdXdMZm9rVUIteDlRMmhDZVhnZm0wMkZQNVVKLWMtbXY2ZnlDSmZqeUZ2aFgtYw?oc=5",
-   "desc": "FEDERAL RESERVE RAISES INTEREST RATES  InsuranceNewsNet",
-   "source": "US Fed",
-   "publisher": "InsuranceNewsNet",
-   "scope": "world",
-   "ts": 1797174086000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSFhjOU1ibURDQl9xMHFlYjJzd3kwZVVxOXUzS05mbWRRY3k4NURYRGRMYmFDSFNnMDRUY1oxY2F3S0pVSF9vbzBWdl8wSHA2U0plVEFnNzE4WmdzSTJpVXlpcm9DamVRMjhMclJxU2x4RkhWUGR",
-   "title": "Missed EMIs after a job loss? Why RBI’s proposed ₹50 lakh wilful defaulter rule could change everything for borrowers - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSFhjOU1ibURDQl9xMHFlYjJzd3kwZVVxOXUzS05mbWRRY3k4NURYRGRMYmFDSFNnMDRUY1oxY2F3S0pVSF9vbzBWdl8wSHA2U0plVEFnNzE4WmdzSTJpVXlpcm9DamVRMjhMclJxU2x4RkhWUGREV3FoeGo5Y2sweDhHNkZ2MTFzSHJOUWtoUHNQU1dCeHlCcHBwbm9MYk5zWkt5LXNBSEk1QWhOMlU3dENlc0gzQ29FWDY3QzlVTm9lalFPdGtNUEtBZmYwdTFnWGlPclFxRThIcW0xcjhWTDRUSjNpTERqTHRmNUxMR2ZESExLQ0lmcm00RW1UZ3lfMnhYc2RtYUU2MmJTcnlMVNIBlgJBVV95cUxOcUhCMFhxbGswOUh0cmlkUnRYWFJMU3BrTlVMbXlyQ3BUakpiOXh5cWhsMFl3Y3R4Q1JKTk1tWU5XUlZHekptWU54TWhHV2RQSjEwR1RQbG8wbWcwUGxPQ2tsWjl4VGFNaG5OOW5LZlViQjVqenhuXzAySVZELXpKcmhTMWV1OEJ1cG5rVXprWXFTVGoxcktYcnpxVXZocDl5Ny1hTU03VXZ2Q3dqdmxaNHpibi0xRVhjVU9jN09tOEFJbHdpVms3eXFqbGtFYVExVlVBNzdpeWdQaVFONW9jdGRiaU1KLWgxU3Y2emlBN1J6ZmYzVnBlRFo2ZkZzMjdWZ1lTZktKLXVkaFFpVkNEbjJQZDM3UQ?oc=5",
-   "desc": "Missed EMIs after a job loss? Why RBI’s proposed ₹50 lakh wilful defaulter rule could change everything for borrowers  Livemint",
-   "source": "RBI",
-   "publisher": "Livemint",
-   "scope": "india",
-   "ts": 1797172750000
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPajdZcEJtbVlDZ1JJZWVLVlJKSERoYmVXSEJXc3ZRcnVZLVdZZm85RXBockRPX21uQjFfT0tuSU5GczBuYUFoSlN5Ni14aUlnMjZ5Qmh0UEt4WlZreXdaMmRZcTZQcUl2cWdZM0o0VngzUkhzekR",
-   "title": "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns - Ratopati",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPajdZcEJtbVlDZ1JJZWVLVlJKSERoYmVXSEJXc3ZRcnVZLVdZZm85RXBockRPX21uQjFfT0tuSU5GczBuYUFoSlN5Ni14aUlnMjZ5Qmh0UEt4WlZreXdaMmRZcTZQcUl2cWdZM0o0VngzUkhzekR6QXBLdmFJSGhjRzgtUTh3M3RyUW4zakRoQ3pBWHgyMUZUR0ZlU19sQQ?oc=5",
-   "desc": "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns  Ratopati",
-   "source": "ECB / Europe",
-   "publisher": "Ratopati",
-   "scope": "world",
-   "ts": 1797170551000
   }
  ]
 }
